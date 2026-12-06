@@ -1,0 +1,16 @@
+#SRC a | Transfer and posting notifications (PAR Department) | Government of West Bengal | https://par.wb.gov.in/tr_downloads.php
+#SRC b | IAS notifications, page 3 (PAR Department) | Government of West Bengal | https://par.wb.gov.in/downloads.php?page=3
+#SRC c | West Bengal IAS reshuffle: 4 officers transferred (23 Nov 2026) | Indian Masterminds | https://indianmasterminds.com/news/west-bengal-ias-reshuffle-four-officers-transferred-randhir-kumar-252786/
+#SRC d | Bengal govt reshuffles IAS officers, appoints Onkar Singh Meena (8 Sep 2026) | The Pioneer (PTI) | https://dailypioneer.com/news/slug-lite/bengal-govt-reshuffles-ias-officers-appoints-onkar-singh?year=2026
+#SRC e | West Bengal reshuffles four IAS officers ahead of Durga Puja (12 Oct 2026) | NewKerala | https://www.newkerala.com/news/a/bengal-major-bureaucratic-reshuffle-before-durga-puja-868.htm
+#SRC f | West Bengal govt revamps CMO (May 2026) | Lokmat Times (ANI) | https://www.lokmattimes.com/national/west-bengal-govt-revamp-cmo-with-two-new-ias-officers/
+Subrata Gupta | Retd. | Adviser to the Chief Minister (retired IAS) | 2026-05-09 | b | P
+Shantanu Bala | 2017 | Private Secretary to the Chief Minister | 2026-05-09 | b | P
+Dushyant Nariala | 1993 | Principal Resident Commissioner, New Delhi, in the rank of Additional Chief Secretary (previous Chief Secretary) | 2026-05-11 | a | P
+Rajesh Pandey | | Additional Chief Secretary, Personnel and Administrative Reforms | 2026-05 | f | S
+Surendra Gupta | 1997 | Principal Secretary, Transport (additional charge); Food Processing Industries and Horticulture | 2026-05-06 | a,b | P
+Neelam Meena | 1998 | Chief Electoral Officer and ex-officio Principal Secretary, Home and Hill Affairs (Election) | 2026-06-05 | a | P
+Onkar Singh Meena | 1997 | Principal Secretary, Fire and Emergency Services (earlier Agriculture) | 2026-09-08 | d,e | X
+Pawan Kadyan | 2012 | Senior Special Secretary, Finance (Budget) | 2026-09-08 | d | S
+Mukta Arya | | Chairman and Managing Director, West Bengal State Power Development Corporation | 2026-10-12 | e | S
+Randhir Kumar | 2006 | Secretary, Public Health Engineering (relieved of additional Finance charge, Nov 2026) | 2026-11-23 | c | S

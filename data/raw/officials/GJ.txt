@@ -1,0 +1,17 @@
+#SRC a | Gujarat govt transfers 26 IAS officers (23 Dec 2025) | DeshGujarat | https://deshgujarat.com/2025/12/23/gujarat-govt-transfers-26-ias-officers/
+#SRC b | Gujarat govt promotes 49 IAS officers (1 Jan 2026) | DeshGujarat | https://deshgujarat.com/2026/01/01/gujarat-govt-promotes-49-ias-officers/
+#SRC c | Gujarat Govt assigns additional charges to IAS officers (20 Oct 2026) | DeshGujarat | https://deshgujarat.com/2026/10/20/gujarat-govt-assigns-additional-charges-to-ias-officers/
+#SRC d | Gujarat government transfers seven IAS officers (5 Sep 2026) | DeshGujarat | https://deshgujarat.com/2026/09/05/gujarat-government-transfers-seven-ias-officers-surat-gets-new-municipal-commissioner/
+#SRC e | Gujarat govt effects major IAS reshuffle, 26 officers transferred | Gujarat Samachar | https://english.gujaratsamachar.com/news/gujarat/gujarat-govt-effects-major-ias-reshuffle-26-officers-transferred-65086526135.html
+Sanjeev Kumar | 1998 | Principal Secretary to the Chief Minister; additional charge MD, GNFC (Sep 2026) | 2025-12 | a,d | X
+Vikrant Pandey | 2005 | Additional Principal Secretary to the Chief Minister | 2025-12 | a,e | X
+T. Natarajan | 1996 | Additional Chief Secretary, Finance; additional charge ACS, General Administration (Oct 2026) | 2026-01-01 | b,c | X
+Rajeev Topno | 1996 | Additional Chief Secretary, Health and Family Welfare; additional charge Industries and Mines (Oct 2026) | 2026-01-01 | b,c | X
+Milind Torawane | | Principal Secretary, Education; additional charge Industries Commissioner and CEO, Gujarat Infrastructure Development Board (Oct 2026) | 2026-10-19 | c | S
+Mona Khandhar | 1996 | Additional Chief Secretary, Food, Civil Supplies and Consumer Affairs | 2026-01-01 | b | S
+Sandeep Kumar | 2002 | Secretary, Finance (Economic Affairs) | 2025-12 | e,c | X
+Jenu Devan | 2006 | Secretary, Finance (Expenditure); MD, Gujarat Urja Vikas Nigam | 2025-12 | e | S
+Arti Kanwar | 2001 | Chief Commissioner of State Tax | 2025-12 | a,e | X
+Lochan Sehra | 2002 | Secretary, Labour, Skill Development and Employment | 2025-12 | e | S
+Dhananjay Dwivedi | 1998 | Principal Secretary, Panchayats, Rural Housing and Rural Development | 2025-12 | e | S
+Avantika Singh Aulakh | 2003 | Managing Director, Gujarat State Petroleum Corporation | 2025-12 | a | S

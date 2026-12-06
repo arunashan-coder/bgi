@@ -1,0 +1,8 @@
+#SRC a | Who's who: heads of departments | Government of Sikkim | https://sikkim.gov.in/mygovernment/whos-who/head-of-departments
+#SRC b | Retired IAS officer Rinzing Chewang Bhutia joins Sikkim CMO as Principal Secretary (1 Oct 2026) | Indian Masterminds | https://indianmasterminds.com/news/rinzing-chewang-bhutia-principal-secretary-sikkim-cmo-241746/
+Rinzing Chewang Bhutia | Retd. | Principal Secretary to the Chief Minister (retired IAS) | 2026-10-01 | a,b | X
+Pradeep Kumar | IFS | PCCF-cum-Additional Chief Secretary, Agriculture | as of 2026-12 | a | P
+Sandeep Tambe | IFS | Principal Secretary, Science and Technology; Education | as of 2026-12 | a | P
+Raj Yadav | | Chief Electoral Officer; Commissioner-cum-Secretary, Tourism and Civil Aviation | as of 2026-12 | a | P
+Tshewang Gyachho Bhutia | | Secretary, Health and Family Welfare | as of 2026-12 | a | P
+Karma D. Youtso | SCS | Secretary, Commerce and Industries | as of 2026-12 | a | P

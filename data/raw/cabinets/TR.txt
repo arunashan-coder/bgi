@@ -1,0 +1,15 @@
+#URL https://www.oneindia.com/tripura-cabinet-ministers-list/
+#T Tripura cabinet ministers list
+#PUB Oneindia
+#VS O
+#ASOF 2022 list (stale; later expansions not captured)
+#PARTYNOTE Aggregator list dated 2022. The council was re-sworn in March 2023 and expanded later; treat as indicative only.
+Manik Saha | BJP | CM | Home, Health and Family Welfare, Public Works, all unallocated
+Ratan Lal Nath | BJP | Cabinet | Power, Agriculture, Law and Parliamentary Affairs, Election
+Pranajit Singha Roy | BJP | Cabinet | Finance, Planning and Coordination, IT
+Santana Chakma | BJP | Cabinet | Industries and Commerce, Jails, OBC Welfare
+Sushanta Chowdhury | BJP | Cabinet | Food and Civil Supplies, Transport, Tourism
+Tinku Roy | BJP | Cabinet | Youth Affairs and Sports, Social Welfare, Labour
+Bikash Debbarma | BJP | Cabinet | Tribal Welfare, Handloom, Handicrafts and Sericulture, Statistics
+Sudhanshu Das | BJP | Cabinet | SC Welfare, Animal Resources, Fisheries
+Sukla Charan Noatia | IPFT | Cabinet | Co-operation, Tribal Welfare (TRP and PTG), Minorities Welfare

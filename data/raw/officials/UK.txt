@@ -1,0 +1,11 @@
+#SRC a | Uttarakhand transfers 34 IAS, IPS, PCS and Secretariat Service officers (26 Nov 2026) | Indian Masterminds | https://indianmasterminds.com/news/uttarakhand-transfers-34-ias-ips-pcs-officers-2026-253476/
+#SRC b | Uttarakhand 32 IAS officers reshuffled, full list | Indian Masterminds | https://indianmasterminds.com/news/uttarakhand-32-ias-officers-reshuffled-check-full-list-here-94487
+#SRC c | Uttarakhand: 6 IAS and 1 PCS officer transferred; Arvind Singh Transport Commissioner | Indian Masterminds | https://indianmasterminds.com/news/bureaucracy-news/uttarakhand-6-ias-and-1-pcs-officer-transferred-ias-arvind-singh-appointed-as-commissioner-of-transport/
+#SRC d | Six IAS transferred in Uttarakhand; Meenakshi Sundaram appointed Secretary, CM | eGov (Elets) | https://egov.eletsonline.com/2024/01/six-ias-transferred-in-uttarakhand-meenakshi-sundaram-appointed-secretary-cm/
+Ramesh Kumar Sudhanshu | 1997 | Principal Secretary to the Chief Minister; Principal Secretary, Forest, Environment and Climate Change | date not stated | b | S
+R. Meenakshi Sundaram | 2001 | Secretary to the Chief Minister; Energy, Labour, Planning, Housing; MD, Uttarakhand Investment and Infrastructure Development Board | date not stated | b,d | X
+Lalrinliana Fanai | 1997 | Principal Secretary, Food, Civil Supplies and Consumer Affairs; additional charge Excise | 2026-11-26 | a | S
+Dilip Jawalkar | 2003 | Secretary (relieved of additional Finance charge, Nov 2026) | 2026-11-26 | a | S
+Manuj Goyal | 2014 | Additional Secretary, Finance | 2026-11-26 | a | S
+Rohit Meena | | Director General and Commissioner, Industries | date not stated | c | S
+Arvind Singh | | Transport Commissioner | date not stated | c | S

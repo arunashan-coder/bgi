@@ -1,0 +1,23 @@
+#URL https://parliamentaryaffairs.assam.gov.in/sites/default/files/public_utility/Portfolio%202026%20Notification.pdf
+#T Allocation of portfolios, Governor of Assam (Parliamentary Affairs Department notification, Jun 2026); cross-checked with The Sentinel, 9 Jun 2026
+#PUB Government of Assam
+#VS X
+#ASOF 2026-06-08
+#PARTYNOTE Party not stated in the source; NDA council (BJP, AGP, BPF). Two berths vacant as of June 2026.
+Himanta Biswa Sarma | BJP | CM | Home and Political, Public Works (Buildings, NH, Roads), Information and Public Relations, Power, all unallotted
+Ajanta Neog | BJP | Cabinet | Tourism, Women and Child Development
+Atul Bora | AGP | Cabinet | Panchayat and Rural Development, Assam Accord Implementation, Excise, Border Protection
+Rameswar Teli | BJP | Cabinet | Transformation and Development, Labour Welfare and Tea Tribes, Adivasi Welfare
+Charan Boro | BPF | Cabinet | Transport, Welfare of Bodoland
+Ashwini Ray Sarkar | | Cabinet | Social Justice, Soil Conservation, Minorities Welfare
+Ashok Singhal | BJP | Cabinet | Health and Family Welfare, Medical Education and Research
+Bimal Borah | BJP | Cabinet | Cultural Affairs, Industry, Commerce and Public Enterprises, Act East Policy
+Biswajit Daimary | BJP | Cabinet | Handloom, Textiles and Sericulture, Sports and Youth Welfare, Skill and Employment
+Jayanta Mallabaruah | BJP | Cabinet | Finance, Environment and Forest, Mines and Minerals
+Kaushik Rai | | Cabinet | Food and Public Distribution, Consumer Affairs, Housing and Urban Affairs, Co-operation
+Keshab Mahanta | | Cabinet | Revenue and Disaster Management, Science, Technology and Climate Change, General Administration
+Krishnendu Paul | BJP | Cabinet | Public Health Engineering, Hill Areas, Barak Valley Development
+Nilima Devi | | Cabinet | Animal Husbandry and Veterinary, Fisheries
+Pijush Hazarika | BJP | Cabinet | Agriculture, Irrigation, Parliamentary Affairs
+Ranoj Pegu | BJP | Cabinet | School and Higher Education, Tribal Affairs (Plain), IT
+Susanta Borgohain | BJP | Cabinet | Water Resources, Judicial

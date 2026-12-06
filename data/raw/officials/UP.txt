@@ -1,0 +1,9 @@
+#SRC a | UP IAS reshuffle: Alok Kumar-II becomes IIDC, 15 officers moved (31 Oct 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/11/up-ias-reshuffle-alok-kumar-iidc/
+#SRC b | UP transfers 15 IAS officers; Anurag Srivastava appointed Agriculture Production Commissioner (31 Oct 2026) | Indian Masterminds | https://indianmasterminds.com/news/uttar-pradesh-transfers-15-ias-officers-shashi-prakash-goyal-civil-aviation-charge-247235/
+#SRC c | UP transfers 10 senior IAS officers (20 Sep 2026) | UNI | https://www.uniindia.com/north-india/admin-ias-officers-up/186641
+Alok Kumar-II | 1993 | Infrastructure and Industrial Development Commissioner; Additional Chief Secretary, Infrastructure and Industrial Development and NRI | 2026-10-31 | a,b | X
+Anurag Srivastava | 1992 | Agriculture Production Commissioner | 2026-10-31 | a,b | X
+Alok Kumar-III | | Principal Secretary, Planning, Programme Implementation, IT and Electronics; additional charge Finance, Institutional Finance, Externally Aided Projects | 2026-10-31 | a | S
+Ajay Chauhan | | Principal Secretary, Public Works; CEO, UP Expressways Industrial Development Authority (UPEIDA) | 2026-10-31 | a | S
+M.K.S. Sundaram | | Principal Secretary, Agriculture; additional charge Coordination | 2026-10-31 | a | S
+Amit Kumar Ghosh | | Additional Chief Secretary, Higher Education | 2026-09-20 | c | S

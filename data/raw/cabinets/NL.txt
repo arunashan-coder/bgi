@@ -1,0 +1,18 @@
+#URL https://www.oneindia.com/nagaland-cabinet-ministers-list/
+#T Nagaland cabinet ministers list
+#PUB Oneindia
+#VS S
+#ASOF Undated aggregator page (ministry formed Mar 2023)
+#PARTYNOTE Party shown only for the CM; the council is an NDPP-BJP coalition (opposition-less government).
+Neiphiu Rio | NDPP | CM | Finance, Personnel and Administrative Reforms, all unallocated
+T. R. Zeliang | NDPP | DyCM | Planning and Transformation, National Highways
+Yanthungo Patton | BJP | DyCM | Home, Border Affairs
+C. L. John | | Cabinet | Forest, Environment and Climate Change, Village Guards
+G. Kaito Aye | | Cabinet | Roads and Bridges
+Jacob Zhimomi | | Cabinet | Public Health Engineering, Co-operation
+K. G. Kenye | | Cabinet | Power, Parliamentary Affairs
+Metsubo Jamir | | Cabinet | Rural Development
+P. Bashangmongba Chang | | Cabinet | Housing, Mechanical Engineering
+P. Paiwang Konyak | | Cabinet | Health and Family Welfare
+Salhoutuonuo Kruse | | Cabinet | Women Resource Development, Horticulture
+Temjen Imna Along | BJP | Cabinet | Tourism, Higher Education

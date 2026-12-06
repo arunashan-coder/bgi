@@ -1,0 +1,17 @@
+#URL https://en.wikipedia.org/wiki/Second_Conrad_Sangma_ministry
+#T Second Conrad Sangma ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2025-09-16
+Conrad Sangma | NPP | CM | Cabinet Affairs, Elections, Finance, Forests and Environment, Home (Political), IT, Mining and Geology, Personnel, Planning, Investment Promotion, Social Welfare
+Prestone Tynsong | NPP | DyCM | District Council Affairs, Home (Police), Parliamentary Affairs, Public Works (Roads and Buildings)
+Sniawbhalang Dhar | NPP | DyCM | Commerce and Industries, Prisons, Transport, Urban Affairs
+Marcuise Marak | NPP | Cabinet | Housing, Public Health Engineering, Soil and Water Conservation
+Sanbor Shullai | BJP | Cabinet | Animal Husbandry and Veterinary, Printing and Stationery, Arts and Culture, Legal Metrology
+Sosthenes Sohtun | NPP | Cabinet | Secretariat Administration, Community and Rural Development, General Administration
+Timothy Shira | NPP | Cabinet | Fisheries, Agriculture and Farmers Welfare, Tourism
+Wailadmiki Shylla | NPP | Cabinet | Health and Family Welfare, Home (Passport), Sports and Youth Affairs
+Lahkmen Rymbui | UDP | Cabinet | Information and Public Relations, Law, Revenue and Disaster Management, Education
+Metbah Lyngdoh | UDP | Cabinet | Textiles, Water Resources, Power, Taxation
+Methodius Dkhar | HSPDP | Cabinet | Co-operation, Food and Civil Supplies, Labour, Employment and Skill, Registration
+Brening Sangma | NPP | Cabinet | Home (Civil Defence and Home Guards), Excise, Border Areas Development

@@ -1,0 +1,1204 @@
+[
+ {
+  "id": "MH",
+  "fy": "2026-27 BE",
+  "netExp": 769467,
+  "capOutlay": 97498,
+  "fd": 150491,
+  "fdPct": 2.8,
+  "rd": -40552,
+  "debtPct": 20.4,
+  "gsdp": 5408594,
+  "committedPctRR": 55,
+  "src": [
+   "S21",
+   "S47"
+  ],
+  "vs": "X",
+  "top": [
+   [
+    "Education, sports, arts and culture",
+    108467
+   ],
+   [
+    "Transport",
+    53928
+   ],
+   [
+    "Social welfare and nutrition",
+    53430
+   ],
+   [
+    "Rural development",
+    39294
+   ],
+   [
+    "Agriculture and allied",
+    39160
+   ],
+   [
+    "Health and family welfare",
+    37456
+   ]
+  ],
+  "notes": [
+   "Presented 6 Mar 2026 by CM Devendra Fadnavis (Finance portfolio after Ajit Pawar's death).",
+   "Farm loan waiver up to Rs 2 lakh; incentive up to Rs 50,000 for regular repayers.",
+   "Mukhyamantri Mazi Ladki Bahin Yojana: Rs 26,500 crore, down 31% from RE 2025-26.",
+   "MMR waterways network planned to expand from 125 km to 340 km.",
+   "State cyber security policy and an advanced state data centre in Nagpur."
+  ]
+ },
+ {
+  "id": "GJ",
+  "fy": "2026-27 BE",
+  "netExp": 360122,
+  "capOutlay": 107160,
+  "fd": 65520,
+  "fdPct": 2,
+  "rd": 25587,
+  "debtPct": 14.7,
+  "gsdp": 3324676,
+  "src": [
+   "S22"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education, sports, arts and culture",
+    51796
+   ],
+   [
+    "Transport",
+    29929
+   ],
+   [
+    "Urban development",
+    28646
+   ],
+   [
+    "Health and family welfare",
+    24920
+   ],
+   [
+    "Irrigation and flood control",
+    19589
+   ]
+  ],
+  "notes": [
+   "Presented 18 Feb 2026 by Finance Minister Kanubhai Desai.",
+   "Regional economic plan for six regions: Rs 6,600 crore.",
+   "Metro rail in Ahmedabad and Surat: Rs 2,217 crore."
+  ]
+ },
+ {
+  "id": "KA",
+  "fy": "2026-27 BE",
+  "netExp": 412688,
+  "capOutlay": 71924,
+  "fd": 97448,
+  "fdPct": 2.9,
+  "rd": -22957,
+  "debtPct": 25,
+  "gsdp": 3305500,
+  "src": [
+   "S23"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    44054
+   ]
+  ],
+  "notes": [
+   "Presented 6 Mar 2026 by then CM Siddaramaiah; government led by D. K. Shivakumar from 3 Jun 2026.",
+   "Recruitment drive for 56,432 posts including 15,000 teachers."
+  ]
+ },
+ {
+  "id": "TG",
+  "fy": "2026-27 BE",
+  "netExp": 301209,
+  "capOutlay": 47267,
+  "fd": 58459,
+  "fdPct": 3,
+  "rd": 6858,
+  "debtPct": 28.7,
+  "gsdp": 1961701,
+  "src": [
+   "S24"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Six guarantees (transfers)",
+    50713
+   ]
+  ],
+  "notes": [
+   "Presented 20 Mar 2026 by Deputy CM Mallu Bhatti Vikramarka.",
+   "CM Overseas Employment Programme: skilling, language and visa guidance for youth seeking jobs abroad."
+  ]
+ },
+ {
+  "id": "TN",
+  "fy": "2026-27 BE",
+  "netExp": 472585,
+  "capOutlay": 56985,
+  "fd": 121819,
+  "fdPct": 3,
+  "rd": -55775,
+  "debtPct": 27,
+  "gsdp": 4067312,
+  "src": [
+   "S25"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Vetri Laptop Scheme",
+    2000
+   ]
+  ],
+  "notes": [
+   "Presented 5 Aug 2026 by Finance Minister N. Marie Wilson (first TVK-led budget).",
+   "AI Industry Development Program aims to skill five lakh youth by 2031.",
+   "AI and innovation city 'Arivagam' announced."
+  ]
+ },
+ {
+  "id": "UP",
+  "fy": "2026-27 BE",
+  "netExp": 850901,
+  "capOutlay": 177744,
+  "fd": 118481,
+  "fdPct": 3,
+  "rd": 64458,
+  "debtPct": 23.1,
+  "gsdp": 3975500,
+  "src": [
+   "S73"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education, sports, arts and culture",
+    108154
+   ],
+   [
+    "Energy",
+    56621
+   ],
+   [
+    "Health and family welfare",
+    53326
+   ],
+   [
+    "Transport",
+    50391
+   ],
+   [
+    "Rural development",
+    49044
+   ]
+  ],
+  "notes": [
+   "Presented 11 Feb 2026 by Finance Minister Suresh Kumar Khanna.",
+   "Sardar Vallabh Bhai Patel Employment and Industrial Zone scheme: Rs 575 crore.",
+   "More capacity at skill development centres and new centres, including women-only centres.",
+   "Missions for emerging technologies and AI; data centre clusters; digital entrepreneurship programme."
+  ]
+ },
+ {
+  "id": "AP",
+  "fy": "2026-27 BE",
+  "netExp": 310058,
+  "capOutlay": 48698,
+  "fd": 75868,
+  "fdPct": 3.8,
+  "rd": -22003,
+  "debtPct": 36,
+  "gsdp": 1975073,
+  "src": [
+   "S72"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Welfare of SC, ST, OBC and minorities",
+    52855
+   ],
+   [
+    "Education, sports, arts and culture",
+    35673
+   ],
+   [
+    "Rural development",
+    20610
+   ],
+   [
+    "Health and family welfare",
+    19630
+   ],
+   [
+    "Irrigation and flood control",
+    16734
+   ]
+  ],
+  "notes": [
+   "Presented 14 Feb 2026 by Finance Minister Payyavula Keshav.",
+   "Andhra Pradesh Wealth Fund (sovereign wealth fund) announced.",
+   "Free electricity for weavers; police modernisation."
+  ]
+ },
+ {
+  "id": "RJ",
+  "fy": "2026-27 BE",
+  "netExp": 405632,
+  "capOutlay": 53978,
+  "fd": 79493,
+  "fdPct": 3.7,
+  "rd": -24314,
+  "debtPct": 36.8,
+  "gsdp": 2152100,
+  "src": [
+   "S74"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education, sports, arts and culture",
+    68989
+   ],
+   [
+    "Energy",
+    42752
+   ],
+   [
+    "Rural development",
+    32948
+   ],
+   [
+    "Health and family welfare",
+    32526
+   ],
+   [
+    "Social welfare and nutrition",
+    26495
+   ]
+  ],
+  "notes": [
+   "Presented 11 Feb 2026 by Deputy CM Diya Kumari.",
+   "Mukhyamantri Yuva Swarojgar: self-employment for about one lakh youths, full interest subsidy on loans up to Rs 10 lakh, Rs 1,000 crore."
+  ]
+ },
+ {
+  "id": "OD",
+  "fy": "2026-27 BE",
+  "netExp": 288000,
+  "capOutlay": 72100,
+  "fd": 38800,
+  "fdPct": 3.5,
+  "rd": 33000,
+  "debtPct": 14.1,
+  "gsdp": 1107391,
+  "src": [
+   "S75"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education, sports, arts and culture",
+    38397
+   ],
+   [
+    "Social welfare and nutrition",
+    32605
+   ],
+   [
+    "Rural development",
+    24353
+   ],
+   [
+    "Health and family welfare",
+    22505
+   ],
+   [
+    "Agriculture and allied",
+    22039
+   ]
+  ],
+  "notes": [
+   "Presented 20 Feb 2026 by CM Mohan Charan Majhi.",
+   "Chief Minister Smart City Mission; profession tax abolished.",
+   "Union Budget names NW-5 in Odisha (Talcher-Angul to Paradeep and Dhamra) as the first of 20 new National Waterways."
+  ]
+ },
+ {
+  "id": "HR",
+  "fy": "2026-27 BE",
+  "netExp": 187556,
+  "capOutlay": 21757,
+  "fd": 40293,
+  "fdPct": 2.7,
+  "rd": -13188,
+  "debtPct": 25.8,
+  "gsdp": 1518223,
+  "src": [
+   "S76"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education, sports, arts and culture",
+    22736
+   ],
+   [
+    "Social welfare and nutrition",
+    20110
+   ],
+   [
+    "Health and family welfare",
+    12840
+   ],
+   [
+    "Agriculture and allied",
+    9790
+   ],
+   [
+    "Rural development",
+    8785
+   ]
+  ],
+  "notes": [
+   "Presented 2 Mar 2026 by CM Nayab Singh Saini.",
+   "SAKSHAM Fund Rs 500 crore for city infrastructure; Empowerment Fund Rs 500 crore for old industrial areas.",
+   "Employment subsidy for industries hiring local youth raised to Rs 1 lakh per employee per year."
+  ]
+ },
+ {
+  "id": "KL",
+  "fy": "2026-27 BE",
+  "netExp": 227567,
+  "capOutlay": 19718,
+  "fd": 56405,
+  "fdPct": 3.5,
+  "rd": -35355,
+  "debtPct": 34,
+  "gsdp": 1629073,
+  "src": [
+   "S77"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education, sports, arts and culture",
+    30525
+   ],
+   [
+    "Social welfare and nutrition",
+    19605
+   ],
+   [
+    "Health and family welfare",
+    12078
+   ],
+   [
+    "Rural development",
+    9446
+   ],
+   [
+    "Agriculture and allied",
+    8772
+   ]
+  ],
+  "notes": [
+   "Presented 19 Jun 2026 by CM V. D. Satheesan (new UDF government).",
+   "Mission Samudra: integrated road, sea, rail and inland-waterway logistics with manufacturing zones, Rs 400 crore; a Maritime Policy to be formulated.",
+   "Kerala MSME Growth Scheme: Rs 100 crore.",
+   "Guarantees Rs 73,344 crore (about 6% of GSDP) outside debt."
+  ]
+ },
+ {
+  "id": "WB",
+  "fy": "2026-27 BE",
+  "netExp": 384169,
+  "capOutlay": 40930,
+  "fd": 62421,
+  "fdPct": 2.9,
+  "rd": -21984,
+  "debtPct": 38,
+  "gsdp": 2148244,
+  "src": [
+   "S78"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Social welfare and nutrition",
+    63894
+   ],
+   [
+    "Education, sports, arts and culture",
+    54798
+   ],
+   [
+    "Health and family welfare",
+    25530
+   ],
+   [
+    "Rural development",
+    24555
+   ],
+   [
+    "Agriculture and allied",
+    19900
+   ]
+  ],
+  "notes": [
+   "Presented 22 Jun 2026 by Finance Minister Swapan Dasgupta (new BJP government).",
+   "Capital outlay up 55% over RE 2025-26.",
+   "New startup policy: Rs 40 crore incubation fund and Rs 60 crore venture capital fund."
+  ]
+ },
+ {
+  "id": "BR",
+  "fy": "2026-27 BE",
+  "netExp": 324925,
+  "capOutlay": 39377,
+  "fd": 39112,
+  "fdPct": 3,
+  "rd": 1143,
+  "debtPct": 34,
+  "gsdp": 1309155,
+  "src": [
+   "S79"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    70141
+   ],
+   [
+    "Rural development",
+    30387
+   ],
+   [
+    "Social welfare",
+    24710
+   ],
+   [
+    "Health",
+    20230
+   ],
+   [
+    "Energy",
+    18649
+   ]
+  ],
+  "notes": [
+   "Presented by Finance Minister Bijendra Prasad Yadav on 3 Feb 2026.",
+   "Announces five expressways, a manufacturing cluster at Gaya, a defence corridor, a pharma park and a fintech city."
+  ]
+ },
+ {
+  "id": "MP",
+  "fy": "2026-27 BE",
+  "netExp": 388923,
+  "capOutlay": 78920,
+  "fd": 71458,
+  "fdPct": 3.9,
+  "rd": 44,
+  "debtPct": 32.5,
+  "gsdp": 1848274,
+  "src": [
+   "S80"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    52917
+   ],
+   [
+    "Social welfare",
+    40400
+   ],
+   [
+    "Energy",
+    31843
+   ],
+   [
+    "Health",
+    24001
+   ],
+   [
+    "Rural development",
+    23579
+   ]
+  ],
+  "notes": [
+   "Presented by Deputy CM Jagdish Devda on 18 Feb 2026.",
+   "Indore-Pithampur Economic Corridor allotted Rs 2,360 crore; telecom manufacturing zone in Gwalior; Space Tech Policy 2026."
+  ]
+ },
+ {
+  "id": "CG",
+  "fy": "2026-27 BE",
+  "netExp": 172000,
+  "capOutlay": 26500,
+  "fd": 28900,
+  "fdPct": 4.1,
+  "rd": -2000,
+  "debtPct": 21.4,
+  "gsdp": 709553,
+  "src": [
+   "S81"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Agriculture",
+    30708
+   ],
+   [
+    "Education",
+    27068
+   ],
+   [
+    "Social welfare",
+    13323
+   ],
+   [
+    "Health",
+    11153
+   ],
+   [
+    "Rural development",
+    9586
+   ]
+  ],
+  "notes": [
+   "Presented by Finance Minister O.P. Choudhary on 24 Feb 2026."
+  ]
+ },
+ {
+  "id": "PB",
+  "fy": "2026-27 BE",
+  "netExp": 166711,
+  "capOutlay": 18381,
+  "fd": 39971,
+  "fdPct": 4.1,
+  "rd": -21955,
+  "debtPct": 45.1,
+  "gsdp": 980635,
+  "src": [
+   "S82"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    21503
+   ],
+   [
+    "Social welfare",
+    18775
+   ],
+   [
+    "Agriculture",
+    15281
+   ],
+   [
+    "Police",
+    9214
+   ],
+   [
+    "Health",
+    7787
+   ]
+  ],
+  "notes": [
+   "Presented by Finance Minister Harpal Singh Cheema on 8 Mar 2026.",
+   "Highest liabilities ratio among the states profiled here."
+  ]
+ },
+ {
+  "id": "UK",
+  "fy": "2026-27 BE",
+  "netExp": 83543,
+  "capOutlay": 18153,
+  "fd": 15989,
+  "fdPct": 3.7,
+  "rd": 2536,
+  "debtPct": 28.5,
+  "gsdp": 427716,
+  "src": [
+   "S83"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    13201
+   ],
+   [
+    "Agriculture",
+    6078
+   ],
+   [
+    "Rural development",
+    5533
+   ],
+   [
+    "Health",
+    4916
+   ],
+   [
+    "Social welfare",
+    4556
+   ]
+  ],
+  "notes": [
+   "Presented by CM Pushkar Singh Dhami on 9 Mar 2026.",
+   "CM Hub and a Single Point of Contact skilling model linking polytechnics and ITIs."
+  ]
+ },
+ {
+  "id": "JH",
+  "fy": "2026-27 BE",
+  "netExp": 150106,
+  "capOutlay": 24791,
+  "fd": 13596,
+  "fdPct": 2.2,
+  "rd": 15358,
+  "debtPct": 25.8,
+  "gsdp": 624868,
+  "src": [
+   "S84"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Social welfare",
+    24900
+   ],
+   [
+    "Rural development",
+    19687
+   ],
+   [
+    "Education",
+    19320
+   ],
+   [
+    "Police",
+    8291
+   ],
+   [
+    "Health",
+    7997
+   ]
+  ],
+  "notes": [
+   "Presented by Finance Minister Radha Krishna Kishore on 24 Feb 2026.",
+   "23 polytechnics to be upgraded as Jharkhand Institutes of Technology."
+  ]
+ },
+ {
+  "id": "GA",
+  "fy": "2026-27 BE",
+  "netExp": 28061,
+  "capOutlay": 6083,
+  "fd": 4422,
+  "fdPct": 3.4,
+  "rd": 1667,
+  "debtPct": 29.3,
+  "gsdp": 131000,
+  "src": [
+   "S85"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Energy",
+    5068
+   ],
+   [
+    "Education",
+    3868
+   ],
+   [
+    "Health",
+    2210
+   ],
+   [
+    "Transport",
+    1892
+   ],
+   [
+    "Water supply",
+    1215
+   ]
+  ],
+  "notes": [
+   "Presented by CM Pramod Sawant on 6 Mar 2026.",
+   "Mukhyamantri Export Incentive Scheme: up to Rs 4 lakh a year for 50 MSMEs.",
+   "Skill Enhancement Scheme under the Startup Policy 2025."
+  ]
+ },
+ {
+  "id": "HP",
+  "fy": "2026-27 BE",
+  "netExp": 50088,
+  "capOutlay": 3090,
+  "fd": 9698,
+  "fdPct": 3.5,
+  "rd": -6577,
+  "debtPct": 40.5,
+  "gsdp": 277497,
+  "src": [
+   "S86"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    9806
+   ],
+   [
+    "Transport",
+    3297
+   ],
+   [
+    "Health",
+    3203
+   ],
+   [
+    "Agriculture",
+    2407
+   ],
+   [
+    "Social welfare",
+    2185
+   ]
+  ],
+  "notes": [
+   "Presented by CM Sukhvinder Singh Sukhu on 21 Mar 2026.",
+   "Capital outlay is about 6% of spending, the lowest share among states profiled here."
+  ]
+ },
+ {
+  "id": "AS",
+  "fy": "2026-27 BE",
+  "netExp": 148029,
+  "capOutlay": 29451,
+  "fd": 26186,
+  "fdPct": 3,
+  "rd": 0,
+  "debtPct": 24,
+  "gsdp": 871451,
+  "src": [
+   "S87"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    25873
+   ],
+   [
+    "Social welfare",
+    11934
+   ],
+   [
+    "Transport",
+    11504
+   ],
+   [
+    "Health",
+    8998
+   ],
+   [
+    "Police",
+    7140
+   ]
+  ],
+  "notes": [
+   "Presented by Finance Minister Jayanta Mallabaruah on 10 Jul 2026, after the April 2026 election.",
+   "Roads capital spending Rs 10,042 crore; Guwahati growth centre Rs 2,100 crore."
+  ]
+ },
+ {
+  "id": "TR",
+  "fy": "2026-27 BE",
+  "netExp": 33668,
+  "capOutlay": 8394,
+  "fd": 6752,
+  "fdPct": null,
+  "rd": 1616,
+  "debtPct": null,
+  "gsdp": null,
+  "src": [
+   "S88"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    4318
+   ],
+   [
+    "Rural development",
+    3163
+   ],
+   [
+    "Police",
+    2693
+   ],
+   [
+    "Agriculture",
+    2071
+   ],
+   [
+    "Social welfare",
+    2033
+   ]
+  ],
+  "notes": [
+   "Presented by Finance Minister Pranajit Singha Roy on 16 Mar 2026.",
+   "Agartala AI City; overseas placement scheme for nursing, ITI and diploma students.",
+   "GSDP and ratios not stated in the PRS analysis."
+  ]
+ },
+ {
+  "id": "ML",
+  "fy": "2026-27 BE",
+  "netExp": 29292,
+  "capOutlay": 7439,
+  "fd": 2672,
+  "fdPct": 3.5,
+  "rd": 4771,
+  "debtPct": 42,
+  "gsdp": 76320,
+  "src": [
+   "S89"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    4267
+   ],
+   [
+    "Transport",
+    3020
+   ],
+   [
+    "Health",
+    2467
+   ],
+   [
+    "Rural development",
+    2005
+   ],
+   [
+    "Agriculture",
+    1710
+   ]
+  ],
+  "notes": [
+   "Presented by CM Conrad Sangma on 23 Feb 2026.",
+   "CM ELEVATE schemes for young entrepreneurs."
+  ]
+ },
+ {
+  "id": "MZ",
+  "fy": "2026-27 BE",
+  "netExp": 16684,
+  "capOutlay": 2588,
+  "fd": 1669,
+  "fdPct": 3.8,
+  "rd": 900,
+  "debtPct": 43.5,
+  "gsdp": 43817,
+  "src": [
+   "S90"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    2283
+   ],
+   [
+    "Rural development",
+    1322
+   ],
+   [
+    "Energy",
+    1003
+   ],
+   [
+    "Agriculture",
+    940
+   ],
+   [
+    "Health",
+    909
+   ]
+  ],
+  "notes": [
+   "Presented by CM Lalduhoma on 26 Feb 2026."
+  ]
+ },
+ {
+  "id": "NL",
+  "fy": "2026-27 BE",
+  "netExp": 20952,
+  "capOutlay": 2978,
+  "fd": 1455,
+  "fdPct": 3,
+  "rd": 1522,
+  "debtPct": 41.03,
+  "gsdp": 48500,
+  "src": [
+   "S91"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    2881
+   ],
+   [
+    "Police",
+    2138
+   ],
+   [
+    "Agriculture",
+    1336
+   ],
+   [
+    "Transport",
+    1099
+   ],
+   [
+    "Rural development",
+    1094
+   ]
+  ],
+  "notes": [
+   "Presented by CM Neiphiu Rio on 26 Mar 2026.",
+   "Agro-based Produce Logistic Support Scheme, Rs 5 crore; Apprenticeship and Placement Exchange."
+  ]
+ },
+ {
+  "id": "SK",
+  "fy": "2026-27 BE",
+  "netExp": 17630,
+  "capOutlay": 5895,
+  "fd": 5251,
+  "fdPct": 8.3,
+  "rd": 645,
+  "debtPct": 30,
+  "gsdp": 62962,
+  "src": [
+   "S92"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    2236
+   ],
+   [
+    "Agriculture",
+    1278
+   ],
+   [
+    "Energy",
+    1145
+   ],
+   [
+    "Health",
+    996
+   ],
+   [
+    "Transport",
+    975
+   ]
+  ],
+  "notes": [
+   "Presented by CM Prem Singh Tamang on 20 Jul 2026.",
+   "Source inconsistency: the PRS text gives GSDP Rs 62,962 crore, its table Rs 62,973 crore. The text figure is used."
+  ]
+ },
+ {
+  "id": "AR",
+  "fy": "2026-27 BE",
+  "netExp": 35295,
+  "capOutlay": 8231,
+  "fd": 4551,
+  "fdPct": 11,
+  "rd": 3672,
+  "debtPct": 35.1,
+  "gsdp": 41341,
+  "src": [
+   "S93"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Transport",
+    3334
+   ],
+   [
+    "Education",
+    3295
+   ],
+   [
+    "Agriculture",
+    2161
+   ],
+   [
+    "Energy",
+    2143
+   ],
+   [
+    "Police",
+    2011
+   ]
+  ],
+  "notes": [
+   "Presented by Deputy CM Chowna Mein on 10 Mar 2026.",
+   "ARUN MSME Mission."
+  ]
+ },
+ {
+  "id": "MN",
+  "fy": "2026-27 BE",
+  "netExp": 24528,
+  "capOutlay": 4716,
+  "fd": 1421,
+  "fdPct": 2.1,
+  "rd": 3295,
+  "debtPct": 29,
+  "gsdp": 68823,
+  "src": [
+   "S94"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    3232
+   ],
+   [
+    "Police",
+    2739
+   ],
+   [
+    "Social welfare",
+    1806
+   ],
+   [
+    "Rural development",
+    1511
+   ],
+   [
+    "Health",
+    1423
+   ]
+  ],
+  "notes": [
+   "Presented by CM Khemchand on 9 Mar 2026.",
+   "PRS reports 44% of sanctioned government posts vacant."
+  ]
+ },
+ {
+  "id": "DL",
+  "fy": "2026-27 BE",
+  "netExp": 99446,
+  "capOutlay": 17624,
+  "fd": 16966,
+  "fdPct": null,
+  "rd": 9092,
+  "debtPct": null,
+  "gsdp": null,
+  "src": [
+   "S95"
+  ],
+  "vs": "S",
+  "top": [
+   [
+    "Education",
+    19066
+   ],
+   [
+    "Health",
+    13034
+   ],
+   [
+    "Transport",
+    10303
+   ],
+   [
+    "Social welfare",
+    10200
+   ],
+   [
+    "Energy",
+    3938
+   ]
+  ],
+  "notes": [
+   "Presented by CM Rekha Gupta on 24 Mar 2026.",
+   "New Warehousing Policy; Startup, Semiconductor and Drone policies.",
+   "GSDP and ratios not stated in the PRS analysis."
+  ]
+ },
+ {
+  "id": "JK",
+  "fy": "2026-27 BE",
+  "netExp": 105958,
+  "capOutlay": 25236,
+  "fd": 14685,
+  "fdPct": 4.6,
+  "rd": 9378,
+  "debtPct": 48,
+  "gsdp": 315822,
+  "src": [
+   "S96"
+  ],
+  "vs": "S",
+  "top": [],
+  "notes": [
+   "Presented by CM Omar Abdullah on 6 Feb 2026.",
+   "Liabilities figure is the end of 2024-25, not 2026-27.",
+   "No sector ranking published in the PRS analysis."
+  ]
+ },
+ {
+  "id": "PY",
+  "fy": "2026-27 BE",
+  "netExp": 13249,
+  "capOutlay": null,
+  "fd": 1284,
+  "fdPct": 2.1,
+  "rd": -150,
+  "debtPct": null,
+  "gsdp": 61460,
+  "src": [
+   "S97"
+  ],
+  "vs": "S",
+  "top": [],
+  "notes": [
+   "Presented by CM N. Rangasamy on 24 Aug 2026, after the April 2026 election.",
+   "Capital outlay, liabilities and sector allocations not stated in the PRS analysis."
+  ]
+ }
+]

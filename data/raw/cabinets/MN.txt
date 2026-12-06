@@ -1,0 +1,11 @@
+#URL https://en.wikipedia.org/wiki/Yumnam_Khemchand_Singh_ministry
+#T Yumnam Khemchand Singh ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2026-03-04
+#PARTYNOTE Source page lists only these five; any later expansion is not captured.
+Yumnam Khemchand Singh | BJP | CM | Finance, Personnel, Planning, General Administration, Vigilance, IT, all unassigned
+Nemcha Kipgen | BJP | DyCM | Rural Development and Panchayati Raj, Tribal Affairs and Hills
+Losii Dikho | NPF | DyCM | Public Health Engineering, Forest, Environment and Climate Change
+Govindas Konthoujam | BJP | Cabinet | Home, Youth Affairs and Sports
+Khuraijam Loken Singh | NPP | Cabinet | Arts and Culture, Tourism

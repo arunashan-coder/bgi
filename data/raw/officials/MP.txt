@@ -1,0 +1,14 @@
+#SRC a | MP govt transfers 20 IAS officials; ACS to CM Neeraj Mandloi gets GIS 2027 charge (25 Jul 2026) | ThePrint (PTI) | https://theprint.in/india/mp-govt-transfers-20-ias-officials-acs-to-cm-neeraj-mandloi-gets-gis-2027-charge/2996289/
+#SRC b | MP transfers 20 IAS officers, reshuffles 6 collectors (Jul 2026) | Indian Masterminds | https://indianmasterminds.com/news/mp-ias-transfers-20-officers-6-collectors-reshuffle-219217/
+#SRC c | MP govt transfers 11 IAS officers (Feb 2026) | News Arena | https://newsarenaindia.com/states/mp-govt-transfers-11-ias-officers-cong-raises-concern/69977
+#SRC d | Madhya Pradesh transfers senior IAS officers with Neeraj Mandloi leading the list (Jul 2025) | eGov (Elets) | https://egov.eletsonline.com/2025/07/madhya-pradesh-transfers-senior-ias-officers-with-neeraj-mandloi-leading-the-list/
+Neeraj Mandloi | 1993 | Additional Chief Secretary to the Chief Minister; Industries and MSME; in charge of Global Investors Summit 2027 | 2026-07-25 | a,b,d | X
+Raghavendra Singh | | Principal Secretary, Forest; additional charge Happiness Department (moved from Industries) | 2026-07-25 | a,b | X
+John Kingsley | | Secretary, Industries | 2026-07-25 | b | S
+Sandeep Yadav | | Principal Secretary, Water Resources | 2026-07-25 | b | S
+K.C. Gupta | | Additional Chief Secretary, Horticulture | 2026-07-25 | b | S
+Sudam Khade | | Secretary to the Chief Minister | 2026-07-25 | b | S
+Kumar Purushottam | | Additional Secretary, Chief Minister's Office; Mandi Board | 2026-07-25 | b | S
+Bhaskar Lakshakar | | Divisional Commissioner, Indore | 2026-07-25 | b | S
+Manish Singh | | Commissioner, Public Relations; additional charge Transport | 2026-02-14 | c | S
+Sanjay Kumar Shukla | | Additional Chief Secretary, General Administration | 2025-07 | d | S

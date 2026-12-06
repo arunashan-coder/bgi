@@ -1,0 +1,26 @@
+#URL https://en.wikipedia.org/wiki/Satheesan_ministry
+#T Satheesan ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2026-05-31
+V. D. Satheesan | INC | CM | General Administration, Finance, Law, Planning, Ports, Disaster Management, Railways, Metro Rail
+Ramesh Chennithala | INC | Cabinet | Home, Vigilance, Prisons, Fire and Rescue, Coir
+K. Muraleedharan | INC | Cabinet | Health, Family Welfare, Ayush, Devaswom, Medical Education
+Sunny Joseph | INC | Cabinet | Electricity, Environment, Parliamentary Affairs, ANERT
+Shibu Baby John | RSP | Cabinet | Forests and Wildlife, Skill Development, Cashew Industry
+Mons Joseph | KEC | Cabinet | Irrigation, Water Supply, Housing, CADA
+Anoop Jacob | KC(J) | Cabinet | Food and Civil Supplies, Consumer Affairs, Legal Metrology
+P. K. Kunhalikutty | IUML | Cabinet | Industries and Commerce, IT, Artificial Intelligence, Start Ups, Mining and Geology, Handlooms and Textiles
+C. P. John | CMP | Cabinet | Road Transport, Motor Vehicles, Water Transport
+A. P. Anil Kumar | INC | Cabinet | Revenue, Survey and Land Records, Land Reforms
+N. Samsudheen | IUML | Cabinet | General Education, Minority Welfare, Literacy, Waqf and Hajj
+Roji M. John | INC | Cabinet | Collegiate and Technical Education, Entrance Examinations, NCC, ASAP Kerala
+P. C. Vishnunadh | INC | Cabinet | Tourism, Culture, Film Development
+Bindhu Krishna | INC | Cabinet | Labour, Dairy Development, Women and Child Development, Animal Husbandry
+M. Liju | INC | Cabinet | Excise, Co-operation
+K. M. Shaji | IUML | Cabinet | Local Self Governments, Town Planning, Rural Development
+P. K. Basheer | IUML | Cabinet | Public Works
+V. E. Abdul Gafoor | IUML | Cabinet | Fisheries, Harbour Engineering, Social Justice
+T. Siddique | INC | Cabinet | Agriculture, Soil Conservation, Warehousing
+K. A. Thulasi | INC | Cabinet | SC, ST and Backward Classes Development
+O. J. Janeesh | INC | Cabinet | Sports, Youth Affairs, Registration, Archaeology, Museums, Archives

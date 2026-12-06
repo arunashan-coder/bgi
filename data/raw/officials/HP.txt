@@ -1,0 +1,11 @@
+#SRC a | Himachal Pradesh transfers 17 IAS, 22 HPAS officers; RD Nazeem gets Home (Jul 2026) | Indian Masterminds | https://indianmasterminds.com/news/himachal-ias-hpas-transfers-2026-216217/
+#SRC b | 17 IAS, 22 HAS officers transferred in Himachal; RD Nazeem gets Home, Vigilance | The Tribune | https://www.tribuneindia.com/news/himachal/17-ias-22-has-officers-transferred-in-himachal-rd-nazeem-gets-home-vigilance/
+#SRC c | Himachal govt transfers 5 IAS officers, assigns additional charges (17 Feb 2026) | ThePrint (PTI) | https://theprint.in/india/himachal-govt-transfers-5-ias-officers-assigns-additional-charges/2857285
+#SRC d | Himachal administrative rejig: 18 IAS, 16 HAS officers (6 Jul 2026) | The Tribune | https://www.tribuneindia.com/news/himachal/himachal-administrative-rejig-18-ias-16-has-officers-get-postings-transfers/
+R.D. Nazeem | | Additional Chief Secretary, Home, Vigilance and Power | 2026-07 | a,b | X
+Onkar Sharma | | Additional Chief Secretary, Tribal Development; additional charge Transport | 2026-07 | a,b | X
+Devesh Kumar | | Principal Secretary, Urban Development; also Finance, Planning and Statistics; Animal Husbandry | 2026-07 | a,b | X
+M. Sudha Devi | | Principal Secretary, Health and Personnel; also Forest and Industries | 2026-07 | b | S
+Ashish Singhmar | 2008 | Secretary to the Chief Minister | 2026-02-17 | c | S
+Vivek Bhatia | | Principal Private Secretary to the Chief Minister; additional charge Director, Industries | 2026-07 | b | S
+Abhishek Jain | 2002 | Adviser (Regulatory Reforms), New Delhi; Financial Commissioner (Appeals) | 2026-07-06 | d | S

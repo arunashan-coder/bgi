@@ -1,0 +1,18 @@
+#URL https://www.oneindia.com/jharkhand-cabinet-ministers-list/
+#T Jharkhand cabinet ministers list
+#PUB Oneindia
+#VS S
+#ASOF Undated aggregator page (retrieved 2026-11-25); ministry formed 28 Nov 2024
+#PARTYNOTE Party not stated; the council is a JMM-INC-RJD coalition.
+Hemant Soren | JMM | CM | Administrative Reforms, Home, Public Works, Vigilance
+Radha Krishna Kishore | INC | Cabinet | Finance, Commercial Taxes, Planning and Development, Parliamentary Affairs
+Deepak Birua | JMM | Cabinet | Revenue, Transport
+Chamra Linda | JMM | Cabinet | SC, ST and OBC Welfare
+Sanjay Prasad Yadav | RJD | Cabinet | Labour, Training and Skill Development, Industries
+Ramdas Soren | JMM | Cabinet | School Education and Literacy, Registration
+Irfan Ansari | INC | Cabinet | Health, Public Distribution, Disaster Management
+Hafizul Hasan | JMM | Cabinet | Water Resources, Minority Affairs
+Deepika Pandey Singh | INC | Cabinet | Rural Development, Panchayati Raj
+Yogendra Prasad | JMM | Cabinet | Drinking Water and Sanitation, Excise and Prohibition
+Sudivya Kumar | JMM | Cabinet | Urban Development and Housing, Higher and Technical Education, Tourism
+Shilpi Neha Tirkey | INC | Cabinet | Agriculture, Animal Husbandry and Co-operation

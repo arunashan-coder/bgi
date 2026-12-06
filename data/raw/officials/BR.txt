@@ -1,0 +1,17 @@
+#SRC a | Bihar sees 143 IAS officers transferred or reassigned in 209 days (12 Nov 2026) | Indian Masterminds | https://indianmasterminds.com/news/bihar-ias-officers-reshuffle-samrat-choudhary-government-249715/
+#SRC b | Bihar IAS reshuffle: CK Anil appointed Education ACS (29 Oct 2026) | Indian Masterminds | https://indianmasterminds.com/news/bihar-ias-reshuffle-ck-anil-education-acs-arvind-kumar-chaudhary-246688/
+#SRC c | Bihar govt transfers 12 senior IAS officers; Kumar Ravi named Secretary, Health (May 2026) | Indian Masterminds | https://indianmasterminds.com/news/bihar-ias-reshuffle-kumar-ravi-chandrashekhar-singh-exit-cmo-203094/
+#SRC d | Major bureaucratic reshuffle in Bihar; 18 IAS officers (15 May 2026) | Lokmat Times (IANS) | https://www.lokmattimes.com/national/major-bureaucratic-reshuffle-in-bihar-as-samrat-choudhary-govt-transfers-18-ias-officers/amp/
+#SRC e | Major Bihar shuffle: 11 IAS officers transferred (22 May 2026) | NewKerala | https://www.newkerala.com/news/a/major-administrative-reshuffle-bihar-11-ias-officers-transferred-498.htm
+#SRC f | Bihar IAS reshuffle, July 2026 | Indian Masterminds | https://indianmasterminds.com/news/bihar-ias-reshuffle-abhay-kumar-singh-divesh-sehra-july-2026-217476/
+#PENDING Sanjay Kumar Singh (Odisha cadre) reported likely to become Principal Secretary to the CM (Oct 2026); not confirmed.
+H.R. Srinivas | 1996 | Additional Chief Secretary, Rural Development (earlier Social Welfare) | 2026 | a,c | X
+Pankaj Kumar | 1997 | Principal Secretary, Home; Inquiry Commissioner | 2026-10 | a,b | X
+C.K. Anil | 1991 | Additional Chief Secretary, Education | 2026-10-29 | a,b | X
+Kanwal Tanuj | 2010 | Secretary, Finance | 2026 | a | S
+Rachna Patil | 2010 | Secretary (Expenditure), Finance; additional charge Agriculture | 2026-07 | f | S
+K. Senthil Kumar | 1996 | Additional Chief Secretary, Labour Resources and Migrant Workers Welfare | 2026-05-15 | d | S
+B. Rajendra | 1995 | Additional Chief Secretary, Monitoring | 2026-05-22 | e | S
+Lokesh Kumar Singh | 2003 | Secretary, Tourism; additional charge Chief Minister's Secretariat | 2026-05 | c | S
+Santosh Kumar Mall | 1997 | Principal Secretary, Disaster Management | 2026-05 | c | S
+Deepak Kumar Singh | 1992 | Principal Secretary to the Governor | 2026-05-22 | e | S

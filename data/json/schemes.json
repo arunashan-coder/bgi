@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P1",
+  "n": "Maharashtra Logistics Policy 2024",
+  "gov": "MH",
+  "kind": "State policy",
+  "owner": "Industries, Energy and Labour Department",
+  "status": "Notified (GR dated 26 Aug 2024)",
+  "sector": "Logistics",
+  "fact": "Targets more than 200 logistics parks, complexes and truck terminals and about 5 lakh jobs; five regional hubs of 300 acres each with a Rs 1,500 crore budget; incentives for the first 100 parks.",
+  "src": [
+   "S29",
+   "S30"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "P2",
+  "n": "Ministry of Skill Development and Entrepreneurship allocation",
+  "gov": "IN",
+  "kind": "Budget line",
+  "owner": "MSDE",
+  "status": "Appropriated (BE 2026-27)",
+  "sector": "Skilling",
+  "fact": "Rs 9,885.80 crore in BE 2026-27 against Rs 2,703.54 crore RE 2025-26; most of it for Centrally Sponsored Schemes.",
+  "src": [
+   "S35",
+   "S16"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "P3",
+  "n": "Sagarmala Programme",
+  "gov": "IN",
+  "kind": "Central scheme",
+  "owner": "Ministry of Ports, Shipping and Waterways",
+  "status": "Active; allocation reduced",
+  "sector": "Ports and maritime",
+  "fact": "Rs 616.88 crore in 2026-27, plus Rs 1,000 crore for a Maritime Development Fund.",
+  "src": [
+   "S36"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "P4",
+  "n": "SME Growth Fund",
+  "gov": "IN",
+  "kind": "Budget announcement",
+  "owner": "Ministry of MSME (expected)",
+  "status": "Announced (Budget 2026-27)",
+  "sector": "MSME",
+  "fact": "Rs 10,000 crore fund proposed to build champion MSMEs.",
+  "src": [
+   "S37"
+  ],
+  "vs": "P"
+ },
+ {
+  "id": "P5",
+  "n": "20 new National Waterways and Regional Centres of Excellence",
+  "gov": "IN",
+  "kind": "Budget announcement",
+  "owner": "Ministry of Ports, Shipping and Waterways",
+  "status": "Announced (Budget 2026-27)",
+  "sector": "Inland waterways",
+  "fact": "Operationalise 20 new National Waterways over five years starting with NW-5 in Odisha; training institutes as Regional Centres of Excellence for manpower.",
+  "src": [
+   "S37",
+   "S38"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "P6",
+  "n": "Coastal Cargo Promotion Scheme",
+  "gov": "IN",
+  "kind": "Budget announcement",
+  "owner": "Ministry of Ports, Shipping and Waterways",
+  "status": "Announced (Budget 2026-27)",
+  "sector": "Ports and maritime",
+  "fact": "Incentive for modal shift from rail and road to waterways and coastal shipping.",
+  "src": [
+   "S38"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "P7",
+  "n": "Geriatric and allied caregiver training",
+  "gov": "IN",
+  "kind": "Budget announcement",
+  "owner": "To be confirmed",
+  "status": "Announced (Budget 2026-27)",
+  "sector": "Social welfare",
+  "fact": "Train 1.5 lakh geriatric and allied caregivers over five years.",
+  "src": [
+   "S39"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "P8",
+  "n": "Tamil Nadu AI Industry Development Program",
+  "gov": "TN",
+  "kind": "State programme",
+  "owner": "Government of Tamil Nadu",
+  "status": "Announced (Budget 2026-27)",
+  "sector": "AI and skilling",
+  "fact": "Specialised higher-education curriculum; aims to skill five lakh youth by 2031; AI city 'Arivagam'.",
+  "src": [
+   "S25"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "P9",
+  "n": "Telangana CM Overseas Employment Programme",
+  "gov": "TG",
+  "kind": "State programme",
+  "owner": "Government of Telangana",
+  "status": "Announced (Budget 2026-27)",
+  "sector": "Skilling",
+  "fact": "Skilling, language training and visa guidance for youth seeking jobs abroad.",
+  "src": [
+   "S49"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "P10",
+  "n": "Maharashtra farm loan waiver (Punyashlok Ahilyadevi Holkar Shetkari Karjmafi)",
+  "gov": "MH",
+  "kind": "State scheme",
+  "owner": "Co-operation / Finance",
+  "status": "Announced (Budget 2026-27)",
+  "sector": "Agriculture",
+  "fact": "Waiver up to Rs 2 lakh; incentive up to Rs 50,000 for regular repayers.",
+  "src": [
+   "S21"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "L1",
+  "n": "Kerala (Alteration of Name) Act, 2026",
+  "gov": "KL",
+  "kind": "Act",
+  "owner": "Ministry of Home Affairs",
+  "status": "In force from 25 Aug 2026",
+  "sector": "Constitutional",
+  "fact": "State renamed Keralam; First Schedule amended.",
+  "src": [
+   "S14"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "L2",
+  "n": "Constitution (132nd Amendment) Bill, 2026 and Delimitation (Second) Bill",
+  "gov": "IN",
+  "kind": "Bill",
+  "owner": "Ministry of Law and Justice",
+  "status": "Passed by Parliament (3 Dec 2026); state ratification pending",
+  "sector": "Constitutional",
+  "fact": "Raises maximum Lok Sabha strength to 850 and state assembly ceiling to 650; 33% reservation for women from the first delimitation after commencement. A Delimitation Commission will redraw constituencies, which will change every constituency map in this app.",
+  "src": [
+   "S58",
+   "S33"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "P11",
+  "n": "Mission Samudra and a new Maritime Policy (Keralam)",
+  "gov": "KL",
+  "kind": "State programme",
+  "owner": "Government of Keralam",
+  "status": "Announced (Budget 2026-27)",
+  "sector": "Logistics",
+  "fact": "Integrates road, sea, rail and inland waterway networks with manufacturing zones and greenfield cities; Rs 400 crore allocated; a Maritime Policy is to be formulated. Kerala MSME Growth Scheme: Rs 100 crore.",
+  "src": [
+   "S77"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "P12",
+  "n": "UP skill centre expansion and AI mission",
+  "gov": "UP",
+  "kind": "State programme",
+  "owner": "Government of Uttar Pradesh",
+  "status": "Announced (Budget 2026-27)",
+  "sector": "Skilling",
+  "fact": "More capacity at existing skill development centres and new centres including separate centres for women; missions for emerging technologies and AI; Sardar Vallabh Bhai Patel Employment and Industrial Zone scheme Rs 575 crore.",
+  "src": [
+   "S73"
+  ],
+  "vs": "S"
+ }
+]

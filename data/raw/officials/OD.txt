@@ -1,0 +1,14 @@
+#SRC a | Odisha government reshuffles senior IAS officers; Deoranjan Kumar Singh retains key additional charge (Feb 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/02/odisha-government-reshuffles-senior-ias-officers-deoranjan-kumar-singh-retains-key-additional-charge/
+#SRC b | Saswata Mishra, Vishal Kumar Dev, Usha Padhee elevated to apex grade (Feb 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/02/saswata-mishra-vishal-kumar-dev-usha-padhee-elevated-to-apex-grade-as-odisha-appoints-new-acs/
+#SRC c | 49 IAS transferred in Odisha; Sanjeev Kumar Mishra appointed Principal Secretary, Finance (Jul 2025) | eGov (Elets) | https://egov.eletsonline.com/2025/07/49-ias-transferred-in-odisha-sanjeev-kumar-mishra-appointed-as-principal-secretary-finance-department/
+#SRC d | Major IAS reshuffle in Odisha: 20 IAS officers transferred (2026) | Indian Masterminds | https://indianmasterminds.com/news/odisha-ias-reshuffle-2026-bishnupada-sethi-appointed-183097/
+#SRC e | Odisha IAS reshuffle notification of 5 Feb 2026 | Tathya | https://tathya.in/?p=76604
+Deoranjan Kumar Singh | 1993 | Development Commissioner-cum-Additional Chief Secretary, Planning and Convergence; additional charge Steel and Mines | 2026-01-01 | a | S
+Saswata Mishra | 1996 | Principal Secretary to the Chief Minister (promoted to apex grade, Feb 2026) | 2026-02 | b | S
+Sanjeev Kumar Mishra | | Principal Secretary, Finance; Chairman, IDCO | 2025-07 | c | S
+Usha Padhee | 1996 | Principal Secretary, Urban Development and Urban Housing (promoted to apex grade, Feb 2026) | 2026-02 | b | S
+N.B.S. Rajput | 1999 | Principal Secretary, Commerce and Transport; CMD, Odisha State Road Transport Corporation | 2026-02-05 | a,d | X
+Girish S.N. | 2002 | Commissioner-cum-Secretary, Panchayati Raj and Drinking Water; Chairman, Odisha Mining Corporation | 2026-02-05 | d | S
+Shubha Sarma | 1999 | Principal Secretary, Water Resources | 2026-02-05 | e | S
+Balwant Singh | 2007 | Commissioner-cum-Secretary, Tourism; MD, Odisha State Highway Authority | 2026-02-05 | a,e | X
+Bishnupada Sethi | 1995 | Chairman, Odisha Forest Development Corporation; Chief Administrator, KBK | 2026-02-05 | d | S

@@ -1,0 +1,18 @@
+#SRC a | Telangana major IAS reshuffle: N. Sridhar appointed Principal Secretary to CM (26 Jun 2026) | Deccan Chronicle | https://www.deccanchronicle.com/amp/southern-states/telangana/telangana-major-ias-reshuffle-n-sridhar-appointed-principal-secretary-to-cm-1966500
+#SRC b | Mass IAS transfers in Telangana (26 Feb 2026) | Telangana Today | https://telanganatoday.com/mass-ias-transfers-in-telangana-it-secretary-shifted-to-panchayat-raj-e-sridhar-gets-irrigation
+#SRC c | Telangana reshuffles 12 IAS officers across key departments (28 Oct 2026) | Telangana Today | https://telanganatoday.com/telangana-reshuffles-12-ias-officers-across-key-departments
+#SRC d | 10 IAS officers transferred after GHMC reorganisation | Siasat | https://www.siasat.com/10-ias-officers-transferred-after-ghmc-reorganisation-3340407/amp/
+#SRC e | Telangana govt transfers 45 IAS officers (Feb 2026) | APAC News Network | https://apacnewsnetwork.com/2026/02/telangana-govt-transfers-45-ias-officers-ias-n-sridhar-made-principal-secretary-itec-dept/amp
+#SRC g | It's official: Sanjay Jaju appointed as Telangana Chief Secretary (26 Jun 2026) | Siasat | https://www.siasat.com/its-official-sanjay-jaju-appointed-as-telangana-chief-secretary-3496773/
+#SRC f | Telangana govt transfers 12 IAS officers in major reshuffle (Oct 2026) | The Hans India | https://www.thehansindia.com/telangana/telangana-govt-transfers-12-ias-officers-in-major-reshuffle-1136708
+N. Sridhar | 1997 | Principal Secretary to the Chief Minister | 2026-06-26 | a | S
+B. Ajith Reddy | IDES | Chief Executive Officer, Invest Telangana (Industries and Commerce) | 2026-06-26 | a | S
+Sandeep Kumar Sultania | 1998 | Principal Secretary, Finance | as of 2025-12 | d | S
+Sanjay Kumar | 1995 | Special Chief Secretary, Panchayat Raj and Rural Development, Rural Water Supply | 2026-02 | b,e | X
+Jayesh Ranjan | | Special Chief Secretary, Environment, Forests, Science and Technology | 2026-10-28 | c | S
+Vikas Raj | | Special Chief Secretary, Energy | 2026-10 | f | S
+Sabyasachi Ghosh | 1994 | Special Chief Secretary, Flagship Welfare and Development Schemes Unit; additional charge Tribal Welfare, Welfare, Handlooms and Textiles | 2026-06-26 | a,d | X
+A. Vani Prasad | | Special Chief Secretary, Youth Affairs, Tourism and Culture; additional charge Sports | 2026-10-28 | c | S
+Rahul Bojja | | Principal Secretary (Political), General Administration | 2026-02 | e | S
+M. Dana Kishore | 1996 | Special Chief Secretary to the Governor (re-employed after retirement) | 2026-10-28 | c | S
+K. Ramakrishna Rao | 1991 | Adviser and ex-officio Special Chief Secretary to the Chief Minister (former Chief Secretary, retired 30 Jun 2026) | 2026-07-01 | g | S

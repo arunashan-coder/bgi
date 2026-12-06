@@ -1,0 +1,14 @@
+#SRC a | J&K govt reshuffles 12 IAS, IPS and JKAS officers (31 Oct 2026) | Indian Masterminds | https://indianmasterminds.com/news/j-k-government-reshuffles-12-ias-ips-jkas-officers-247232/
+#SRC b | Major IAS, JKAS reshuffle (Government Order 230-JK(GAD) of 2026) | News of Kashmir | https://newsofkashmir.com/major-ias-jkas-reshuffle
+#SRC c | J&K reshuffles 49 IAS and JKAS officers (Oct 2026) | eGov (Elets) | https://egov.eletsonline.com/?p=106970
+#SRC d | LG Manoj Sinha orders major reshuffle of 49 J&K officers (Oct 2026) | Deccan Chronicle | https://www.deccanchronicle.com/nation/lg-manoj-sinha-orders-major-reshuffle-of-49-jk-officers-1993830
+#SRC e | J&K govt orders transfers of IAS, JKAS officers (Government Order 938-JK(GAD) of 2026) | Kashmir Life | https://kashmirlife.net/jammu-kashmir-govt-orders-transfers-and-postings-of-ias-jkas-officers-436825/
+#SRC f | J&K govt reshuffles bureaucracy, transfers 22 officers (20 Feb 2026) | ThePrint (PTI) | https://theprint.in/india/j-k-govt-reshuffles-bureaucracy-transfers-22-officers-including-seven-deputy-commissioners/2860045
+Ashwani Kumar | 1992 | Financial Commissioner (Additional Chief Secretary), Power Development | 2026 | b | S
+Vikramjit Singh | IPS | Commissioner/Secretary, Industries and Commerce; additional charge Mining | 2026-10-31 | a | S
+Mir Tariq Ali | 2010 | Secretary, Civil Aviation | 2026-10-31 | a | S
+Rahul Yadav | 2014 | Administrative Secretary, Information Technology | 2026-10 | c | S
+Vikas Kundal | 2013 | Divisional Commissioner, Jammu; Additional CEO, Jammu Metropolitan Region Development Authority | 2026-10 | c | S
+Ramesh Kumar | | Secretary, Rural Development and Panchayati Raj; Resident Commissioner, New Delhi | 2026-10 | d | S
+Anil Banka | 2015 | Director, Industries and Commerce, Kashmir | 2026-05-19 | e | S
+M. Raju | | Commissioner-Secretary, General Administration | 2026-02-20 | f | S

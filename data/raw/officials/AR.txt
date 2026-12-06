@@ -1,0 +1,15 @@
+#SRC a | Who is who, Government of Arunachal Pradesh | Government of Arunachal Pradesh | https://arunachalpradesh.gov.in/whoiswho.html
+Kaling Tayeng | 1998 | Principal Secretary, Political, Public Works, Home, Border Affairs, Election; Principal Resident Commissioner, New Delhi | 2025-05-31 | a | O
+Ankur Garg | 2003 | Commissioner, Economics and Statistics, Coordination, Planning and Investment | 2025-05-31 | a | O
+Vivek Pandey | 2003 | Commissioner, Transport, Agriculture Production, Urban Affairs | 2025-05-31 | a | O
+Amjad Tak | 2005 | Commissioner, Education, Food and Civil Supplies, Consumer Affairs | 2025-05-31 | a | O
+Pawan Kumar Sain | 2005 | Commissioner, Health and Family Welfare, Public Health Engineering and Water Supply | 2025-05-31 | a | O
+Saugat Biswas | 2006 | Commissioner, Industries, Trade and Commerce, Skill Development, Labour | 2025-05-31 | a | O
+Y.W. Ringu | 2008 | Commissioner, Finance, Tax and Excise | 2025-05-31 | a | O
+Yashpal Garg | 2008 | Commissioner, Personnel, Vigilance, Law; OSD to Chief Secretary | 2025-05-31 | a | O
+Swapnil M. Naik | 2009 | Secretary, Vigilance, Civil Aviation, Tourism | 2025-05-31 | a | O
+C.N. Longphai | 2009 | Secretary, Home; Inspector General of Prisons | 2025-05-31 | a | O
+Audesh Kumar Singh | 2010 | Secretary, Chief Minister's Office, PHE and Water Supply, Land Management, Geology and Mining | 2025-05-31 | a | O
+R.K. Sharma | 2010 | Secretary, Planning, Power | 2025-05-31 | a | O
+Nyali Ete | 2010 | Secretary, Information and Public Relations, Printing, Urban Affairs | 2025-05-31 | a | O
+Taru Talo | 2011 | Secretary, Trade and Commerce, Labour and Employment | 2025-05-31 | a | O

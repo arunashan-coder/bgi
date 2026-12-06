@@ -1,0 +1,17 @@
+#URL https://en.wikipedia.org/wiki/Fifth_Pema_Khandu_ministry
+#T Fifth Pema Khandu ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2024-06-13 (wiki copy retrieved 2026-11-30)
+Pema Khandu | BJP | CM | General Administration, Public Works, Personnel, all unallocated
+Chowna Mein | BJP | DyCM | Finance, Planning and Investment, Tax and Excise, State Lotteries, Economics and Statistics, Power and Non-Conventional Energy
+Ojing Tasing | BJP | Cabinet | Rural Development and Panchayati Raj, Co-operation, Transport
+Kento Jini | BJP | Cabinet | Law and Justice, Social Justice and Tribal Affairs, Sports and Youth Affairs
+Balo Raja | BJP | Cabinet | Urban Affairs, Land Management, Civil Aviation
+Mama Natung | BJP | Cabinet | Home and Inter-State Border Affairs, Public Health Engineering and Water Supply, Indigenous Affairs
+Dasanglu Pul | BJP | Cabinet | Women and Child Development, Cultural Affairs, Science and Technology
+Pasang Dorjee Sona | BJP | Cabinet | Education, Rural Works, Parliamentary Affairs, Tourism, Libraries
+Gabriel Denwang Wangsu | BJP | Cabinet | Agriculture, Horticulture, Animal Husbandry, Dairy, Fisheries, Food and Civil Supplies
+Wangki Lowang | BJP | Cabinet | Environment and Forests, Geology and Mining, Tirap, Changlang and Longding Affairs
+Nyato Dukam | BJP | Cabinet | Commerce and Industries, Labour and Employment, Information and Public Relations
+Biyuram Wahge | BJP | Cabinet | Health and Family Welfare, Water Resources

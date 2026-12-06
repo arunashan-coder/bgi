@@ -1,0 +1,39 @@
+#URL https://www.thecurrentindia.com/govt/list-of-karnataka-ministers-bsy/
+#T List of Karnataka ministers (after 12 Aug 2026 portfolio notification)
+#PUB The Current India
+#VS S
+#ASOF 2026-08-13
+#PARTYNOTE All ministers INC.
+DK Shivakumar | INC | CM | Finance, Cabinet Affairs, Personnel, Intelligence, Information, Law, Parliamentary Affairs, all unallocated
+G Parameshwara | INC | DyCM | Revenue, Sports
+Priyank Kharge | INC | Cabinet | Home, IT and BT, E-Governance
+Krishna Byre Gowda | INC | Cabinet | Greater Bengaluru Development, BWSSB, BMRCL
+Ramalinga Reddy | INC | Cabinet | Forest, Ecology and Environment
+Eshwar Khandre | INC | Cabinet | Rural Development, Panchayat Raj
+Yathindra Siddaramaiah | INC | Cabinet | Urban Development
+Satish Jarakiholi | INC | Cabinet | Public Works
+Sharan Prakash Patil | INC | Cabinet | Medical Education, Skill Development
+KH Muniyappa | INC | Cabinet | Social Welfare
+KJ George | INC | Cabinet | Energy, Tourism
+Byrathi Suresh | INC | Cabinet | Transport
+MB Patil | INC | Cabinet | Large and Medium Industries, Infrastructure
+U.T. Khader | INC | Cabinet | Health, Minority Welfare, Haj and Wakf
+PM Narendraswamy | INC | Cabinet | Agriculture
+Shivaraj Tangadagi | INC | Cabinet | Backward Classes Welfare, Kannada and Culture
+Rudrappa Lamani | INC | Cabinet | Sugar, Textiles
+KS Basavanthappa | INC | Cabinet | Muzrai, Fisheries, Ports, Inland Water Transport
+B Nagendra | INC | Cabinet | Planning and Statistics
+T Raghumurthy | INC | Cabinet | Scheduled Tribe Welfare
+BZ Zameer Ahmed Khan | INC | Cabinet | Housing
+Rizwan Arshad | INC | Cabinet | Food and Civil Supplies, Consumer Affairs
+Santosh Lad | INC | Cabinet | Labour and Employment
+Madhu Bangarappa | INC | Cabinet | School Education and Literacy
+C Putturangashetty | INC | Cabinet | Animal Husbandry, Sericulture
+SS Mallikarjun | INC | Cabinet | Mines and Geology
+Ajay Singh | INC | Cabinet | Minor Irrigation, Science and Technology
+N Chaluvaraya Swamy | INC | Cabinet | Major and Medium Irrigation
+KM Shivalinge Gowda | INC | Cabinet | Excise
+HC Balakrishna | INC | Cabinet | Municipal Administration
+Basvaraj Rayareddi | INC | Cabinet | Higher Education
+Vijayanand Kashappanavar | INC | Cabinet | Small Scale Industries, Public Enterprises
+Laxman Savadi | INC | Cabinet | Co-operation

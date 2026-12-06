@@ -1,0 +1,313 @@
+[
+ {
+  "id": "OP1",
+  "t": "Logistics park monitoring and incentive-claims platform for Maharashtra",
+  "unit": "Softlink Global",
+  "gov": "MH",
+  "ev": [
+   "P1"
+  ],
+  "src": [
+   "S29",
+   "S30"
+  ],
+  "problem": "The state targets 200+ logistics parks with incentives for the first 100; tracking eligibility, disbursal and park performance needs a system of record.",
+  "route": "Industries Department (policy owner) with MIDC (O2) as likely implementing agency; procurement through state e-tender or GeM.",
+  "sc": [
+   9,
+   7,
+   7,
+   6,
+   9,
+   7,
+   6,
+   8,
+   8
+  ],
+  "conf": "Medium",
+  "risk": "Medium",
+  "riskNote": "No tender or DPR found yet; the state may build in-house through MAITRI."
+ },
+ {
+  "id": "OP2",
+  "t": "Single-window digital approvals for Maharashtra Maritime Board projects",
+  "unit": "Softlink Global",
+  "gov": "MH",
+  "ev": [
+   "S40"
+  ],
+  "src": [
+   "S40",
+   "S28"
+  ],
+  "problem": "The Ports Minister directed a single-window system to speed MMB project permissions, modelled on the Industries Department's MAITRI.",
+  "route": "Ports Development Department (Minister and MMB Chairman Nitesh Rane), ACS Transport and Ports (O3), CEO MMB (O4). Board approval, then tender.",
+  "sc": [
+   8,
+   8,
+   6,
+   5,
+   8,
+   8,
+   6,
+   7,
+   7
+  ],
+  "conf": "Medium",
+  "risk": "Medium",
+  "riskNote": "Budget line not yet identified; MAITRI extension could absorb the need."
+ },
+ {
+  "id": "OP3",
+  "t": "Logistics ERP practical training inside MSDE-funded skilling schemes",
+  "unit": "Softlink Academy",
+  "gov": "IN",
+  "ev": [
+   "P2"
+  ],
+  "src": [
+   "S35"
+  ],
+  "problem": "MSDE's allocation rose to Rs 9,885.80 crore, mostly for Centrally Sponsored Schemes, with limited industry-grade logistics software content in curricula.",
+  "route": "MSDE (MoS IC Jayant Chaudhary), scheme mission directorates, Logistics Sector Skill Council for certification; state skill missions for delivery.",
+  "sc": [
+   9,
+   7,
+   8,
+   8,
+   9,
+   8,
+   7,
+   7,
+   9
+  ],
+  "conf": "High",
+  "risk": "Low",
+  "riskNote": "Depends on scheme guidelines permitting paid industry content."
+ },
+ {
+  "id": "OP4",
+  "t": "Training partner for waterways Regional Centres of Excellence",
+  "unit": "Softlink Academy",
+  "gov": "IN",
+  "ev": [
+   "P5"
+  ],
+  "src": [
+   "S37",
+   "S38"
+  ],
+  "problem": "Budget plans training institutes as Regional Centres of Excellence for manpower along 20 new National Waterways.",
+  "route": "Ministry of Ports, Shipping and Waterways; Inland Waterways Authority of India; state maritime boards.",
+  "sc": [
+   7,
+   6,
+   7,
+   5,
+   8,
+   6,
+   5,
+   6,
+   8
+  ],
+  "conf": "Medium",
+  "risk": "Medium",
+  "riskNote": "Design of the centres not yet published."
+ },
+ {
+  "id": "OP5",
+  "t": "Modal-shift analytics for the Coastal Cargo Promotion Scheme",
+  "unit": "Softlink Global",
+  "gov": "IN",
+  "ev": [
+   "P6"
+  ],
+  "src": [
+   "S38"
+  ],
+  "problem": "An incentive for shifting cargo to waterways needs verifiable shipment-level evidence for claims.",
+  "route": "Ministry of Ports, Shipping and Waterways (Directorate General of Shipping likely administrator).",
+  "sc": [
+   9,
+   6,
+   6,
+   5,
+   8,
+   6,
+   5,
+   7,
+   8
+  ],
+  "conf": "Low",
+  "risk": "High",
+  "riskNote": "Scheme guidelines not yet seen; administrator unconfirmed."
+ },
+ {
+  "id": "OP6",
+  "t": "AI and logistics curriculum module within Tamil Nadu's AI Industry Development Program",
+  "unit": "Softlink Academy",
+  "gov": "TN",
+  "ev": [
+   "P8"
+  ],
+  "src": [
+   "S25"
+  ],
+  "problem": "Tamil Nadu aims to skill five lakh youth in AI by 2031; applied AI in trade and logistics is a natural vertical.",
+  "route": "Tamil Nadu IT and Digital Services / Higher Education departments; state skill development corporation.",
+  "sc": [
+   7,
+   6,
+   7,
+   6,
+   8,
+   7,
+   6,
+   6,
+   7
+  ],
+  "conf": "Medium",
+  "risk": "Medium",
+  "riskNote": "New government; programme owners not yet mapped."
+ },
+ {
+  "id": "OP7",
+  "t": "Overseas logistics-careers pathway for Telangana youth",
+  "unit": "Softlink Academy",
+  "gov": "TG",
+  "ev": [
+   "P9"
+  ],
+  "src": [
+   "S49"
+  ],
+  "problem": "Telangana funds skilling and visa guidance for jobs abroad; certified freight and customs skills are portable.",
+  "route": "Telangana labour/overseas employment administration; TOMCOM if confirmed as implementer.",
+  "sc": [
+   7,
+   6,
+   7,
+   5,
+   7,
+   7,
+   6,
+   6,
+   6
+  ],
+  "conf": "Low",
+  "risk": "Medium",
+  "riskNote": "Implementing agency not verified."
+ },
+ {
+  "id": "OP8",
+  "t": "Caregiver training and placement programme for elderly care",
+  "unit": "Karuna Vriksha Foundation",
+  "gov": "IN",
+  "ev": [
+   "P7"
+  ],
+  "src": [
+   "S39"
+  ],
+  "problem": "The Union Budget plans 1.5 lakh trained geriatric caregivers over five years.",
+  "route": "Owner ministry to be confirmed (likely MSDE with Social Justice / Health); CSR co-funding.",
+  "sc": [
+   5,
+   7,
+   9,
+   6,
+   8,
+   7,
+   5,
+   4,
+   8
+  ],
+  "conf": "Medium",
+  "risk": "Medium",
+  "riskNote": "Scheme owner and guidelines not yet published."
+ },
+ {
+  "id": "OP9",
+  "t": "Export-readiness platform for MSMEs aligned to the SME Growth Fund",
+  "unit": "New venture",
+  "gov": "IN",
+  "ev": [
+   "P4"
+  ],
+  "src": [
+   "S37"
+  ],
+  "problem": "A Rs 10,000 crore fund for champion MSMEs will need pipelines of investable, export-ready firms.",
+  "route": "Ministry of MSME; SIDBI (likely fund manager, unconfirmed).",
+  "sc": [
+   7,
+   5,
+   7,
+   6,
+   7,
+   6,
+   5,
+   7,
+   9
+  ],
+  "conf": "Low",
+  "risk": "High",
+  "riskNote": "Fund structure unknown; a speculative fit."
+ },
+ {
+  "id": "OP10",
+  "t": "Integrated multimodal logistics visibility platform for Keralam's Mission Samudra",
+  "unit": "Softlink Global",
+  "gov": "KL",
+  "ev": [
+   "P11"
+  ],
+  "src": [
+   "S77"
+  ],
+  "problem": "Mission Samudra aims to integrate road, sea, rail and inland waterways with manufacturing zones, and a Maritime Policy is being drafted; integration needs shared shipment data across agencies.",
+  "route": "Government of Keralam (Ports and Industries departments; Chief Secretary Bishwanath Sinha coordinates); Kerala Maritime Board likely implementer (unverified). Engage during Maritime Policy consultation.",
+  "sc": [
+   9,
+   7,
+   7,
+   6,
+   9,
+   8,
+   6,
+   7,
+   8
+  ],
+  "conf": "Medium",
+  "risk": "Medium",
+  "riskNote": "Mission design and implementing agency not yet published; Rs 400 crore is mostly infrastructure."
+ },
+ {
+  "id": "OP11",
+  "t": "Logistics and ERP practical courses for UP's expanded skill development centres",
+  "unit": "Softlink Academy",
+  "gov": "UP",
+  "ev": [
+   "P12"
+  ],
+  "src": [
+   "S73"
+  ],
+  "problem": "Uttar Pradesh is adding capacity and new centres (including women-only centres) while building logistics-heavy industrial zones; centres need employable, industry-certified courses.",
+  "route": "UP Skill Development Mission under the state skill department; Logistics Sector Skill Council for certification; link to the Rs 575 crore industrial zone scheme.",
+  "sc": [
+   9,
+   7,
+   8,
+   7,
+   8,
+   8,
+   7,
+   7,
+   8
+  ],
+  "conf": "Medium",
+  "risk": "Low",
+  "riskNote": "Course empanelment rules of the state mission not yet checked."
+ }
+]

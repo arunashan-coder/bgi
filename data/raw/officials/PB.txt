@@ -1,0 +1,14 @@
+#SRC a | IAS/PCS gradation list as on 1 Jul 2026 | Government of Punjab | https://punjab.gov.in/wp-content/uploads/2026/08/IAS-PCS-Gradation-dt-01-07-2026.pdf
+#SRC b | Major administrative reshuffle in Punjab; 36 IAS, 7 PCS officers transferred (Jul 2026) | The Tribune | https://www.tribuneindia.com/news/punjab/major-administrative-reshuffle-in-punjab-36-ias-7-pcs-officers-transferred
+#SRC c | Punjab government orders major IAS transfers (6 Apr 2026) | Yugmarg | https://www.yugmarg.com/news/49312-punjab-government-orders-major-ias-transfers-posts-key-officials
+#SRC d | Punjab IAS tag listing (Apr to Jul 2026 headlines) | Indian Masterminds | https://indianmasterminds.com/tag/punjab-ias/
+#SRC e | Bhagwant Mann government transfers 8 IAS, 9 PCS officers (2025) | Indian Masterminds | https://indianmasterminds.com/news/punjab-8-ias-9-pcs-transferred-amandeep-kaur-ii-posted-as-addl-deputy-commissioner-amritsar-125483/
+Alok Shekhar | | Additional Chief Secretary, Home Affairs; ACS, Finance (additional, per 1 Jul 2026 list) | as of 2026-07-01 | a,e | X
+Krishan Kumar | | Principal Secretary, Water Resources; charge of Finance (Jul 2026 order) | 2026-07 | b | S
+Dhirendra Kumar Tiwari | 1994 | Additional Chief Secretary-cum-Financial Commissioner, Excise; ACS, Good Governance and IT; Parliamentary Affairs | 2025-06-27 | e,a | X
+Vikas Pratap | 1994 | Additional Chief Secretary, Technical Education and Industrial Training | 2026-04-06 | c | S
+Sumer Singh Gurjar | 1998 | Principal Secretary, Defence Services Welfare | 2026-04-06 | a,c | P
+Jaspreet Singh | 2014 | Director, Industries and Commerce | 2026-04-07 | c,d | X
+Neelima | | Secretary, Personnel | 2026-07-09 | d | S
+Parminder Pal Singh | | Secretary, Home Affairs | 2026-07-09 | d | S
+Abhijeet Kaplish | | Chief Executive Officer, Punjab Energy Development Agency | 2026-07-01 | d | S

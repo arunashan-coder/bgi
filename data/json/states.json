@@ -1,0 +1,1594 @@
+[
+ {
+  "id": "MH",
+  "n": "Maharashtra",
+  "t": "S",
+  "head": "Jishnu Dev Varma",
+  "headSince": "2026-03-10",
+  "cm": "Devendra Fadnavis",
+  "party": "BJP",
+  "alliance": "NDA (Mahayuti)",
+  "cmSince": "2024-12-05",
+  "dcm": [
+   "Eknath Shinde (Shiv Sena)",
+   "Sunetra Pawar (NCP), since 31 Jan 2026"
+  ],
+  "seats": 288,
+  "last": "2024-11",
+  "next": "2029 (term-based)",
+  "depth": "deep",
+  "tally": [
+   [
+    "BJP",
+    132
+   ],
+   [
+    "SHS",
+    57
+   ],
+   [
+    "NCP",
+    41
+   ],
+   [
+    "SHS(UBT)",
+    20
+   ],
+   [
+    "INC",
+    16
+   ],
+   [
+    "NCP(SP)",
+    10
+   ],
+   [
+    "SP",
+    2
+   ],
+   [
+    "Others and IND",
+    10
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI). Baramati fell vacant after Ajit Pawar's death in Jan 2026; by-election status not verified.",
+  "src": [
+   "S05",
+   "S06",
+   "S08",
+   "S46",
+   "S56"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "GJ",
+  "n": "Gujarat",
+  "t": "S",
+  "head": "Acharya Devvrat",
+  "cm": "Bhupendra Patel",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2021-09-13",
+  "dcm": [
+   "Harsh Sanghavi, since 17 Oct 2025"
+  ],
+  "seats": 182,
+  "last": "2022-12",
+  "next": "late 2027 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S22",
+   "S116"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    156
+   ],
+   [
+    "INC",
+    17
+   ],
+   [
+    "AAP",
+    5
+   ],
+   [
+    "IND",
+    3
+   ],
+   [
+    "SP",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "TG",
+  "n": "Telangana",
+  "t": "S",
+  "head": "Shiv Pratap Shukla",
+  "headSince": "2026-03-11",
+  "cm": "A. Revanth Reddy",
+  "party": "INC",
+  "alliance": "INDIA",
+  "cmSince": "2023-12-07",
+  "dcm": [
+   "Mallu Bhatti Vikramarka"
+  ],
+  "seats": 119,
+  "last": "2023-11",
+  "next": "late 2028 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S05",
+   "S08",
+   "S24",
+   "S118"
+  ],
+  "vs": "X",
+  "tally": [
+   [
+    "INC",
+    64
+   ],
+   [
+    "BRS",
+    39
+   ],
+   [
+    "BJP",
+    8
+   ],
+   [
+    "AIMIM",
+    7
+   ],
+   [
+    "CPI",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "AP",
+  "n": "Andhra Pradesh",
+  "t": "S",
+  "head": "S. Abdul Nazeer",
+  "cm": "N. Chandrababu Naidu",
+  "party": "TDP",
+  "alliance": "NDA",
+  "cmSince": "2024-06-12",
+  "dcm": [
+   "Pawan Kalyan (JSP)"
+  ],
+  "seats": 175,
+  "last": "2024-05",
+  "next": "2029 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S123"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "TDP",
+    135
+   ],
+   [
+    "JSP",
+    21
+   ],
+   [
+    "YSRCP",
+    11
+   ],
+   [
+    "BJP",
+    8
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats. NDA (TDP, JSP, BJP) 164.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "TN",
+  "n": "Tamil Nadu",
+  "t": "S",
+  "head": "R. V. Arlekar",
+  "headSince": "2026-10 (transferred from Keralam)",
+  "cm": "C. Joseph Vijay",
+  "party": "TVK",
+  "alliance": "TVK-led coalition (INC, CPI, CPI(M), VCK, IUML support)",
+  "cmSince": "2026-05-10",
+  "seats": 234,
+  "last": "2026-04",
+  "next": "2031 (term-based)",
+  "depth": "finance",
+  "tally": [
+   [
+    "TVK",
+    108
+   ],
+   [
+    "DMK",
+    59
+   ],
+   [
+    "AIADMK",
+    47
+   ],
+   [
+    "INC",
+    5
+   ],
+   [
+    "VCK",
+    2
+   ],
+   [
+    "CPI",
+    2
+   ],
+   [
+    "CPI(M)",
+    2
+   ]
+  ],
+  "tallyNote": "Partial tally from S10; remaining seats not itemised. Government won the confidence vote with 144 votes on 13 May 2026.",
+  "src": [
+   "S07",
+   "S10",
+   "S11",
+   "S25"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "KA",
+  "n": "Karnataka",
+  "t": "S",
+  "head": "Sudha Yadav",
+  "headSince": "Appointed 12 Oct 2026 (assumption of charge not verified)",
+  "cm": "D. K. Shivakumar",
+  "party": "INC",
+  "alliance": "INDIA",
+  "cmSince": "2026-06-03",
+  "dcm": [
+   "G. Parameshwara"
+  ],
+  "seats": 224,
+  "last": "2023-05",
+  "next": "mid 2028 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S07",
+   "S13",
+   "S23",
+   "S117"
+  ],
+  "vs": "X",
+  "tally": [
+   [
+    "INC",
+    135
+   ],
+   [
+    "BJP",
+    66
+   ],
+   [
+    "JD(S)",
+    19
+   ],
+   [
+    "IND",
+    2
+   ],
+   [
+    "KRPP",
+    1
+   ],
+   [
+    "SKP",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "KL",
+  "n": "Keralam",
+  "aka": "Kerala (renamed 25 Aug 2026)",
+  "t": "S",
+  "head": "Om Prakash Mathur",
+  "headSince": "Appointed 12 Oct 2026",
+  "cm": "V. D. Satheesan",
+  "party": "INC",
+  "alliance": "UDF",
+  "cmSince": "2026-05-18",
+  "seats": 140,
+  "last": "2026-04",
+  "next": "2031 (term-based)",
+  "depth": "finance",
+  "tally": [
+   [
+    "INC",
+    63
+   ],
+   [
+    "CPI(M)",
+    26
+   ],
+   [
+    "IUML",
+    22
+   ],
+   [
+    "CPI",
+    8
+   ],
+   [
+    "KEC",
+    7
+   ],
+   [
+    "RSP",
+    3
+   ],
+   [
+    "BJP",
+    3
+   ],
+   [
+    "RJD",
+    1
+   ],
+   [
+    "RMPOI",
+    1
+   ],
+   [
+    "KEC(J)",
+    1
+   ],
+   [
+    "CMPKSC",
+    1
+   ],
+   [
+    "IND",
+    4
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all 140 seats. Front totals reported as UDF 89, LDF 35.",
+  "src": [
+   "S07",
+   "S08",
+   "S54",
+   "S14",
+   "S45"
+  ],
+  "vs": "P"
+ },
+ {
+  "id": "UP",
+  "n": "Uttar Pradesh",
+  "t": "S",
+  "head": "Anandiben Patel",
+  "cm": "Yogi Adityanath",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2017-03-19",
+  "dcm": [
+   "Keshav Prasad Maurya",
+   "Brajesh Pathak"
+  ],
+  "seats": 403,
+  "last": "2022-02",
+  "next": "early 2027 (term-based)",
+  "depth": "finance",
+  "note": "Council of Ministers at constitutional maximum of 60 after May 2026 expansion.",
+  "src": [
+   "S08",
+   "S09",
+   "S127"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    255
+   ],
+   [
+    "SP",
+    111
+   ],
+   [
+    "AD(S)",
+    12
+   ],
+   [
+    "RLD",
+    8
+   ],
+   [
+    "NISHAD",
+    6
+   ],
+   [
+    "SBSP",
+    6
+   ],
+   [
+    "INC",
+    2
+   ],
+   [
+    "JSD(L)",
+    2
+   ],
+   [
+    "BSP",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "HR",
+  "n": "Haryana",
+  "t": "S",
+  "head": "Ashim Kumar Ghosh",
+  "cm": "Nayab Singh Saini",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2024-03-12",
+  "seats": 90,
+  "last": "2024-10",
+  "next": "2029 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S131"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    48
+   ],
+   [
+    "INC",
+    37
+   ],
+   [
+    "IND",
+    3
+   ],
+   [
+    "INLD",
+    2
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "RJ",
+  "n": "Rajasthan",
+  "t": "S",
+  "head": "Haribhau Bagade",
+  "cm": "Bhajan Lal Sharma",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2023-12-15",
+  "dcm": [
+   "Diya Kumari",
+   "Prem Chand Bairwa"
+  ],
+  "seats": 200,
+  "last": "2023-11",
+  "next": "late 2028 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S120"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    115
+   ],
+   [
+    "INC",
+    69
+   ],
+   [
+    "BAP",
+    3
+   ],
+   [
+    "BSP",
+    2
+   ],
+   [
+    "RLD",
+    1
+   ],
+   [
+    "IND",
+    8
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI). 199 of 200 seats polled in Nov 2023; the parties listed account for 198. One seat not itemised here.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "OD",
+  "n": "Odisha",
+  "t": "S",
+  "head": "Braj Mohan Ram",
+  "headSince": "Appointed 12 Oct 2026",
+  "cm": "Mohan Charan Majhi",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2024-06-12",
+  "dcm": [
+   "Kanak Vardhan Singh Deo",
+   "Pravati Parida"
+  ],
+  "seats": 147,
+  "last": "2024-05",
+  "next": "2029 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S07",
+   "S08",
+   "S124"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    78
+   ],
+   [
+    "BJD",
+    51
+   ],
+   [
+    "INC",
+    14
+   ],
+   [
+    "IND",
+    3
+   ],
+   [
+    "CPI(M)",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "WB",
+  "n": "West Bengal",
+  "t": "S",
+  "head": "R. N. Ravi",
+  "headSince": "2026-03-12",
+  "cm": "Suvendu Adhikari",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2026-05-09",
+  "seats": 294,
+  "last": "2026-04",
+  "next": "2031 (term-based)",
+  "depth": "finance",
+  "tally": [
+   [
+    "BJP",
+    207
+   ],
+   [
+    "AITC",
+    80
+   ],
+   [
+    "INC",
+    2
+   ],
+   [
+    "AJUP",
+    2
+   ],
+   [
+    "CPI(M)",
+    1
+   ],
+   [
+    "AISF",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI). ECI shows 293 of 294 seats; one seat is not in the result. Later by-elections and defections not applied.",
+  "src": [
+   "S05",
+   "S08",
+   "S53",
+   "S44"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "AR",
+  "n": "Arunachal Pradesh",
+  "t": "S",
+  "head": "K. T. Parnaik",
+  "cm": "Pema Khandu",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2016-07-17",
+  "dcm": [
+   "Chowna Mein"
+  ],
+  "seats": 60,
+  "last": "2024-04",
+  "next": "2029 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S125"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    46
+   ],
+   [
+    "NPP",
+    5
+   ],
+   [
+    "NCP",
+    3
+   ],
+   [
+    "IND",
+    3
+   ],
+   [
+    "PPA",
+    2
+   ],
+   [
+    "INC",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "AS",
+  "n": "Assam",
+  "t": "S",
+  "head": "Lakshman Prasad Acharya",
+  "cm": "Himanta Biswa Sarma",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2021-05-10",
+  "seats": 126,
+  "last": "2026-04",
+  "next": "2031 (term-based)",
+  "depth": "finance",
+  "tally": [
+   [
+    "BJP",
+    82
+   ],
+   [
+    "INC",
+    19
+   ],
+   [
+    "BPF",
+    10
+   ],
+   [
+    "AGP",
+    10
+   ],
+   [
+    "AIUDF",
+    2
+   ],
+   [
+    "Raijor Dal",
+    2
+   ],
+   [
+    "AITC",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all 126 seats. NDA (BJP, AGP, BPF) 102. The earlier secondary-source conflict is resolved.",
+  "src": [
+   "S08",
+   "S52",
+   "S44"
+  ],
+  "vs": "P"
+ },
+ {
+  "id": "BR",
+  "n": "Bihar",
+  "t": "S",
+  "head": "Syed Ata Hasnain",
+  "headSince": "2026-03-14",
+  "cm": "Samrat Choudhary",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2026-04-15",
+  "dcm": [
+   "Bijendra Prasad Yadav (JD(U))",
+   "Vijay Kumar Chaudhary (JD(U))"
+  ],
+  "seats": 243,
+  "last": "2025-11",
+  "next": "2030 (term-based)",
+  "depth": "finance",
+  "tally": [
+   [
+    "BJP",
+    89
+   ],
+   [
+    "JD(U)",
+    85
+   ],
+   [
+    "RJD",
+    25
+   ],
+   [
+    "LJP(RV)",
+    19
+   ],
+   [
+    "INC",
+    6
+   ],
+   [
+    "AIMIM",
+    5
+   ],
+   [
+    "HAM(S)",
+    5
+   ],
+   [
+    "Others",
+    9
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI). NDA 202.",
+  "note": "Nitish Kumar resigned as CM after taking Rajya Sabha oath on 10 Apr 2026.",
+  "src": [
+   "S06",
+   "S12",
+   "S41",
+   "S57"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "CG",
+  "n": "Chhattisgarh",
+  "t": "S",
+  "head": "Ramen Deka",
+  "cm": "Vishnu Deo Sai",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2023-12-13",
+  "dcm": [
+   "Arun Sao",
+   "Vijay Sharma"
+  ],
+  "seats": 90,
+  "last": "2023-11",
+  "next": "late 2028 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S122"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    54
+   ],
+   [
+    "INC",
+    35
+   ],
+   [
+    "GGP",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "GA",
+  "n": "Goa",
+  "t": "S",
+  "head": "Ashok Gajapathi Raju",
+  "cm": "Pramod Sawant",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2019-03-19",
+  "seats": 40,
+  "last": "2022-02",
+  "next": "early 2027 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S128"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    20
+   ],
+   [
+    "INC",
+    11
+   ],
+   [
+    "IND",
+    3
+   ],
+   [
+    "AAP",
+    2
+   ],
+   [
+    "MGP",
+    2
+   ],
+   [
+    "GFP",
+    1
+   ],
+   [
+    "RGP",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "HP",
+  "n": "Himachal Pradesh",
+  "t": "S",
+  "head": "Kavinder Gupta",
+  "headSince": "2026-03-10",
+  "cm": "Sukhvinder Singh Sukhu",
+  "party": "INC",
+  "alliance": "INDIA",
+  "cmSince": "2022-12-11",
+  "dcm": [
+   "Mukesh Agnihotri"
+  ],
+  "seats": 68,
+  "last": "2022-11",
+  "next": "late 2027 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S06",
+   "S08",
+   "S138"
+  ],
+  "vs": "X",
+  "tally": [
+   [
+    "INC",
+    40
+   ],
+   [
+    "BJP",
+    25
+   ],
+   [
+    "IND",
+    3
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "JH",
+  "n": "Jharkhand",
+  "t": "S",
+  "head": "Santosh Kumar Gangwar",
+  "cm": "Hemant Soren",
+  "party": "JMM",
+  "alliance": "INDIA",
+  "cmSince": "2024-07-04",
+  "seats": 81,
+  "last": "2024-11",
+  "next": "2029 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S133"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "JMM",
+    34
+   ],
+   [
+    "BJP",
+    21
+   ],
+   [
+    "INC",
+    16
+   ],
+   [
+    "RJD",
+    4
+   ],
+   [
+    "CPI(ML)L",
+    2
+   ],
+   [
+    "AJSU",
+    1
+   ],
+   [
+    "LJP(RV)",
+    1
+   ],
+   [
+    "JLKM",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI). Parties listed account for 80 of 81; one seat not itemised here.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "MP",
+  "n": "Madhya Pradesh",
+  "t": "S",
+  "head": "Mangubhai Patel",
+  "cm": "Mohan Yadav",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2023-12-13",
+  "dcm": [
+   "Rajendra Shukla",
+   "Jagdish Devda"
+  ],
+  "seats": 230,
+  "last": "2023-11",
+  "next": "late 2028 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S119"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    163
+   ],
+   [
+    "INC",
+    66
+   ],
+   [
+    "BAP",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "MN",
+  "n": "Manipur",
+  "t": "S",
+  "head": "Ajay Kumar Bhalla",
+  "cm": "Yumnam Khemchand Singh",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2026-02-04",
+  "dcm": [
+   "Nemcha Kipgen (BJP)",
+   "Losii Dikho (NPF)"
+  ],
+  "seats": 60,
+  "last": "2022-02",
+  "next": "early 2027 (term-based)",
+  "depth": "finance",
+  "note": "Popular government restored in February 2026; re-check with Raj Bhavan notification.",
+  "src": [
+   "S08",
+   "S09",
+   "S139"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    32
+   ]
+  ],
+  "tallyNote": "Election-time result, Mar 2022: BJP 32 of 60 (news report). Other parties not itemised yet.",
+  "tallyVs": "S"
+ },
+ {
+  "id": "ML",
+  "n": "Meghalaya",
+  "t": "S",
+  "head": "C. H. Vijayashankar",
+  "cm": "Conrad Sangma",
+  "party": "NPP",
+  "alliance": "NDA (MDA)",
+  "cmSince": "2018-03-06",
+  "seats": 60,
+  "last": "2023-02",
+  "next": "early 2028 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S135",
+   "S136"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "NPP",
+    26
+   ],
+   [
+    "UDP",
+    11
+   ],
+   [
+    "INC",
+    5
+   ],
+   [
+    "AITC",
+    5
+   ],
+   [
+    "VPP",
+    4
+   ],
+   [
+    "BJP",
+    2
+   ],
+   [
+    "HSPDP",
+    2
+   ],
+   [
+    "PDF",
+    2
+   ],
+   [
+    "IND",
+    2
+   ]
+  ],
+  "tallyNote": "Election-time result, Mar 2023, 59 of 60 seats (poll in one seat was held later). Secondary reports of ECI figures.",
+  "tallyVs": "S"
+ },
+ {
+  "id": "MZ",
+  "n": "Mizoram",
+  "t": "S",
+  "head": "V. K. Singh",
+  "cm": "Lalduhoma",
+  "party": "ZPM",
+  "alliance": "None",
+  "cmSince": "2023-12-08",
+  "seats": 40,
+  "last": "2023-11",
+  "next": "late 2028 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S121"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "ZPM",
+    27
+   ],
+   [
+    "MNF",
+    10
+   ],
+   [
+    "BJP",
+    2
+   ],
+   [
+    "INC",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "NL",
+  "n": "Nagaland",
+  "t": "S",
+  "head": "Nand Kishore Yadav",
+  "headSince": "2026-03-13",
+  "cm": "Neiphiu Rio",
+  "party": "NPF",
+  "alliance": "NDA (PDA)",
+  "cmSince": "2018-03-08",
+  "seats": 60,
+  "last": "2023-02",
+  "next": "early 2028 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S06",
+   "S08",
+   "S136",
+   "S135"
+  ],
+  "vs": "X",
+  "tally": [
+   [
+    "NDPP",
+    25
+   ],
+   [
+    "BJP",
+    12
+   ],
+   [
+    "NCP",
+    7
+   ],
+   [
+    "NPP",
+    5
+   ],
+   [
+    "IND",
+    4
+   ],
+   [
+    "LJP(RV)",
+    2
+   ],
+   [
+    "NPF",
+    2
+   ],
+   [
+    "RPI(A)",
+    2
+   ],
+   [
+    "JD(U)",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result, Mar 2023 (secondary table of ECI figures).",
+  "tallyVs": "S"
+ },
+ {
+  "id": "PB",
+  "n": "Punjab",
+  "t": "S",
+  "head": "Gulab Chand Kataria",
+  "cm": "Bhagwant Mann",
+  "party": "AAP",
+  "alliance": "None",
+  "cmSince": "2022-03-16",
+  "seats": 117,
+  "last": "2022-02",
+  "next": "early 2027 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S130"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "AAP",
+    92
+   ],
+   [
+    "INC",
+    18
+   ],
+   [
+    "SAD",
+    3
+   ],
+   [
+    "BJP",
+    2
+   ],
+   [
+    "BSP",
+    1
+   ],
+   [
+    "IND",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "SK",
+  "n": "Sikkim",
+  "t": "S",
+  "head": "Dushyant Gautam",
+  "headSince": "Appointed 12 Oct 2026",
+  "cm": "Prem Singh Tamang",
+  "party": "SKM",
+  "alliance": "NDA (NEDA)",
+  "cmSince": "2019-05-27",
+  "seats": 32,
+  "last": "2024-04",
+  "next": "2029 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S07",
+   "S08",
+   "S126"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "SKM",
+    31
+   ],
+   [
+    "SDF",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result, Jun 2024 (news report of ECI figures).",
+  "tallyVs": "S"
+ },
+ {
+  "id": "TR",
+  "n": "Tripura",
+  "t": "S",
+  "head": "N. Indrasena Reddy",
+  "cm": "Manik Saha",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2022-05-15",
+  "seats": 60,
+  "last": "2023-02",
+  "next": "early 2028 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S134"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    32
+   ],
+   [
+    "TMP",
+    13
+   ],
+   [
+    "CPI(M)",
+    11
+   ],
+   [
+    "INC",
+    3
+   ],
+   [
+    "IPFT",
+    1
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "UK",
+  "n": "Uttarakhand",
+  "t": "S",
+  "head": "Dhal Singh Bisen",
+  "headSince": "Appointed 12 Oct 2026",
+  "cm": "Pushkar Singh Dhami",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2021-07-04",
+  "seats": 70,
+  "last": "2022-02",
+  "next": "early 2027 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S07",
+   "S08",
+   "S129"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "BJP",
+    47
+   ],
+   [
+    "INC",
+    19
+   ],
+   [
+    "BSP",
+    2
+   ],
+   [
+    "IND",
+    2
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "DL",
+  "n": "Delhi",
+  "t": "UL",
+  "head": "Taranjit Singh Sandhu (LG)",
+  "headSince": "2026-03-11",
+  "cm": "Rekha Gupta",
+  "party": "BJP",
+  "alliance": "NDA",
+  "cmSince": "2025-02-20",
+  "seats": 70,
+  "last": "2025-02",
+  "next": "2030 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S06",
+   "S08",
+   "S137"
+  ],
+  "vs": "X",
+  "tally": [
+   [
+    "BJP",
+    48
+   ],
+   [
+    "AAP",
+    22
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), all seats. INC won no seat.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "JK",
+  "n": "Jammu and Kashmir",
+  "t": "UL",
+  "head": "Manoj Sinha (LG)",
+  "cm": "Omar Abdullah",
+  "party": "JKNC",
+  "alliance": "INDIA",
+  "cmSince": "2024-10-16",
+  "dcm": [
+   "Surinder Kumar Choudhary"
+  ],
+  "seats": 90,
+  "last": "2024-09",
+  "next": "2029 (term-based)",
+  "depth": "finance",
+  "src": [
+   "S08",
+   "S09",
+   "S132"
+  ],
+  "vs": "S",
+  "tally": [
+   [
+    "JKNC",
+    42
+   ],
+   [
+    "BJP",
+    29
+   ],
+   [
+    "INC",
+    6
+   ],
+   [
+    "JKPDP",
+    3
+   ],
+   [
+    "JPC",
+    1
+   ],
+   [
+    "IND",
+    7
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI). Parties listed account for 88 of 90; two single-seat winners not itemised here.",
+  "tallyVs": "P"
+ },
+ {
+  "id": "PY",
+  "n": "Puducherry",
+  "t": "UL",
+  "head": "K. Kailashnathan (LG)",
+  "cm": "N. Rangaswamy",
+  "party": "AINRC",
+  "alliance": "NDA",
+  "cmSince": "2021-05-07",
+  "seats": 30,
+  "last": "2026-04",
+  "next": "2031 (term-based)",
+  "depth": "finance",
+  "tally": [
+   [
+    "AINRC",
+    12
+   ],
+   [
+    "DMK",
+    5
+   ],
+   [
+    "BJP",
+    4
+   ],
+   [
+    "TVK",
+    2
+   ],
+   [
+    "INC",
+    1
+   ],
+   [
+    "LJK",
+    1
+   ],
+   [
+    "AIADMK",
+    1
+   ],
+   [
+    "NYMK",
+    1
+   ],
+   [
+    "IND",
+    3
+   ]
+  ],
+  "tallyNote": "Election-time result (ECI), 30 elected seats; nominated members excluded.",
+  "src": [
+   "S08",
+   "S55",
+   "S44"
+  ],
+  "vs": "P"
+ },
+ {
+  "id": "LA",
+  "n": "Ladakh",
+  "t": "UN",
+  "head": "Vinai Kumar Saxena (LG)",
+  "headSince": "2026-03-13",
+  "depth": "foundation",
+  "src": [
+   "S06",
+   "S09"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "AN",
+  "n": "Andaman and Nicobar Islands",
+  "t": "UN",
+  "head": "D. K. Joshi (LG)",
+  "depth": "foundation",
+  "src": [
+   "S09"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "CH",
+  "n": "Chandigarh",
+  "t": "UN",
+  "head": "Gulab Chand Kataria (Administrator, as Punjab Governor)",
+  "depth": "foundation",
+  "src": [
+   "S09"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "DD",
+  "n": "Dadra and Nagar Haveli and Daman and Diu",
+  "t": "UN",
+  "head": "Praful Khoda Patel (Administrator)",
+  "depth": "foundation",
+  "src": [
+   "S09"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "LD",
+  "n": "Lakshadweep",
+  "t": "UN",
+  "head": "Praful Khoda Patel (Administrator)",
+  "depth": "foundation",
+  "src": [
+   "S09"
+  ],
+  "vs": "S"
+ }
+]

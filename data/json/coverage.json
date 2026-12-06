@@ -1,0 +1,77 @@
+[
+ {
+  "k": "States and UTs (leadership)",
+  "target": 36,
+  "cat": "states"
+ },
+ {
+  "k": "Union Council of Ministers",
+  "target": null,
+  "cat": "union"
+ },
+ {
+  "k": "Lok Sabha members",
+  "target": 543,
+  "have": 0,
+  "why": "Not collected in Phase 1. Ingest from Lok Sabha member list (scripts/ingest_members.py)."
+ },
+ {
+  "k": "Rajya Sabha members",
+  "target": 245,
+  "have": 0,
+  "why": "Not collected in Phase 1."
+ },
+ {
+  "k": "MLAs (all assemblies)",
+  "target": "seats",
+  "have": 0,
+  "why": "Not collected in Phase 1. Target is the sum of house strengths of 28 states and 3 UTs with legislatures, computed from the state records."
+ },
+ {
+  "k": "Chief Secretaries or Advisers (36 States/UTs)",
+  "target": 36,
+  "cat": "cs"
+ },
+ {
+  "k": "Senior officials (all)",
+  "target": null,
+  "cat": "officials"
+ },
+ {
+  "k": "Union ministry budgets (BE 2026-27)",
+  "target": null,
+  "cat": "ministries"
+ },
+ {
+  "k": "State budget profiles 2026-27 (28 states + 3 UTs with legislatures)",
+  "target": 31,
+  "cat": "state_finance"
+ },
+ {
+  "k": "Tenders and contracts",
+  "target": null,
+  "have": 0,
+  "why": "Not collected. GeM and CPPP ingestion is designed but not run."
+ },
+ {
+  "k": "Projects",
+  "target": null,
+  "have": 0,
+  "why": "Not collected in Phase 1."
+ },
+ {
+  "k": "States/UTs with senior secretariat officials beyond the Chief Secretary",
+  "target": 36,
+  "cat": "secretariat"
+ },
+ {
+  "k": "State councils of ministers (31 legislatures)",
+  "target": 31,
+  "cat": "cabinets"
+ },
+ {
+  "k": "Election-time seat tallies (31 legislatures)",
+  "target": 31,
+  "cat": "tally"
+ }
+]

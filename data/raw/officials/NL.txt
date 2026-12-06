@@ -1,0 +1,11 @@
+#SRC a | Nagaland transfers IAS, NCS, NSS officers; Abhijit Sinha gets P&AR (2026) | Indian Masterminds | https://indianmasterminds.com/news/nagaland-ias-ncs-nss-transfers-2026-abhijit-sinha-par-221607/
+#SRC b | Nagaland Govt announces bureaucratic reshuffle, reallocates key charges (2026) | Morung Express | https://morungexpress.com/nagaland-govt-announces-bureaucratic-reshuffle-reallocates-key-charges
+#SRC c | Kikheto Sema assumes charge as Principal Secretary and Development Commissioner (21 May 2026) | Government of Nagaland (DIPR) | https://ipr.nagaland.gov.in/node/20962
+#SRC d | Department of Personnel and Administrative Reforms home page | Government of Nagaland | https://dpar.nagaland.gov.in/
+#PENDING The Nagaland DP&AR site lists an order appointing Benchilo Thong, IAS, Additional Chief Secretary, as Chief Secretary; Sentiyanger Imchen is due to retire in January 2027. Effective date not confirmed.
+Abhijit Sinha | | Principal Secretary to the Chief Minister; Home Commissioner; additional charge Principal Secretary, Personnel and Administrative Reforms | 2026 | a,b | X
+K.D. Vizo | | Principal Secretary to the Chief Minister; Tribal Affairs; additional charge Law and Justice | 2026 | b | S
+Kikheto Sema | | Principal Secretary and Development Commissioner, Planning and Transformation | 2026-05-21 | c | P
+Mohammed Ali Shihab A. | | Commissioner and Secretary, Personnel and Administrative Reforms | as of 2026-10 | d | P
+Vineet Kumar | | Additional Secretary, Finance and IDAN; Additional Secretary to the Chief Minister | 2026 | a,b | X
+Benchilo Thong | | Additional Chief Secretary; named as next Chief Secretary (see note) | as of 2026-10 | d | P

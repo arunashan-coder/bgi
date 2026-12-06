@@ -1,0 +1,46 @@
+#URL https://en.wikipedia.org/wiki/Suvendu_Adhikari_ministry
+#T Suvendu Adhikari ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2026-06-01
+Suvendu Adhikari | BJP | CM | Home and Hill Affairs, Land and Land Reforms, Refugee Relief, Power, Information and Cultural Affairs, Personnel and Administrative Reforms, all unallocated
+Dilip Ghosh | BJP | Cabinet | Panchayats and Rural Development, Agriculture Marketing
+Agnimitra Paul | BJP | Cabinet | Urban Development and Municipal Affairs
+Ashok Kirtania | BJP | Cabinet | Food and Supplies, Co-operation
+Kshudiram Tudu | BJP | Cabinet | Tribal Development, Minority Affairs and Madrasah Education
+Nisith Pramanik | BJP | Cabinet | North Bengal Development, Water Resources Investigation and Development
+Tapas Roy | BJP | Cabinet | Industry, Commerce and Enterprises, Public Enterprises, Non-Conventional and Renewable Energy
+Swapan Dasgupta | BJP | Cabinet | Finance
+Shankar Ghosh | BJP | Cabinet | Parliamentary Affairs, Tourism
+Gouri Shankar Ghosh | BJP | Cabinet | Backward Classes Welfare, Mass Education Extension and Library Services
+Dipak Barman | BJP | Cabinet | School Education, Housing, MSME and Textiles
+Manoj Kumar Oraon | BJP | Cabinet | Forests, Environment
+Jagannath Chattopadhyay | BJP | Cabinet | Higher Education, Technical Education, Training and Skill Development
+Dudh Kumar Mondal | BJP | Cabinet | Agriculture
+Sharadwat Mukherjee | BJP | Cabinet | Health and Family Welfare
+Arup Kumar Das | BJP | Cabinet | Irrigation and Waterways
+Ajay Kumar Poddar | BJP | Cabinet | Public Health Engineering, Public Works
+Kalyan Chakraborty | BJP | Cabinet | IT and Electronics, Science and Technology, Biotechnology, Food Processing and Horticulture
+Arjun Singh | BJP | Cabinet | Labour, Transport
+Malati Rava Roy | BJP | MoS(I/C) | Women and Child Development, Social Welfare, Self-Help Groups
+Indranil Khan | BJP | MoS(I/C) | Youth Services and Sports, Consumer Affairs
+Rajesh Mahata | BJP | MoS(I/C) | Animal Resources Development, Fisheries
+Ashok Dinda | BJP | MoS | Agriculture Marketing, MSME and Textiles
+Umesh Rai | BJP | MoS | Parliamentary Affairs, Urban Development
+Koushik Chowdhury | BJP | MoS | School Education, Fire and Emergency Services
+Kalita Maji | BJP | MoS | Housing
+Moumita Biswas Mishra | BJP | MoS | Industry, Commerce and Enterprises, Science and Technology
+Gargi Das Ghosh | BJP | MoS | Power, Renewable Energy
+Dipankar Jana | BJP | MoS | Land and Land Reforms, Sundarban Affairs
+Purnima Chakraborty | BJP | MoS | Information and Cultural Affairs, Tourism
+Bishal Lama | BJP | MoS | Home and Hill Affairs, Minority Affairs
+Hare Krishna Bera | BJP | MoS | Higher and Technical Education, Skill Development
+Anandamoy Barman | BJP | MoS | Transport, Finance
+Shantanu Pramanik | BJP | MoS | Food and Supplies, Panchayats and Rural Development
+Biraj Biswas | BJP | MoS | Law, Judiciary, North Bengal Development
+Amiya Kisku | BJP | MoS | Food Processing and Horticulture, Agriculture
+Joyel Murmu | BJP | MoS | Tribal Development, Irrigation and Waterways
+Bhaskar Bhattacharya | BJP | MoS | Public Health Engineering, Labour
+Dibakar Gharami | BJP | MoS | Co-operation, Forests, Environment
+Sumana Sarkar | BJP | MoS | Health and Family Welfare
+Nadiar Chand Bouri | BJP | MoS | Backward Classes Welfare, Public Works

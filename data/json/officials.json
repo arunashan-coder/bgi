@@ -1,0 +1,4192 @@
+[
+ {
+  "id": "O1",
+  "name": "Manisha Patankar-Mhaiskar",
+  "svc": "IAS",
+  "batch": 1992,
+  "cadre": "Maharashtra",
+  "post": "Chief Secretary, Government of Maharashtra",
+  "since": "2026-11-30",
+  "prev": [
+   [
+    "Additional Chief Secretary, Home",
+    "2026-02",
+    "2026-11-30"
+   ]
+  ],
+  "retire": "March 2029 (reported superannuation)",
+  "gov": "MH",
+  "src": [
+   "S26"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O2",
+  "name": "Deependra Singh Kushwah",
+  "svc": "IAS",
+  "batch": 2006,
+  "cadre": "Maharashtra",
+  "post": "CEO, Maharashtra Industrial Development Corporation (MIDC)",
+  "since": "2026-06-16",
+  "prev": [
+   [
+    "Development Commissioner (Industries)",
+    null,
+    "2026-06-16"
+   ]
+  ],
+  "gov": "MH",
+  "src": [
+   "S27"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O3",
+  "name": "Sanjay Sethi",
+  "svc": "IAS",
+  "cadre": "Maharashtra",
+  "post": "Additional Chief Secretary, Transport and Ports Department",
+  "asOf": "2026-08-12",
+  "gov": "MH",
+  "src": [
+   "S28"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O4",
+  "name": "Pradeep P.",
+  "svc": "IAS",
+  "cadre": "Maharashtra",
+  "post": "CEO, Maharashtra Maritime Board",
+  "asOf": "2026-08-12",
+  "gov": "MH",
+  "src": [
+   "S28",
+   "S40"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "O5",
+  "name": "P. Velrasu",
+  "svc": "IAS",
+  "batch": 2002,
+  "cadre": "Maharashtra",
+  "post": "Secretary (Forest), Revenue and Forest Department",
+  "since": "2026-06-16",
+  "prev": [
+   [
+    "CEO, MIDC",
+    null,
+    "2026-06-16"
+   ]
+  ],
+  "gov": "MH",
+  "src": [
+   "S27"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O6",
+  "name": "Rajesh Agarwal",
+  "svc": "IAS",
+  "batch": 1989,
+  "cadre": "Maharashtra",
+  "post": "Retired (former Chief Secretary, Maharashtra)",
+  "since": "2026-11-30",
+  "prev": [
+   [
+    "Chief Secretary, Maharashtra",
+    "2025-11",
+    "2026-11-30"
+   ]
+  ],
+  "gov": "MH",
+  "src": [
+   "S26"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O7",
+  "name": "Manoj Kumar Das",
+  "svc": "IAS",
+  "batch": 1990,
+  "cadre": "Gujarat",
+  "post": "Chief Secretary, Government of Gujarat",
+  "since": "2025-10-31",
+  "retire": "20 Dec 2026 (reported); successor not yet announced",
+  "gov": "GJ",
+  "src": [
+   "S61"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O8",
+  "name": "Sanjay Jaju",
+  "svc": "IAS",
+  "batch": 1992,
+  "cadre": "Telangana",
+  "post": "Chief Secretary, Government of Telangana",
+  "since": "2026-06-30",
+  "prev": [
+   [
+    "Secretary, Government of India (central deputation)",
+    null,
+    "2026-06"
+   ]
+  ],
+  "retire": "February 2029 (reported)",
+  "gov": "TG",
+  "src": [
+   "S62"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O9",
+  "name": "G. Sai Prasad",
+  "svc": "IAS",
+  "batch": 1991,
+  "cadre": "Andhra Pradesh",
+  "post": "Chief Secretary, Government of Andhra Pradesh",
+  "since": "2026-03-01",
+  "prev": [
+   [
+    "Special Chief Secretary, Water Resources",
+    null,
+    "2026-02-28"
+   ]
+  ],
+  "retire": "Extended to 31 May 2027",
+  "gov": "AP",
+  "src": [
+   "S63"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O10",
+  "name": "M. Sai Kumar",
+  "svc": "IAS",
+  "batch": 1990,
+  "cadre": "Tamil Nadu",
+  "post": "Chief Secretary, Government of Tamil Nadu",
+  "since": "2026-04-08",
+  "retire": "Extended to 28 Feb 2027; successor search reported",
+  "gov": "TN",
+  "src": [
+   "S64"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O11",
+  "name": "Shalini Rajneesh",
+  "svc": "IAS",
+  "batch": 1989,
+  "cadre": "Karnataka",
+  "post": "Chief Secretary, Government of Karnataka",
+  "since": "2024-07-31",
+  "asOf": "2026-11-24",
+  "gov": "KA",
+  "src": [
+   "S65"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O12",
+  "name": "Bishwanath Sinha",
+  "svc": "IAS",
+  "batch": 1992,
+  "cadre": "Keralam",
+  "post": "Chief Secretary, Government of Keralam",
+  "since": "2026-06-30",
+  "prev": [
+   [
+    "Additional Chief Secretary, Home and Vigilance",
+    "2023",
+    "2026-06-30"
+   ]
+  ],
+  "gov": "KL",
+  "src": [
+   "S66"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O13",
+  "name": "Shashi Prakash Goyal",
+  "svc": "IAS",
+  "batch": 1989,
+  "cadre": "Uttar Pradesh",
+  "post": "Chief Secretary, Government of Uttar Pradesh",
+  "since": "2025-07-31",
+  "retire": "January 2027 (reported)",
+  "gov": "UP",
+  "src": [
+   "S67"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O14",
+  "name": "Anurag Rastogi",
+  "svc": "IAS",
+  "batch": 1990,
+  "cadre": "Haryana",
+  "post": "Chief Secretary, Government of Haryana",
+  "since": "2024-10-31",
+  "retire": "Extension ends 31 Dec 2026",
+  "gov": "HR",
+  "src": [
+   "S68"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O15",
+  "name": "V. Srinivas",
+  "svc": "IAS",
+  "batch": 1989,
+  "cadre": "Rajasthan",
+  "post": "Chief Secretary, Government of Rajasthan",
+  "since": "2025-11-17",
+  "retire": "Extended to 28 Feb 2027",
+  "gov": "RJ",
+  "src": [
+   "S69"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O16",
+  "name": "Anu Garg",
+  "svc": "IAS",
+  "cadre": "Odisha",
+  "post": "Chief Secretary, Government of Odisha",
+  "since": "2025-12-31",
+  "gov": "OD",
+  "src": [
+   "S70"
+  ],
+  "vs": "P"
+ },
+ {
+  "id": "O17",
+  "name": "Manoj Kumar Agarwal",
+  "svc": "IAS",
+  "batch": 1990,
+  "cadre": "West Bengal",
+  "post": "Chief Secretary, Government of West Bengal",
+  "since": "2026-05-11",
+  "prev": [
+   [
+    "Chief Electoral Officer, West Bengal",
+    null,
+    "2026-05-11"
+   ]
+  ],
+  "gov": "WB",
+  "src": [
+   "S71"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O18",
+  "name": "Pratyaya Amrit",
+  "svc": "IAS",
+  "batch": 1991,
+  "cadre": "Bihar",
+  "post": "Chief Secretary, Government of Bihar",
+  "since": "2025-09-01",
+  "prev": [],
+  "retire": "Superannuation 31 Jul 2027 (civil list)",
+  "gov": "BR",
+  "src": [
+   "S98"
+  ],
+  "vs": "P"
+ },
+ {
+  "id": "O19",
+  "name": "Ashok Barnwal",
+  "svc": "IAS",
+  "batch": 1991,
+  "cadre": "Madhya Pradesh",
+  "post": "Chief Secretary, Government of Madhya Pradesh",
+  "since": "2026-07-23",
+  "prev": [],
+  "retire": null,
+  "gov": "MP",
+  "src": [
+   "S99"
+  ],
+  "vs": "S",
+  "note": "Succeeded Anurag Jain, who moved to NITI Aayog as CEO."
+ },
+ {
+  "id": "O20",
+  "name": "Vikas Sheel",
+  "svc": "IAS",
+  "batch": 1994,
+  "cadre": "Chhattisgarh",
+  "post": "Chief Secretary, Government of Chhattisgarh",
+  "since": "2025-09",
+  "prev": [],
+  "retire": null,
+  "gov": "CG",
+  "src": [
+   "S112"
+  ],
+  "vs": "S",
+  "note": "Appointment cleared Sep 2025; formal notification not seen. Confirm current holder."
+ },
+ {
+  "id": "O21",
+  "name": "K.A.P. Sinha",
+  "svc": "IAS",
+  "batch": 1992,
+  "cadre": "Punjab",
+  "post": "Chief Secretary, Government of Punjab",
+  "since": "2024-10-09",
+  "prev": [],
+  "retire": null,
+  "gov": "PB",
+  "src": [
+   "S113",
+   "S114"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "O22",
+  "name": "K.K. Pant",
+  "svc": "IAS",
+  "batch": 1993,
+  "cadre": "Himachal Pradesh",
+  "post": "Chief Secretary (additional charge), Government of Himachal Pradesh",
+  "since": "2026-06-01",
+  "prev": [],
+  "retire": null,
+  "gov": "HP",
+  "src": [
+   "S100"
+  ],
+  "vs": "S",
+  "note": "Additional charge after Sanjay Gupta retired on 31 May 2026; regular appointment not seen."
+ },
+ {
+  "id": "O23",
+  "name": "Anand Bardhan",
+  "svc": "IAS",
+  "batch": 1992,
+  "cadre": "Uttarakhand",
+  "post": "Chief Secretary, Government of Uttarakhand",
+  "since": null,
+  "prev": [],
+  "retire": null,
+  "gov": "UK",
+  "src": [
+   "S111"
+  ],
+  "vs": "S",
+  "note": "Reference list only; start date not sourced."
+ },
+ {
+  "id": "O24",
+  "name": "Avinash Kumar",
+  "svc": "IAS",
+  "batch": null,
+  "cadre": "Jharkhand",
+  "post": "Chief Secretary, Government of Jharkhand",
+  "since": "2025-09-30",
+  "prev": [],
+  "retire": null,
+  "gov": "JH",
+  "src": [
+   "S101"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O25",
+  "name": "V. Candavelou",
+  "svc": "IAS",
+  "batch": 1997,
+  "cadre": "AGMUT",
+  "post": "Chief Secretary, Government of Goa",
+  "since": "2024-11-07",
+  "prev": [],
+  "retire": null,
+  "gov": "GA",
+  "src": [
+   "S110"
+  ],
+  "vs": "X",
+  "note": "Confirmed by the Goa government secretaries page, 2026."
+ },
+ {
+  "id": "O26",
+  "name": "Ravi Kota",
+  "svc": "IAS",
+  "batch": 1993,
+  "cadre": "Assam-Meghalaya",
+  "post": "Chief Secretary, Government of Assam",
+  "since": "2024-04-01",
+  "prev": [],
+  "retire": "Second extension to 30 Apr 2027",
+  "gov": "AS",
+  "src": [
+   "S102"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O27",
+  "name": "Sampath Kumar",
+  "svc": "IAS",
+  "batch": 1997,
+  "cadre": "Assam-Meghalaya",
+  "post": "Chief Secretary, Government of Meghalaya",
+  "since": "2026-11-30",
+  "prev": [],
+  "retire": null,
+  "gov": "ML",
+  "src": [
+   "S103"
+  ],
+  "vs": "S",
+  "note": "Succeeded Shakil P. Ahammed on his retirement."
+ },
+ {
+  "id": "O28",
+  "name": "Sentiyanger Imchen",
+  "svc": "IAS",
+  "batch": 1991,
+  "cadre": "Nagaland",
+  "post": "Chief Secretary, Government of Nagaland",
+  "since": "2025-08-01",
+  "prev": [],
+  "retire": null,
+  "gov": "NL",
+  "src": [
+   "S107"
+  ],
+  "vs": "P"
+ },
+ {
+  "id": "O29",
+  "name": "Puneet Kumar Goel",
+  "svc": "IAS",
+  "batch": 1991,
+  "cadre": "AGMUT",
+  "post": "Chief Secretary, Government of Manipur",
+  "since": "2025-07",
+  "prev": [],
+  "retire": null,
+  "gov": "MN",
+  "src": [
+   "S108"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O30",
+  "name": "Ravindra Telang",
+  "svc": "IAS",
+  "batch": null,
+  "cadre": "Sikkim",
+  "post": "Chief Secretary, Government of Sikkim",
+  "since": "2025-01",
+  "prev": [],
+  "retire": null,
+  "gov": "SK",
+  "src": [
+   "S109"
+  ],
+  "vs": "X",
+  "note": "Confirmed as Chief Secretary on the Sikkim government who's who page, Dec 2026."
+ },
+ {
+  "id": "O31",
+  "name": "Khilli Ram Meena",
+  "svc": "IAS",
+  "batch": 1993,
+  "cadre": "AGMUT",
+  "post": "Chief Secretary, Government of Mizoram",
+  "since": "2024-11-21",
+  "prev": [],
+  "retire": null,
+  "gov": "MZ",
+  "src": [
+   "S110"
+  ],
+  "vs": "O"
+ },
+ {
+  "id": "O32",
+  "name": "Manish Kumar Gupta",
+  "svc": "IAS",
+  "batch": 1991,
+  "cadre": "AGMUT",
+  "post": "Chief Secretary, Government of Arunachal Pradesh",
+  "since": "2024-09-16",
+  "prev": [],
+  "retire": null,
+  "gov": "AR",
+  "src": [
+   "S110"
+  ],
+  "vs": "O"
+ },
+ {
+  "id": "O33",
+  "name": "Jitendra Kumar Sinha",
+  "svc": "IAS",
+  "batch": 1996,
+  "cadre": "Tripura",
+  "post": "Chief Secretary, Government of Tripura",
+  "since": null,
+  "prev": [],
+  "retire": null,
+  "gov": "TR",
+  "src": [
+   "S115"
+  ],
+  "vs": "X",
+  "note": "Also listed as Chief Secretary on the Tripura government senior officers page (undated, read Dec 2026)."
+ },
+ {
+  "id": "O34",
+  "name": "Rajeev Verma",
+  "svc": "IAS",
+  "batch": 1992,
+  "cadre": "AGMUT",
+  "post": "Chief Secretary, Government of NCT of Delhi",
+  "since": "2025-10-01",
+  "prev": [],
+  "retire": null,
+  "gov": "DL",
+  "src": [
+   "S106"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O35",
+  "name": "Shailendra Kumar",
+  "svc": "IAS",
+  "batch": null,
+  "cadre": "AGMUT",
+  "post": "Chief Secretary (interim charge), UT of Jammu and Kashmir",
+  "since": "2026-11-02",
+  "prev": [],
+  "retire": "Holds charge until Sajjan Singh Yadav joins",
+  "gov": "JK",
+  "src": [
+   "S104"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "O36",
+  "name": "Sharat Chauhan",
+  "svc": "IAS",
+  "batch": 1994,
+  "cadre": "AGMUT",
+  "post": "Chief Secretary, Government of Puducherry",
+  "since": "2024-02-14",
+  "prev": [],
+  "retire": null,
+  "gov": "PY",
+  "src": [
+   "S110"
+  ],
+  "vs": "X",
+  "note": "Confirmed by the Puducherry government secretaries page and 2026 government orders."
+ },
+ {
+  "id": "O37",
+  "name": "Ashish Kundra",
+  "svc": "IAS",
+  "batch": 1996,
+  "cadre": "AGMUT",
+  "post": "Chief Secretary, UT of Ladakh",
+  "since": "2026-01-01",
+  "prev": [],
+  "retire": null,
+  "gov": "LA",
+  "src": [
+   "S105"
+  ],
+  "vs": "P"
+ },
+ {
+  "id": "O38",
+  "name": "Chandra Bhushan Kumar",
+  "svc": "IAS",
+  "batch": 1995,
+  "cadre": "AGMUT",
+  "post": "Chief Secretary, UT of Andaman and Nicobar Islands",
+  "since": "2024-11-25",
+  "prev": [],
+  "retire": null,
+  "gov": "AN",
+  "src": [
+   "S110"
+  ],
+  "vs": "O"
+ },
+ {
+  "id": "O39",
+  "name": "Sandeep Kumar",
+  "svc": "IAS",
+  "batch": 1997,
+  "cadre": "AGMUT",
+  "post": "Adviser to the Administrator, UT of Lakshadweep",
+  "since": "2023-07-17",
+  "prev": [],
+  "retire": null,
+  "gov": "LD",
+  "src": [
+   "S110"
+  ],
+  "vs": "O"
+ },
+ {
+  "id": "O40",
+  "name": "Amit Singla",
+  "svc": "IAS",
+  "batch": 2003,
+  "cadre": "AGMUT",
+  "post": "Adviser to the Administrator, UT of Dadra and Nagar Haveli and Daman and Diu",
+  "since": "2023-03-27",
+  "prev": [],
+  "retire": null,
+  "gov": "DD",
+  "src": [
+   "S110"
+  ],
+  "vs": "O"
+ },
+ {
+  "id": "AP01",
+  "name": "K. Vijayanand",
+  "svc": "IAS",
+  "post": "Ex-officio Special Chief Secretary to the Chief Minister (re-employed after retirement); additional charge Special Chief Secretary, Energy and CMD, APTransco",
+  "gov": "AP",
+  "src": [
+   "S200"
+  ],
+  "vs": "S",
+  "since": "2026-02-28"
+ },
+ {
+  "id": "AP02",
+  "name": "Peeyush Kumar",
+  "svc": "IAS",
+  "post": "Principal Finance Secretary; additional charge Planning",
+  "gov": "AP",
+  "src": [
+   "S201"
+  ],
+  "vs": "S",
+  "batch": 1997
+ },
+ {
+  "id": "AP03",
+  "name": "Krishna Babu",
+  "svc": "IAS",
+  "post": "Special Chief Secretary, Transport, Roads and Buildings; additional charge Infrastructure and Investments",
+  "gov": "AP",
+  "src": [
+   "S202"
+  ],
+  "vs": "S",
+  "batch": 1993
+ },
+ {
+  "id": "AP04",
+  "name": "Shamsher Singh Rawat",
+  "svc": "IAS",
+  "post": "Special Chief Secretary, Tourism and Culture",
+  "gov": "AP",
+  "src": [
+   "S203"
+  ],
+  "vs": "S",
+  "since": "2026-08-07"
+ },
+ {
+  "id": "AP05",
+  "name": "Shubham Bansal",
+  "svc": "IAS",
+  "post": "Director of Industries; additional charge MD, AP State Finance Corporation",
+  "gov": "AP",
+  "src": [
+   "S204"
+  ],
+  "vs": "S",
+  "since": "2026-10"
+ },
+ {
+  "id": "AP06",
+  "name": "Sagili Shan Mohan",
+  "svc": "IAS",
+  "post": "Chief Executive Officer, AP Economic Development Board",
+  "gov": "AP",
+  "src": [
+   "S205"
+  ],
+  "vs": "S",
+  "since": "2026-03-29"
+ },
+ {
+  "id": "AP07",
+  "name": "Anantha Ramu",
+  "svc": "IAS",
+  "post": "Special Chief Secretary to the Governor",
+  "gov": "AP",
+  "src": [
+   "S202"
+  ],
+  "vs": "S",
+  "batch": 1990
+ },
+ {
+  "id": "AP08",
+  "name": "Muddada Ravichandra",
+  "svc": "IAS",
+  "post": "Executive Officer, Tirumala Tirupati Devasthanams",
+  "gov": "AP",
+  "src": [
+   "S206"
+  ],
+  "vs": "S",
+  "batch": 1996,
+  "since": "2026"
+ },
+ {
+  "id": "AR01",
+  "name": "Kaling Tayeng",
+  "svc": "IAS",
+  "post": "Principal Secretary, Political, Public Works, Home, Border Affairs, Election; Principal Resident Commissioner, New Delhi",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 1998,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR02",
+  "name": "Ankur Garg",
+  "svc": "IAS",
+  "post": "Commissioner, Economics and Statistics, Coordination, Planning and Investment",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2003,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR03",
+  "name": "Vivek Pandey",
+  "svc": "IAS",
+  "post": "Commissioner, Transport, Agriculture Production, Urban Affairs",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2003,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR04",
+  "name": "Amjad Tak",
+  "svc": "IAS",
+  "post": "Commissioner, Education, Food and Civil Supplies, Consumer Affairs",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2005,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR05",
+  "name": "Pawan Kumar Sain",
+  "svc": "IAS",
+  "post": "Commissioner, Health and Family Welfare, Public Health Engineering and Water Supply",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2005,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR06",
+  "name": "Saugat Biswas",
+  "svc": "IAS",
+  "post": "Commissioner, Industries, Trade and Commerce, Skill Development, Labour",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2006,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR07",
+  "name": "Y.W. Ringu",
+  "svc": "IAS",
+  "post": "Commissioner, Finance, Tax and Excise",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2008,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR08",
+  "name": "Yashpal Garg",
+  "svc": "IAS",
+  "post": "Commissioner, Personnel, Vigilance, Law; OSD to Chief Secretary",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2008,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR09",
+  "name": "Swapnil M. Naik",
+  "svc": "IAS",
+  "post": "Secretary, Vigilance, Civil Aviation, Tourism",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2009,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR10",
+  "name": "C.N. Longphai",
+  "svc": "IAS",
+  "post": "Secretary, Home; Inspector General of Prisons",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2009,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR11",
+  "name": "Audesh Kumar Singh",
+  "svc": "IAS",
+  "post": "Secretary, Chief Minister's Office, PHE and Water Supply, Land Management, Geology and Mining",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2010,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR12",
+  "name": "R.K. Sharma",
+  "svc": "IAS",
+  "post": "Secretary, Planning, Power",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2010,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR13",
+  "name": "Nyali Ete",
+  "svc": "IAS",
+  "post": "Secretary, Information and Public Relations, Printing, Urban Affairs",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2010,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AR14",
+  "name": "Taru Talo",
+  "svc": "IAS",
+  "post": "Secretary, Trade and Commerce, Labour and Employment",
+  "gov": "AR",
+  "src": [
+   "S207"
+  ],
+  "vs": "O",
+  "batch": 2011,
+  "since": "2025-05-31"
+ },
+ {
+  "id": "AS01",
+  "name": "Megha Nidhi Dahal",
+  "svc": "IAS",
+  "post": "Secretary, Finance; additional charge MD, Assam Industrial Development Corporation",
+  "gov": "AS",
+  "src": [
+   "S209"
+  ],
+  "vs": "S",
+  "since": "2026-03"
+ },
+ {
+  "id": "AS02",
+  "name": "Hivare Nisarg Gautam",
+  "svc": "IAS",
+  "post": "Secretary, Chief Minister's Office; MD, Assam Urban Infrastructure Development and Finance Corporation",
+  "gov": "AS",
+  "src": [
+   "S208",
+   "S210"
+  ],
+  "vs": "X",
+  "since": "2026-03"
+ },
+ {
+  "id": "AS03",
+  "name": "Narendra Kumar Shah",
+  "svc": "IAS",
+  "post": "Secretary, Chief Minister's Secretariat",
+  "gov": "AS",
+  "src": [
+   "S212"
+  ],
+  "vs": "S",
+  "since": "2026-03-05"
+ },
+ {
+  "id": "AS04",
+  "name": "Masanda Magdalin Pertin",
+  "svc": "IAS",
+  "post": "Additional Secretary, Chief Minister's Secretariat",
+  "gov": "AS",
+  "src": [
+   "S209",
+   "S210"
+  ],
+  "vs": "X",
+  "since": "2026-03"
+ },
+ {
+  "id": "AS05",
+  "name": "Anamika Tewari",
+  "svc": "IAS",
+  "post": "Additional Secretary, Industries, Commerce and Public Enterprises",
+  "gov": "AS",
+  "src": [
+   "S210"
+  ],
+  "vs": "S",
+  "since": "2026-03"
+ },
+ {
+  "id": "AS06",
+  "name": "L. Sweety Changsan",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Revenue and Disaster Management, Tribal Affairs (Plain); CEO, ASDMA",
+  "gov": "AS",
+  "src": [
+   "S211"
+  ],
+  "vs": "S",
+  "batch": 1994
+ },
+ {
+  "id": "AS07",
+  "name": "Kailash Chand Samria",
+  "svc": "IAS",
+  "post": "Chairman, Board of Revenue; additional charge ACS, Irrigation",
+  "gov": "AS",
+  "src": [
+   "S211"
+  ],
+  "vs": "S",
+  "batch": 1993
+ },
+ {
+  "id": "AS08",
+  "name": "Syedain Abbasi",
+  "svc": "IAS",
+  "post": "Special Chief Secretary, Public Health Engineering and Water Resources",
+  "gov": "AS",
+  "src": [
+   "S211"
+  ],
+  "vs": "S",
+  "batch": 1990
+ },
+ {
+  "id": "AS09",
+  "name": "Gyanendra Dev Tripathi",
+  "svc": "IAS",
+  "post": "Principal Secretary, Transport; Border Protection, Assam Accord, Skill and Employment",
+  "gov": "AS",
+  "src": [
+   "S211"
+  ],
+  "vs": "S",
+  "batch": 1998
+ },
+ {
+  "id": "BR01",
+  "name": "H.R. Srinivas",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Rural Development (earlier Social Welfare)",
+  "gov": "BR",
+  "src": [
+   "S213",
+   "S215"
+  ],
+  "vs": "X",
+  "batch": 1996,
+  "since": "2026"
+ },
+ {
+  "id": "BR02",
+  "name": "Pankaj Kumar",
+  "svc": "IAS",
+  "post": "Principal Secretary, Home; Inquiry Commissioner",
+  "gov": "BR",
+  "src": [
+   "S213",
+   "S214"
+  ],
+  "vs": "X",
+  "batch": 1997,
+  "since": "2026-10"
+ },
+ {
+  "id": "BR03",
+  "name": "C.K. Anil",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Education",
+  "gov": "BR",
+  "src": [
+   "S213",
+   "S214"
+  ],
+  "vs": "X",
+  "batch": 1991,
+  "since": "2026-10-29"
+ },
+ {
+  "id": "BR04",
+  "name": "Kanwal Tanuj",
+  "svc": "IAS",
+  "post": "Secretary, Finance",
+  "gov": "BR",
+  "src": [
+   "S213"
+  ],
+  "vs": "S",
+  "batch": 2010,
+  "since": "2026"
+ },
+ {
+  "id": "BR05",
+  "name": "Rachna Patil",
+  "svc": "IAS",
+  "post": "Secretary (Expenditure), Finance; additional charge Agriculture",
+  "gov": "BR",
+  "src": [
+   "S218"
+  ],
+  "vs": "S",
+  "batch": 2010,
+  "since": "2026-07"
+ },
+ {
+  "id": "BR06",
+  "name": "K. Senthil Kumar",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Labour Resources and Migrant Workers Welfare",
+  "gov": "BR",
+  "src": [
+   "S216"
+  ],
+  "vs": "S",
+  "batch": 1996,
+  "since": "2026-05-15"
+ },
+ {
+  "id": "BR07",
+  "name": "B. Rajendra",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Monitoring",
+  "gov": "BR",
+  "src": [
+   "S217"
+  ],
+  "vs": "S",
+  "batch": 1995,
+  "since": "2026-05-22"
+ },
+ {
+  "id": "BR08",
+  "name": "Lokesh Kumar Singh",
+  "svc": "IAS",
+  "post": "Secretary, Tourism; additional charge Chief Minister's Secretariat",
+  "gov": "BR",
+  "src": [
+   "S215"
+  ],
+  "vs": "S",
+  "batch": 2003,
+  "since": "2026-05"
+ },
+ {
+  "id": "BR09",
+  "name": "Santosh Kumar Mall",
+  "svc": "IAS",
+  "post": "Principal Secretary, Disaster Management",
+  "gov": "BR",
+  "src": [
+   "S215"
+  ],
+  "vs": "S",
+  "batch": 1997,
+  "since": "2026-05"
+ },
+ {
+  "id": "BR10",
+  "name": "Deepak Kumar Singh",
+  "svc": "IAS",
+  "post": "Principal Secretary to the Governor",
+  "gov": "BR",
+  "src": [
+   "S217"
+  ],
+  "vs": "S",
+  "batch": 1992,
+  "since": "2026-05-22"
+ },
+ {
+  "id": "CG01",
+  "name": "Subodh Kumar Singh",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary to the Chief Minister; ACS, Energy; Chairman, Chhattisgarh State Power Companies; Principal Resident Commissioner, New Delhi",
+  "gov": "CG",
+  "src": [
+   "S219",
+   "S220",
+   "S221"
+  ],
+  "vs": "X",
+  "batch": 1997,
+  "since": "2026-11-19"
+ },
+ {
+  "id": "CG02",
+  "name": "Niharika Barik",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Home and Jails",
+  "gov": "CG",
+  "src": [
+   "S219",
+   "S220"
+  ],
+  "vs": "X",
+  "batch": 1997,
+  "since": "2026-11-19"
+ },
+ {
+  "id": "CG03",
+  "name": "Mukesh Bansal",
+  "svc": "IAS",
+  "post": "Secretary to the Chief Minister; Secretary, Finance (additional charge); Aviation",
+  "gov": "CG",
+  "src": [
+   "S222"
+  ],
+  "vs": "S",
+  "batch": 2005,
+  "since": "2025-10"
+ },
+ {
+  "id": "CG04",
+  "name": "Rohit Yadav",
+  "svc": "IAS",
+  "post": "Secretary, Public Relations (earlier also Energy); promoted to Principal Secretary grade Nov 2026",
+  "gov": "CG",
+  "src": [
+   "S222",
+   "S219"
+  ],
+  "vs": "S",
+  "batch": 2002,
+  "since": "2025-10"
+ },
+ {
+  "id": "CG05",
+  "name": "Rajesh Singh Rana",
+  "svc": "IAS",
+  "post": "Secretary, Village Industries",
+  "gov": "CG",
+  "src": [
+   "S221"
+  ],
+  "vs": "S",
+  "since": "2026-05-06"
+ },
+ {
+  "id": "CG06",
+  "name": "Prabhat Malik",
+  "svc": "IAS",
+  "post": "Joint Secretary to the Chief Minister",
+  "gov": "CG",
+  "src": [
+   "S221"
+  ],
+  "vs": "S",
+  "since": "2026-05-06"
+ },
+ {
+  "id": "CG07",
+  "name": "S. Jayavardhan",
+  "svc": "IAS",
+  "post": "Director, Treasury and Accounts",
+  "gov": "CG",
+  "src": [
+   "S221"
+  ],
+  "vs": "S",
+  "since": "2026-05-06"
+ },
+ {
+  "id": "CG08",
+  "name": "Mahadev Kavre",
+  "svc": "IAS",
+  "post": "Commissioner of Co-operation and Registrar of Co-operative Societies",
+  "gov": "CG",
+  "src": [
+   "S221"
+  ],
+  "vs": "S",
+  "since": "2026-05-06"
+ },
+ {
+  "id": "DL01",
+  "name": "Santosh D. Vaidya",
+  "svc": "IAS",
+  "post": "Principal Secretary, Home; additional charge Finance and Planning, Industries; Chairperson, DSIIDC",
+  "gov": "DL",
+  "src": [
+   "S224"
+  ],
+  "vs": "S",
+  "batch": 1998,
+  "since": "2026-02-15"
+ },
+ {
+  "id": "DL02",
+  "name": "Amjad Tak",
+  "svc": "IAS",
+  "post": "Secretary, Finance",
+  "gov": "DL",
+  "src": [
+   "S225"
+  ],
+  "vs": "S",
+  "batch": 2005,
+  "since": "2026-08-07"
+ },
+ {
+  "id": "DL03",
+  "name": "Vivek Pandey",
+  "svc": "IAS",
+  "post": "Secretary, Urban Development",
+  "gov": "DL",
+  "src": [
+   "S225"
+  ],
+  "vs": "S",
+  "batch": 2003,
+  "since": "2026-08-07"
+ },
+ {
+  "id": "DL04",
+  "name": "Garima Gupta",
+  "svc": "IAS",
+  "post": "Secretary, Administrative Reforms",
+  "gov": "DL",
+  "src": [
+   "S225"
+  ],
+  "vs": "S",
+  "batch": 2004,
+  "since": "2026-08-07"
+ },
+ {
+  "id": "DL05",
+  "name": "Ajay Kumar Gupta",
+  "svc": "IAS",
+  "post": "Commissioner, Food Safety; additional charge Secretary, Home",
+  "gov": "DL",
+  "src": [
+   "S225"
+  ],
+  "vs": "S",
+  "batch": 2009,
+  "since": "2026-08-07"
+ },
+ {
+  "id": "DL06",
+  "name": "Vikas Anand",
+  "svc": "IAS",
+  "post": "Secretary to the Chief Minister",
+  "gov": "DL",
+  "src": [
+   "S226"
+  ],
+  "vs": "S",
+  "since": "2026-05-09"
+ },
+ {
+  "id": "DL07",
+  "name": "Sandeep Kumar",
+  "svc": "IAS",
+  "post": "Principal Secretary, Public Works",
+  "gov": "DL",
+  "src": [
+   "S226"
+  ],
+  "vs": "S",
+  "since": "2026-05-09"
+ },
+ {
+  "id": "DL08",
+  "name": "Nandini Paliwal",
+  "svc": "IAS",
+  "post": "Secretary, Vigilance and Services; Chairman, DSSSB",
+  "gov": "DL",
+  "src": [
+   "S226"
+  ],
+  "vs": "S",
+  "batch": 2003,
+  "since": "2026-05-09"
+ },
+ {
+  "id": "DL09",
+  "name": "Narendra Kumar",
+  "svc": "IAS",
+  "post": "Finance Commissioner",
+  "gov": "DL",
+  "src": [
+   "S227"
+  ],
+  "vs": "S",
+  "since": "2026-04-09"
+ },
+ {
+  "id": "GA01",
+  "name": "Asvin Chandru A.",
+  "svc": "IAS",
+  "post": "Secretary to the Chief Minister; Housing; Director, Industries, Trade and Commerce; CEO, Goa Investment Promotion and Facilitation Board; CEO, Entertainment Society of Goa",
+  "gov": "GA",
+  "src": [
+   "S228",
+   "S229"
+  ],
+  "vs": "X",
+  "batch": 2019,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA02",
+  "name": "Sandip Jacques",
+  "svc": "IAS",
+  "post": "Commissioner-cum-Secretary, Revenue; Tourism; Law and Judiciary; Legislative Affairs; Labour and Employment; CEO, Imagine Panaji Smart City",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2009,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA03",
+  "name": "Sarpreet Singh Gill",
+  "svc": "IAS",
+  "post": "Commissioner-cum-Secretary, Water Resources; Environment; Information and Publicity; Social Welfare; Planning and Statistics; Commissioner of State Taxes",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2009,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA04",
+  "name": "Mahesh Kumar Shambhu",
+  "svc": "IAS",
+  "post": "Secretary, Co-operation; Printing and Stationery; Transport",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2000,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA05",
+  "name": "Santosh G. Sukhadeve",
+  "svc": "IAS",
+  "post": "Secretary, Industries, Trade and Commerce; Art and Culture; Sports; Information Technology",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2017,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA06",
+  "name": "Polumatla P. Abhishek",
+  "svc": "IAS",
+  "post": "Secretary, Science, Technology and Waste Management; Director, Transport; MD, Goa Industrial Development Corporation",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2017,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA07",
+  "name": "Prasad Lolayekar",
+  "svc": "IAS",
+  "post": "Secretary, Education; Skill Development and Entrepreneurship; Power; New and Renewable Energy; Official Languages",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2014,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA08",
+  "name": "Yetindra M. Maralkar",
+  "svc": "IAS",
+  "post": "Secretary, Health; Town and Country Planning; Women and Child Development; Urban Development",
+  "gov": "GA",
+  "src": [
+   "S228",
+   "S229"
+  ],
+  "vs": "X",
+  "batch": 2013,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA09",
+  "name": "Sanjiv M. Gadkar",
+  "svc": "IAS",
+  "post": "Secretary, Civil Supplies; Factories and Boilers; Legal Metrology",
+  "gov": "GA",
+  "src": [
+   "S228",
+   "S229"
+  ],
+  "vs": "X",
+  "batch": 2013,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA10",
+  "name": "Cheshta Yadav",
+  "svc": "IAS",
+  "post": "Secretary, Tribal Welfare; Public Grievances; Ports; River Navigation; Panchayats",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2014,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA11",
+  "name": "Nikhil U. Dessai",
+  "svc": "IAS",
+  "post": "Secretary, Agriculture; Handicrafts, Textile and Coir; CEO, Goa CSR Authority",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2016,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA12",
+  "name": "Prasanna A. Acharya",
+  "svc": "IAS",
+  "post": "Secretary, Fisheries; Empowerment of Persons with Disabilities; Provedoria",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2016,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA13",
+  "name": "Michael M. D'Souza",
+  "svc": "IAS",
+  "post": "Secretary, Animal Husbandry and Veterinary Services; Protocol; Museum",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2015,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA14",
+  "name": "Arjun Mohan",
+  "svc": "IAS",
+  "post": "Secretary to the Governor; General Administration; Rural Development",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2019,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GA15",
+  "name": "Shakeel Ul Rehman Rather",
+  "svc": "IAS",
+  "post": "Resident Commissioner, Goa Sadan, New Delhi",
+  "gov": "GA",
+  "src": [
+   "S228"
+  ],
+  "vs": "P",
+  "batch": 2013,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "GJ01",
+  "name": "Sanjeev Kumar",
+  "svc": "IAS",
+  "post": "Principal Secretary to the Chief Minister; additional charge MD, GNFC (Sep 2026)",
+  "gov": "GJ",
+  "src": [
+   "S230",
+   "S233"
+  ],
+  "vs": "X",
+  "batch": 1998,
+  "since": "2025-12"
+ },
+ {
+  "id": "GJ02",
+  "name": "Vikrant Pandey",
+  "svc": "IAS",
+  "post": "Additional Principal Secretary to the Chief Minister",
+  "gov": "GJ",
+  "src": [
+   "S230",
+   "S234"
+  ],
+  "vs": "X",
+  "batch": 2005,
+  "since": "2025-12"
+ },
+ {
+  "id": "GJ03",
+  "name": "T. Natarajan",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Finance; additional charge ACS, General Administration (Oct 2026)",
+  "gov": "GJ",
+  "src": [
+   "S231",
+   "S232"
+  ],
+  "vs": "X",
+  "batch": 1996,
+  "since": "2026-01-01"
+ },
+ {
+  "id": "GJ04",
+  "name": "Rajeev Topno",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Health and Family Welfare; additional charge Industries and Mines (Oct 2026)",
+  "gov": "GJ",
+  "src": [
+   "S231",
+   "S232"
+  ],
+  "vs": "X",
+  "batch": 1996,
+  "since": "2026-01-01"
+ },
+ {
+  "id": "GJ05",
+  "name": "Milind Torawane",
+  "svc": "IAS",
+  "post": "Principal Secretary, Education; additional charge Industries Commissioner and CEO, Gujarat Infrastructure Development Board (Oct 2026)",
+  "gov": "GJ",
+  "src": [
+   "S232"
+  ],
+  "vs": "S",
+  "since": "2026-10-19"
+ },
+ {
+  "id": "GJ06",
+  "name": "Mona Khandhar",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Food, Civil Supplies and Consumer Affairs",
+  "gov": "GJ",
+  "src": [
+   "S231"
+  ],
+  "vs": "S",
+  "batch": 1996,
+  "since": "2026-01-01"
+ },
+ {
+  "id": "GJ07",
+  "name": "Sandeep Kumar",
+  "svc": "IAS",
+  "post": "Secretary, Finance (Economic Affairs)",
+  "gov": "GJ",
+  "src": [
+   "S234",
+   "S232"
+  ],
+  "vs": "X",
+  "batch": 2002,
+  "since": "2025-12"
+ },
+ {
+  "id": "GJ08",
+  "name": "Jenu Devan",
+  "svc": "IAS",
+  "post": "Secretary, Finance (Expenditure); MD, Gujarat Urja Vikas Nigam",
+  "gov": "GJ",
+  "src": [
+   "S234"
+  ],
+  "vs": "S",
+  "batch": 2006,
+  "since": "2025-12"
+ },
+ {
+  "id": "GJ09",
+  "name": "Arti Kanwar",
+  "svc": "IAS",
+  "post": "Chief Commissioner of State Tax",
+  "gov": "GJ",
+  "src": [
+   "S230",
+   "S234"
+  ],
+  "vs": "X",
+  "batch": 2001,
+  "since": "2025-12"
+ },
+ {
+  "id": "GJ10",
+  "name": "Lochan Sehra",
+  "svc": "IAS",
+  "post": "Secretary, Labour, Skill Development and Employment",
+  "gov": "GJ",
+  "src": [
+   "S234"
+  ],
+  "vs": "S",
+  "batch": 2002,
+  "since": "2025-12"
+ },
+ {
+  "id": "GJ11",
+  "name": "Dhananjay Dwivedi",
+  "svc": "IAS",
+  "post": "Principal Secretary, Panchayats, Rural Housing and Rural Development",
+  "gov": "GJ",
+  "src": [
+   "S234"
+  ],
+  "vs": "S",
+  "batch": 1998,
+  "since": "2025-12"
+ },
+ {
+  "id": "GJ12",
+  "name": "Avantika Singh Aulakh",
+  "svc": "IAS",
+  "post": "Managing Director, Gujarat State Petroleum Corporation",
+  "gov": "GJ",
+  "src": [
+   "S230"
+  ],
+  "vs": "S",
+  "batch": 2003,
+  "since": "2025-12"
+ },
+ {
+  "id": "HP01",
+  "name": "R.D. Nazeem",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Home, Vigilance and Power",
+  "gov": "HP",
+  "src": [
+   "S235",
+   "S236"
+  ],
+  "vs": "X",
+  "since": "2026-07"
+ },
+ {
+  "id": "HP02",
+  "name": "Onkar Sharma",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Tribal Development; additional charge Transport",
+  "gov": "HP",
+  "src": [
+   "S235",
+   "S236"
+  ],
+  "vs": "X",
+  "since": "2026-07"
+ },
+ {
+  "id": "HP03",
+  "name": "Devesh Kumar",
+  "svc": "IAS",
+  "post": "Principal Secretary, Urban Development; also Finance, Planning and Statistics; Animal Husbandry",
+  "gov": "HP",
+  "src": [
+   "S235",
+   "S236"
+  ],
+  "vs": "X",
+  "since": "2026-07"
+ },
+ {
+  "id": "HP04",
+  "name": "M. Sudha Devi",
+  "svc": "IAS",
+  "post": "Principal Secretary, Health and Personnel; also Forest and Industries",
+  "gov": "HP",
+  "src": [
+   "S236"
+  ],
+  "vs": "S",
+  "since": "2026-07"
+ },
+ {
+  "id": "HP05",
+  "name": "Ashish Singhmar",
+  "svc": "IAS",
+  "post": "Secretary to the Chief Minister",
+  "gov": "HP",
+  "src": [
+   "S237"
+  ],
+  "vs": "S",
+  "batch": 2008,
+  "since": "2026-02-17"
+ },
+ {
+  "id": "HP06",
+  "name": "Vivek Bhatia",
+  "svc": "IAS",
+  "post": "Principal Private Secretary to the Chief Minister; additional charge Director, Industries",
+  "gov": "HP",
+  "src": [
+   "S236"
+  ],
+  "vs": "S",
+  "since": "2026-07"
+ },
+ {
+  "id": "HP07",
+  "name": "Abhishek Jain",
+  "svc": "IAS",
+  "post": "Adviser (Regulatory Reforms), New Delhi; Financial Commissioner (Appeals)",
+  "gov": "HP",
+  "src": [
+   "S238"
+  ],
+  "vs": "S",
+  "batch": 2002,
+  "since": "2026-07-06"
+ },
+ {
+  "id": "HR01",
+  "name": "Arun Kumar Gupta",
+  "svc": "IAS",
+  "post": "Principal Secretary to the Chief Minister; additional charge ACS, Urban Local Bodies",
+  "gov": "HR",
+  "src": [
+   "S239",
+   "S240"
+  ],
+  "vs": "X",
+  "batch": 1992,
+  "since": "2024-11"
+ },
+ {
+  "id": "HR02",
+  "name": "Saket Kumar",
+  "svc": "IAS",
+  "post": "Additional Principal Secretary to the Chief Minister; Commissioner and Secretary, Development and Panchayats, Co-operation; MD, Haryana Power Generation Corporation",
+  "gov": "HR",
+  "src": [
+   "S241",
+   "S242",
+   "S245"
+  ],
+  "vs": "X",
+  "batch": 2005,
+  "since": "2026"
+ },
+ {
+  "id": "HR03",
+  "name": "Amit Kumar Agrawal",
+  "svc": "IAS",
+  "post": "Industries and Commerce; Information and Public Relations; Languages",
+  "gov": "HR",
+  "src": [
+   "S241"
+  ],
+  "vs": "S",
+  "batch": 2003,
+  "since": "2026"
+ },
+ {
+  "id": "HR04",
+  "name": "D. Suresh",
+  "svc": "IAS",
+  "post": "Principal Secretary, Food, Civil Supplies and Consumer Affairs; Resident Commissioner, Haryana Bhawan, New Delhi",
+  "gov": "HR",
+  "src": [
+   "S241"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "HR05",
+  "name": "Rajeev Ranjan",
+  "svc": "IAS",
+  "post": "Principal Secretary, Labour; additional charge Youth Empowerment and Entrepreneurship",
+  "gov": "HR",
+  "src": [
+   "S241"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "HR06",
+  "name": "Pankaj Agarwal",
+  "svc": "IAS",
+  "post": "Principal Secretary, Agriculture",
+  "gov": "HR",
+  "src": [
+   "S241"
+  ],
+  "vs": "S",
+  "batch": 2000,
+  "since": "2026"
+ },
+ {
+  "id": "HR07",
+  "name": "Vijayendra Kumar",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Co-operation",
+  "gov": "HR",
+  "src": [
+   "S241"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "HR08",
+  "name": "C.G. Rajini Kaanthan",
+  "svc": "IAS",
+  "post": "Commissioner and Secretary, Finance; additional charge Mines and Geology",
+  "gov": "HR",
+  "src": [
+   "S245",
+   "S241"
+  ],
+  "vs": "X",
+  "since": "2026"
+ },
+ {
+  "id": "HR09",
+  "name": "D.K. Behera",
+  "svc": "IAS",
+  "post": "Chief Executive Officer, Gurugram Metropolitan Development Authority",
+  "gov": "HR",
+  "src": [
+   "S243"
+  ],
+  "vs": "S",
+  "since": "2026-11-10"
+ },
+ {
+  "id": "HR10",
+  "name": "Sudhir Rajpal",
+  "svc": "IAS",
+  "post": "Retired 30 Nov 2026; held Home and Finance Secretary and ACS, Forest (successors not yet confirmed)",
+  "gov": "HR",
+  "src": [
+   "S244"
+  ],
+  "vs": "S",
+  "batch": 1990,
+  "since": "2026-11-30"
+ },
+ {
+  "id": "JH01",
+  "name": "Mast Ram Meena",
+  "svc": "IAS",
+  "post": "Principal Secretary, Planning and Development; additional charge Drinking Water and Sanitation",
+  "gov": "JH",
+  "src": [
+   "S246"
+  ],
+  "vs": "S",
+  "batch": 1996,
+  "since": "2024-08"
+ },
+ {
+  "id": "JH02",
+  "name": "Sunil Kumar",
+  "svc": "IAS",
+  "post": "Principal Secretary, Road Construction; additional charge Urban Development and Housing; MD, JUIDCO and Greater Ranchi Development Agency",
+  "gov": "JH",
+  "src": [
+   "S246"
+  ],
+  "vs": "S",
+  "since": "2024-08"
+ },
+ {
+  "id": "JH03",
+  "name": "Jitendra Kumar Singh",
+  "svc": "IAS",
+  "post": "Secretary, Mines and Geology; additional charge Industries",
+  "gov": "JH",
+  "src": [
+   "S246",
+   "S247"
+  ],
+  "vs": "X",
+  "since": "2024-08"
+ },
+ {
+  "id": "JH04",
+  "name": "Nitin Madan Kulkarni",
+  "svc": "IAS",
+  "post": "Chairman, State Finance Commission",
+  "gov": "JH",
+  "src": [
+   "S248"
+  ],
+  "vs": "S",
+  "batch": 1995
+ },
+ {
+  "id": "JH05",
+  "name": "Rahul Sharma",
+  "svc": "IAS",
+  "post": "Principal Secretary to the Governor",
+  "gov": "JH",
+  "src": [
+   "S248"
+  ],
+  "vs": "S",
+  "batch": 1998
+ },
+ {
+  "id": "JH06",
+  "name": "Chhavi Ranjan",
+  "svc": "IAS",
+  "post": "Sports Department",
+  "gov": "JH",
+  "src": [
+   "S249"
+  ],
+  "vs": "S",
+  "since": "2026-05"
+ },
+ {
+  "id": "JK01",
+  "name": "Ashwani Kumar",
+  "svc": "IAS",
+  "post": "Financial Commissioner (Additional Chief Secretary), Power Development",
+  "gov": "JK",
+  "src": [
+   "S251"
+  ],
+  "vs": "S",
+  "batch": 1992,
+  "since": "2026"
+ },
+ {
+  "id": "JK02",
+  "name": "Vikramjit Singh",
+  "svc": "IPS",
+  "post": "Commissioner/Secretary, Industries and Commerce; additional charge Mining",
+  "gov": "JK",
+  "src": [
+   "S250"
+  ],
+  "vs": "S",
+  "since": "2026-10-31"
+ },
+ {
+  "id": "JK03",
+  "name": "Mir Tariq Ali",
+  "svc": "IAS",
+  "post": "Secretary, Civil Aviation",
+  "gov": "JK",
+  "src": [
+   "S250"
+  ],
+  "vs": "S",
+  "batch": 2010,
+  "since": "2026-10-31"
+ },
+ {
+  "id": "JK04",
+  "name": "Rahul Yadav",
+  "svc": "IAS",
+  "post": "Administrative Secretary, Information Technology",
+  "gov": "JK",
+  "src": [
+   "S252"
+  ],
+  "vs": "S",
+  "batch": 2014,
+  "since": "2026-10"
+ },
+ {
+  "id": "JK05",
+  "name": "Vikas Kundal",
+  "svc": "IAS",
+  "post": "Divisional Commissioner, Jammu; Additional CEO, Jammu Metropolitan Region Development Authority",
+  "gov": "JK",
+  "src": [
+   "S252"
+  ],
+  "vs": "S",
+  "batch": 2013,
+  "since": "2026-10"
+ },
+ {
+  "id": "JK06",
+  "name": "Ramesh Kumar",
+  "svc": "IAS",
+  "post": "Secretary, Rural Development and Panchayati Raj; Resident Commissioner, New Delhi",
+  "gov": "JK",
+  "src": [
+   "S253"
+  ],
+  "vs": "S",
+  "since": "2026-10"
+ },
+ {
+  "id": "JK07",
+  "name": "Anil Banka",
+  "svc": "IAS",
+  "post": "Director, Industries and Commerce, Kashmir",
+  "gov": "JK",
+  "src": [
+   "S254"
+  ],
+  "vs": "S",
+  "batch": 2015,
+  "since": "2026-05-19"
+ },
+ {
+  "id": "JK08",
+  "name": "M. Raju",
+  "svc": "IAS",
+  "post": "Commissioner-Secretary, General Administration",
+  "gov": "JK",
+  "src": [
+   "S255"
+  ],
+  "vs": "S",
+  "since": "2026-02-20"
+ },
+ {
+  "id": "KA01",
+  "name": "Tushar Giri Nath",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary to the Chief Minister",
+  "gov": "KA",
+  "src": [
+   "S256",
+   "S257"
+  ],
+  "vs": "X",
+  "batch": 1993,
+  "since": "2026-06-04"
+ },
+ {
+  "id": "KA02",
+  "name": "Munish Moudgil",
+  "svc": "IAS",
+  "post": "Principal Secretary, Chief Minister's Office",
+  "gov": "KA",
+  "src": [
+   "S257"
+  ],
+  "vs": "S",
+  "batch": 1998,
+  "since": "2026-06-07"
+ },
+ {
+  "id": "KA03",
+  "name": "Rajendra Cholan P.",
+  "svc": "IAS",
+  "post": "Secretary to the Chief Minister",
+  "gov": "KA",
+  "src": [
+   "S256",
+   "S257"
+  ],
+  "vs": "X",
+  "since": "2026-06-04"
+ },
+ {
+  "id": "KA04",
+  "name": "Nakul S.S.",
+  "svc": "IAS",
+  "post": "Secretary to the Chief Minister (earlier Secretary, Expenditure, Finance)",
+  "gov": "KA",
+  "src": [
+   "S258",
+   "S257"
+  ],
+  "vs": "X",
+  "batch": 2010,
+  "since": "2026-07-21"
+ },
+ {
+  "id": "KA05",
+  "name": "Anjum Parwez",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Forest, Ecology and Environment; additional charge Public Works",
+  "gov": "KA",
+  "src": [
+   "S259",
+   "S260"
+  ],
+  "vs": "X",
+  "since": "2026"
+ },
+ {
+  "id": "KA06",
+  "name": "Rajender Kumar Kataria",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Revenue",
+  "gov": "KA",
+  "src": [
+   "S259"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "KA07",
+  "name": "Khushboo G. Chowdhary",
+  "svc": "IAS",
+  "post": "Commissioner for Industrial Development and Director of Industries and Commerce",
+  "gov": "KA",
+  "src": [
+   "S259"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "KA08",
+  "name": "Gyanendra Kumar Gangwar",
+  "svc": "IAS",
+  "post": "Director, MSME, Commerce and Industries",
+  "gov": "KA",
+  "src": [
+   "S260"
+  ],
+  "vs": "S",
+  "batch": 2016,
+  "since": "2026-06-18"
+ },
+ {
+  "id": "KA09",
+  "name": "Sivakumar K.B.",
+  "svc": "IAS",
+  "post": "Managing Director, KSRTC",
+  "gov": "KA",
+  "src": [
+   "S260",
+   "S257"
+  ],
+  "vs": "X",
+  "since": "2026-06-19"
+ },
+ {
+  "id": "KA10",
+  "name": "Harsha Gupta",
+  "svc": "IAS",
+  "post": "Principal Secretary, Praja Seva (Public Service) Department",
+  "gov": "KA",
+  "src": [
+   "S261"
+  ],
+  "vs": "S",
+  "since": "2026-07"
+ },
+ {
+  "id": "KL01",
+  "name": "K.R. Jyothilal",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Home and Vigilance; additional charge Water Resources, Housing, Coir",
+  "gov": "KL",
+  "src": [
+   "S262",
+   "S263"
+  ],
+  "vs": "X",
+  "batch": 1993,
+  "since": "2026-11-02"
+ },
+ {
+  "id": "KL02",
+  "name": "Minhaj Alam",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Finance; also Taxes, Rebuild Kerala Initiative, Chairman, Kerala Financial Corporation",
+  "gov": "KL",
+  "src": [
+   "S262",
+   "S263"
+  ],
+  "vs": "X",
+  "since": "2026-11-02"
+ },
+ {
+  "id": "KL03",
+  "name": "Rathan U. Kelkar",
+  "svc": "IAS",
+  "post": "Principal Secretary to the Chief Minister (formerly Chief Electoral Officer)",
+  "gov": "KL",
+  "src": [
+   "S265"
+  ],
+  "vs": "S",
+  "since": "2026-05-23"
+ },
+ {
+  "id": "KL04",
+  "name": "M. Beena",
+  "svc": "IAS",
+  "post": "Principal Secretary, Industries; additional charge External Co-operation",
+  "gov": "KL",
+  "src": [
+   "S262",
+   "S263"
+  ],
+  "vs": "X",
+  "since": "2026-11-02"
+ },
+ {
+  "id": "KL05",
+  "name": "Mohammed Hanish A.P.M.",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Health and Family Welfare (moved from Industries)",
+  "gov": "KL",
+  "src": [
+   "S264"
+  ],
+  "vs": "S",
+  "since": "2026-11-02"
+ },
+ {
+  "id": "KL06",
+  "name": "Anupama T.V.",
+  "svc": "IAS",
+  "post": "Secretary, Finance (Expenditure); additional charge Environment",
+  "gov": "KL",
+  "src": [
+   "S262"
+  ],
+  "vs": "S",
+  "since": "2026-11-02"
+ },
+ {
+  "id": "KL07",
+  "name": "Patil Ajit Bhagwatrao",
+  "svc": "IAS",
+  "post": "Secretary, Finance (Resources)",
+  "gov": "KL",
+  "src": [
+   "S265"
+  ],
+  "vs": "S",
+  "since": "2026-05-23"
+ },
+ {
+  "id": "KL08",
+  "name": "Raju Narayanaswamy",
+  "svc": "IAS",
+  "post": "Principal Secretary, Sainik Welfare",
+  "gov": "KL",
+  "src": [
+   "S266"
+  ],
+  "vs": "S",
+  "batch": 1991,
+  "since": "2026-06-09"
+ },
+ {
+  "id": "KL09",
+  "name": "Tinku Biswal",
+  "svc": "IAS",
+  "post": "Principal Secretary, Local Self Government; Director General, Institute of Management in Government",
+  "gov": "KL",
+  "src": [
+   "S266"
+  ],
+  "vs": "S",
+  "batch": 1997,
+  "since": "2026-06-09"
+ },
+ {
+  "id": "LA01",
+  "name": "Laltinkhuma Franklin",
+  "svc": "IAS",
+  "post": "Commissioner/Secretary; Secretary to the Lieutenant Governor; Health and Medical Education; Planning, Development and Monitoring; Secretary in Finance; Resident Commissioner, Delhi; Commissioner, State Taxes and Excise",
+  "gov": "LA",
+  "src": [
+   "S267",
+   "S268"
+  ],
+  "vs": "X",
+  "since": "2026"
+ },
+ {
+  "id": "LA02",
+  "name": "Sanjit Rodrigues",
+  "svc": "IAS",
+  "post": "Administrative Secretary, Housing and Urban Development; Tourism",
+  "gov": "LA",
+  "src": [
+   "S268"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "LA03",
+  "name": "Michael M. D'Souza",
+  "svc": "IAS",
+  "post": "Administrative Secretary, General Administration",
+  "gov": "LA",
+  "src": [
+   "S269"
+  ],
+  "vs": "P",
+  "asOf": "as of 2026-11"
+ },
+ {
+  "id": "ML01",
+  "name": "Frederick Roy Kharkongor",
+  "svc": "IAS",
+  "post": "Principal Secretary, Home (Police), Home (Political), Arts and Culture, Textiles, Labour and Employment, State Planning Board",
+  "gov": "ML",
+  "src": [
+   "S270"
+  ],
+  "vs": "P",
+  "since": "2026-12-04"
+ },
+ {
+  "id": "ML02",
+  "name": "Mebanshailang R. Synrem",
+  "svc": "IAS",
+  "post": "Principal Secretary, Chief Minister's Secretariat, Secretariat Administration, Community and Rural Development, District Council Affairs",
+  "gov": "ML",
+  "src": [
+   "S270"
+  ],
+  "vs": "P",
+  "since": "2026-12-04"
+ },
+ {
+  "id": "ML03",
+  "name": "Sanjay Goyal",
+  "svc": "IAS",
+  "post": "Commissioner and Secretary, Revenue and Disaster Management, Transport and Civil Aviation, Power, PWD (Roads and Buildings)",
+  "gov": "ML",
+  "src": [
+   "S270"
+  ],
+  "vs": "P",
+  "since": "2026-12-04"
+ },
+ {
+  "id": "ML04",
+  "name": "Vijay Kumar D",
+  "svc": "IAS",
+  "post": "Commissioner and Secretary, Finance, Planning, Chief Minister's Secretariat, Tourism, Agriculture, Urban Affairs",
+  "gov": "ML",
+  "src": [
+   "S270"
+  ],
+  "vs": "P",
+  "since": "2026-12-04"
+ },
+ {
+  "id": "ML05",
+  "name": "Pravin Bakshi",
+  "svc": "IAS",
+  "post": "Commissioner and Secretary, Food and Civil Supplies, Social Welfare, IT and Communication, PHE",
+  "gov": "ML",
+  "src": [
+   "S270"
+  ],
+  "vs": "P",
+  "since": "2026-12-04"
+ },
+ {
+  "id": "ML06",
+  "name": "Cyril V. Darlong Diengdoh",
+  "svc": "IAS",
+  "post": "Commissioner and Secretary, Personnel, Planning and Investment Promotion, Law, Cabinet Affairs, General Administration, Water Resources, Commerce and Industries",
+  "gov": "ML",
+  "src": [
+   "S270"
+  ],
+  "vs": "P",
+  "since": "2026-12-04"
+ },
+ {
+  "id": "ML07",
+  "name": "Vijay Kumar Mantri",
+  "svc": "IAS",
+  "post": "Commissioner and Secretary, Information and Public Relations, Education, Mining and Geology, Labour and Employment",
+  "gov": "ML",
+  "src": [
+   "S270"
+  ],
+  "vs": "P",
+  "since": "2026-12-04"
+ },
+ {
+  "id": "ML08",
+  "name": "Joram Beda",
+  "svc": "IAS",
+  "post": "Commissioner and Secretary, Planning, Health and Family Welfare, Soil and Water Conservation",
+  "gov": "ML",
+  "src": [
+   "S270"
+  ],
+  "vs": "P",
+  "since": "2026-12-04"
+ },
+ {
+  "id": "ML09",
+  "name": "Pooja Pandey",
+  "svc": "IAS",
+  "post": "Commissioner and Secretary, Home (Police), Home (Political), Co-operation",
+  "gov": "ML",
+  "src": [
+   "S270"
+  ],
+  "vs": "P",
+  "since": "2026-12-04"
+ },
+ {
+  "id": "ML10",
+  "name": "B.D.R. Tiwari",
+  "svc": "IAS",
+  "post": "Commissioner and Secretary, Election, Border Areas Development, Meghalaya State Investment Promotion Board",
+  "gov": "ML",
+  "src": [
+   "S270"
+  ],
+  "vs": "P",
+  "since": "2026-12-04"
+ },
+ {
+  "id": "MN01",
+  "name": "N. Ashok Kumar",
+  "svc": "IAS",
+  "post": "Commissioner-cum-Secretary, Finance and Home; Commissioner to the Chief Minister; Resident Commissioner, Manipur Bhawan",
+  "gov": "MN",
+  "src": [
+   "S271",
+   "S272"
+  ],
+  "vs": "X",
+  "since": "2026"
+ },
+ {
+  "id": "MN02",
+  "name": "W. Malemnganba Chenglei",
+  "svc": "IAS",
+  "post": "Secretary, Water Resources; Special Secretary, Finance",
+  "gov": "MN",
+  "src": [
+   "S272"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "MN03",
+  "name": "Hungyo Worshang",
+  "svc": "IAS",
+  "post": "Secretary, Public Health Engineering; Commissioner, Excise",
+  "gov": "MN",
+  "src": [
+   "S272"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "MN04",
+  "name": "Mohan Lal Meena",
+  "svc": "IAS",
+  "post": "Secretary, Commission of Inquiry and Lok Ayukta; additional charge Commissioner, Public Works",
+  "gov": "MN",
+  "src": [
+   "S272"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "MN05",
+  "name": "Anurag Bajpai",
+  "svc": "IFS",
+  "post": "PCCF and Additional Chief Secretary, Textiles, Commerce and Industries; Tribal Affairs and Hills",
+  "gov": "MN",
+  "src": [
+   "S273"
+  ],
+  "vs": "S",
+  "since": "2025-02"
+ },
+ {
+  "id": "MP01",
+  "name": "Neeraj Mandloi",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary to the Chief Minister; Industries and MSME; in charge of Global Investors Summit 2027",
+  "gov": "MP",
+  "src": [
+   "S274",
+   "S275",
+   "S277"
+  ],
+  "vs": "X",
+  "batch": 1993,
+  "since": "2026-07-25"
+ },
+ {
+  "id": "MP02",
+  "name": "Raghavendra Singh",
+  "svc": "IAS",
+  "post": "Principal Secretary, Forest; additional charge Happiness Department (moved from Industries)",
+  "gov": "MP",
+  "src": [
+   "S274",
+   "S275"
+  ],
+  "vs": "X",
+  "since": "2026-07-25"
+ },
+ {
+  "id": "MP03",
+  "name": "John Kingsley",
+  "svc": "IAS",
+  "post": "Secretary, Industries",
+  "gov": "MP",
+  "src": [
+   "S275"
+  ],
+  "vs": "S",
+  "since": "2026-07-25"
+ },
+ {
+  "id": "MP04",
+  "name": "Sandeep Yadav",
+  "svc": "IAS",
+  "post": "Principal Secretary, Water Resources",
+  "gov": "MP",
+  "src": [
+   "S275"
+  ],
+  "vs": "S",
+  "since": "2026-07-25"
+ },
+ {
+  "id": "MP05",
+  "name": "K.C. Gupta",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Horticulture",
+  "gov": "MP",
+  "src": [
+   "S275"
+  ],
+  "vs": "S",
+  "since": "2026-07-25"
+ },
+ {
+  "id": "MP06",
+  "name": "Sudam Khade",
+  "svc": "IAS",
+  "post": "Secretary to the Chief Minister",
+  "gov": "MP",
+  "src": [
+   "S275"
+  ],
+  "vs": "S",
+  "since": "2026-07-25"
+ },
+ {
+  "id": "MP07",
+  "name": "Kumar Purushottam",
+  "svc": "IAS",
+  "post": "Additional Secretary, Chief Minister's Office; Mandi Board",
+  "gov": "MP",
+  "src": [
+   "S275"
+  ],
+  "vs": "S",
+  "since": "2026-07-25"
+ },
+ {
+  "id": "MP08",
+  "name": "Bhaskar Lakshakar",
+  "svc": "IAS",
+  "post": "Divisional Commissioner, Indore",
+  "gov": "MP",
+  "src": [
+   "S275"
+  ],
+  "vs": "S",
+  "since": "2026-07-25"
+ },
+ {
+  "id": "MP09",
+  "name": "Manish Singh",
+  "svc": "IAS",
+  "post": "Commissioner, Public Relations; additional charge Transport",
+  "gov": "MP",
+  "src": [
+   "S276"
+  ],
+  "vs": "S",
+  "since": "2026-02-14"
+ },
+ {
+  "id": "MP10",
+  "name": "Sanjay Kumar Shukla",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, General Administration",
+  "gov": "MP",
+  "src": [
+   "S277"
+  ],
+  "vs": "S",
+  "since": "2025-07"
+ },
+ {
+  "id": "MZ01",
+  "name": "Vanlaldina Fanai",
+  "svc": "IAS",
+  "post": "Commissioner and Secretary to the Chief Minister; Finance Commissioner; Director, Tourism",
+  "gov": "MZ",
+  "src": [
+   "S278"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "MZ02",
+  "name": "Udit Prakash Rai",
+  "svc": "IAS",
+  "post": "Additional charge, Personnel and Administrative Reforms",
+  "gov": "MZ",
+  "src": [
+   "S279"
+  ],
+  "vs": "S",
+  "since": "2026-06"
+ },
+ {
+  "id": "MZ03",
+  "name": "Amit Sharma",
+  "svc": "IAS",
+  "post": "Secretary, ICT and Co-operation",
+  "gov": "MZ",
+  "src": [
+   "S280"
+  ],
+  "vs": "S",
+  "batch": 2012,
+  "since": "2025-01"
+ },
+ {
+  "id": "MZ04",
+  "name": "K. Zorammuana",
+  "svc": "IAS",
+  "post": "Secretary, Planning and Statistics",
+  "gov": "MZ",
+  "src": [
+   "S280"
+  ],
+  "vs": "S",
+  "batch": 2012,
+  "since": "2025-01"
+ },
+ {
+  "id": "NL01",
+  "name": "Abhijit Sinha",
+  "svc": "IAS",
+  "post": "Principal Secretary to the Chief Minister; Home Commissioner; additional charge Principal Secretary, Personnel and Administrative Reforms",
+  "gov": "NL",
+  "src": [
+   "S281",
+   "S282"
+  ],
+  "vs": "X",
+  "since": "2026"
+ },
+ {
+  "id": "NL02",
+  "name": "K.D. Vizo",
+  "svc": "IAS",
+  "post": "Principal Secretary to the Chief Minister; Tribal Affairs; additional charge Law and Justice",
+  "gov": "NL",
+  "src": [
+   "S282"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "NL03",
+  "name": "Kikheto Sema",
+  "svc": "IAS",
+  "post": "Principal Secretary and Development Commissioner, Planning and Transformation",
+  "gov": "NL",
+  "src": [
+   "S283"
+  ],
+  "vs": "P",
+  "since": "2026-05-21"
+ },
+ {
+  "id": "NL04",
+  "name": "Mohammed Ali Shihab A.",
+  "svc": "IAS",
+  "post": "Commissioner and Secretary, Personnel and Administrative Reforms",
+  "gov": "NL",
+  "src": [
+   "S284"
+  ],
+  "vs": "P",
+  "asOf": "as of 2026-10"
+ },
+ {
+  "id": "NL05",
+  "name": "Vineet Kumar",
+  "svc": "IAS",
+  "post": "Additional Secretary, Finance and IDAN; Additional Secretary to the Chief Minister",
+  "gov": "NL",
+  "src": [
+   "S281",
+   "S282"
+  ],
+  "vs": "X",
+  "since": "2026"
+ },
+ {
+  "id": "NL06",
+  "name": "Benchilo Thong",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary; named as next Chief Secretary (see note)",
+  "gov": "NL",
+  "src": [
+   "S284"
+  ],
+  "vs": "P",
+  "asOf": "as of 2026-10"
+ },
+ {
+  "id": "OD01",
+  "name": "Deoranjan Kumar Singh",
+  "svc": "IAS",
+  "post": "Development Commissioner-cum-Additional Chief Secretary, Planning and Convergence; additional charge Steel and Mines",
+  "gov": "OD",
+  "src": [
+   "S285"
+  ],
+  "vs": "S",
+  "batch": 1993,
+  "since": "2026-01-01"
+ },
+ {
+  "id": "OD02",
+  "name": "Saswata Mishra",
+  "svc": "IAS",
+  "post": "Principal Secretary to the Chief Minister (promoted to apex grade, Feb 2026)",
+  "gov": "OD",
+  "src": [
+   "S286"
+  ],
+  "vs": "S",
+  "batch": 1996,
+  "since": "2026-02"
+ },
+ {
+  "id": "OD03",
+  "name": "Sanjeev Kumar Mishra",
+  "svc": "IAS",
+  "post": "Principal Secretary, Finance; Chairman, IDCO",
+  "gov": "OD",
+  "src": [
+   "S287"
+  ],
+  "vs": "S",
+  "since": "2025-07"
+ },
+ {
+  "id": "OD04",
+  "name": "Usha Padhee",
+  "svc": "IAS",
+  "post": "Principal Secretary, Urban Development and Urban Housing (promoted to apex grade, Feb 2026)",
+  "gov": "OD",
+  "src": [
+   "S286"
+  ],
+  "vs": "S",
+  "batch": 1996,
+  "since": "2026-02"
+ },
+ {
+  "id": "OD05",
+  "name": "N.B.S. Rajput",
+  "svc": "IAS",
+  "post": "Principal Secretary, Commerce and Transport; CMD, Odisha State Road Transport Corporation",
+  "gov": "OD",
+  "src": [
+   "S285",
+   "S288"
+  ],
+  "vs": "X",
+  "batch": 1999,
+  "since": "2026-02-05"
+ },
+ {
+  "id": "OD06",
+  "name": "Girish S.N.",
+  "svc": "IAS",
+  "post": "Commissioner-cum-Secretary, Panchayati Raj and Drinking Water; Chairman, Odisha Mining Corporation",
+  "gov": "OD",
+  "src": [
+   "S288"
+  ],
+  "vs": "S",
+  "batch": 2002,
+  "since": "2026-02-05"
+ },
+ {
+  "id": "OD07",
+  "name": "Shubha Sarma",
+  "svc": "IAS",
+  "post": "Principal Secretary, Water Resources",
+  "gov": "OD",
+  "src": [
+   "S289"
+  ],
+  "vs": "S",
+  "batch": 1999,
+  "since": "2026-02-05"
+ },
+ {
+  "id": "OD08",
+  "name": "Balwant Singh",
+  "svc": "IAS",
+  "post": "Commissioner-cum-Secretary, Tourism; MD, Odisha State Highway Authority",
+  "gov": "OD",
+  "src": [
+   "S285",
+   "S289"
+  ],
+  "vs": "X",
+  "batch": 2007,
+  "since": "2026-02-05"
+ },
+ {
+  "id": "OD09",
+  "name": "Bishnupada Sethi",
+  "svc": "IAS",
+  "post": "Chairman, Odisha Forest Development Corporation; Chief Administrator, KBK",
+  "gov": "OD",
+  "src": [
+   "S288"
+  ],
+  "vs": "S",
+  "batch": 1995,
+  "since": "2026-02-05"
+ },
+ {
+  "id": "PB01",
+  "name": "Alok Shekhar",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Home Affairs; ACS, Finance (additional, per 1 Jul 2026 list)",
+  "gov": "PB",
+  "src": [
+   "S290",
+   "S294"
+  ],
+  "vs": "X",
+  "asOf": "as of 2026-07-01"
+ },
+ {
+  "id": "PB02",
+  "name": "Krishan Kumar",
+  "svc": "IAS",
+  "post": "Principal Secretary, Water Resources; charge of Finance (Jul 2026 order)",
+  "gov": "PB",
+  "src": [
+   "S291"
+  ],
+  "vs": "S",
+  "since": "2026-07"
+ },
+ {
+  "id": "PB03",
+  "name": "Dhirendra Kumar Tiwari",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary-cum-Financial Commissioner, Excise; ACS, Good Governance and IT; Parliamentary Affairs",
+  "gov": "PB",
+  "src": [
+   "S294",
+   "S290"
+  ],
+  "vs": "X",
+  "batch": 1994,
+  "since": "2025-06-27"
+ },
+ {
+  "id": "PB04",
+  "name": "Vikas Pratap",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Technical Education and Industrial Training",
+  "gov": "PB",
+  "src": [
+   "S292"
+  ],
+  "vs": "S",
+  "batch": 1994,
+  "since": "2026-04-06"
+ },
+ {
+  "id": "PB05",
+  "name": "Sumer Singh Gurjar",
+  "svc": "IAS",
+  "post": "Principal Secretary, Defence Services Welfare",
+  "gov": "PB",
+  "src": [
+   "S290",
+   "S292"
+  ],
+  "vs": "P",
+  "batch": 1998,
+  "since": "2026-04-06"
+ },
+ {
+  "id": "PB06",
+  "name": "Jaspreet Singh",
+  "svc": "IAS",
+  "post": "Director, Industries and Commerce",
+  "gov": "PB",
+  "src": [
+   "S292",
+   "S293"
+  ],
+  "vs": "X",
+  "batch": 2014,
+  "since": "2026-04-07"
+ },
+ {
+  "id": "PB07",
+  "name": "Neelima",
+  "svc": "IAS",
+  "post": "Secretary, Personnel",
+  "gov": "PB",
+  "src": [
+   "S293"
+  ],
+  "vs": "S",
+  "since": "2026-07-09"
+ },
+ {
+  "id": "PB08",
+  "name": "Parminder Pal Singh",
+  "svc": "IAS",
+  "post": "Secretary, Home Affairs",
+  "gov": "PB",
+  "src": [
+   "S293"
+  ],
+  "vs": "S",
+  "since": "2026-07-09"
+ },
+ {
+  "id": "PB09",
+  "name": "Abhijeet Kaplish",
+  "svc": "IAS",
+  "post": "Chief Executive Officer, Punjab Energy Development Agency",
+  "gov": "PB",
+  "src": [
+   "S293"
+  ],
+  "vs": "S",
+  "since": "2026-07-01"
+ },
+ {
+  "id": "PY01",
+  "name": "Krishna Mohan Uppu",
+  "svc": "IAS",
+  "post": "Development Commissioner-cum-Secretary; Finance; Revenue and Disaster Management; School Education; Forests; Sports",
+  "gov": "PY",
+  "src": [
+   "S295"
+  ],
+  "vs": "P",
+  "batch": 2009,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "PY02",
+  "name": "A. Muthamma",
+  "svc": "IAS",
+  "post": "Commissioner-cum-Secretary; Public Works; Power; Planning and Research; Adi Dravidar and ST Welfare",
+  "gov": "PY",
+  "src": [
+   "S295"
+  ],
+  "vs": "P",
+  "batch": 2009,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "PY03",
+  "name": "A. Vikranth Raja",
+  "svc": "IAS",
+  "post": "Secretary; Industries, Trade and Commerce; Civil Supplies; Co-operation; Excise; Local Administration; Town and Country Planning; Housing",
+  "gov": "PY",
+  "src": [
+   "S295"
+  ],
+  "vs": "P",
+  "batch": 2015,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "PY04",
+  "name": "L. Kumar",
+  "svc": "IAS",
+  "post": "Secretary; Personnel and Administrative Reforms; Vigilance; General Administration; Health and Family Welfare",
+  "gov": "PY",
+  "src": [
+   "S295"
+  ],
+  "vs": "P",
+  "batch": 2012,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "PY05",
+  "name": "Mohammed Ahsan Abid",
+  "svc": "IAS",
+  "post": "Secretary; Higher and Technical Education; Information and Publicity; Animal Husbandry; Social Welfare",
+  "gov": "PY",
+  "src": [
+   "S295"
+  ],
+  "vs": "P",
+  "batch": 2014,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "PY06",
+  "name": "K.C. Surender",
+  "svc": "IAS",
+  "post": "Resident Commissioner, New Delhi; Secretary-cum-Commissioner, Labour; Ports; CEO, Puducherry Smart City",
+  "gov": "PY",
+  "src": [
+   "S295"
+  ],
+  "vs": "P",
+  "batch": 2018,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "PY07",
+  "name": "D. Manikandan",
+  "svc": "IAS",
+  "post": "Commissioner-cum-Secretary to the Lieutenant Governor; Tourism; Fisheries",
+  "gov": "PY",
+  "src": [
+   "S295"
+  ],
+  "vs": "P",
+  "batch": 2010,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "PY08",
+  "name": "A.S.P.S. Ravi Prakash",
+  "svc": "IAS",
+  "post": "Chief Electoral Officer; Secretary, Agriculture, Rural Development",
+  "gov": "PY",
+  "src": [
+   "S295"
+  ],
+  "vs": "P",
+  "batch": 2011,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "PY09",
+  "name": "R. Smitha",
+  "svc": "IAS",
+  "post": "Secretary; Women and Child Development; Science, Technology and Environment",
+  "gov": "PY",
+  "src": [
+   "S295"
+  ],
+  "vs": "P",
+  "batch": 2011,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "PY10",
+  "name": "Rajeeva Shukla",
+  "svc": "IAS",
+  "post": "Secretary; Transport; Fire Service; Special Secretary (Home, Cabinet); OSD to Chief Secretary",
+  "gov": "PY",
+  "src": [
+   "S295"
+  ],
+  "vs": "P",
+  "batch": 2019,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "PY11",
+  "name": "Anoop Thakur",
+  "svc": "IAS",
+  "post": "Secretary-cum-Commissioner of State Taxes; Information Technology; Director, Industries; MD, PIPDIC",
+  "gov": "PY",
+  "src": [
+   "S295"
+  ],
+  "vs": "P",
+  "batch": 2021,
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "RJ01",
+  "name": "Akhil Arora",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary to the Chief Minister",
+  "gov": "RJ",
+  "src": [
+   "S296",
+   "S300",
+   "S297"
+  ],
+  "vs": "X",
+  "since": "2025-11"
+ },
+ {
+  "id": "RJ02",
+  "name": "Jitendra Kumar Soni",
+  "svc": "IAS",
+  "post": "Secretary to the Chief Minister; Secretary, Information and Public Relations",
+  "gov": "RJ",
+  "src": [
+   "S298",
+   "S299"
+  ],
+  "vs": "X",
+  "batch": 2010,
+  "since": "2026-04-01"
+ },
+ {
+  "id": "RJ03",
+  "name": "Mukul Sharma",
+  "svc": "IAS",
+  "post": "Special Secretary to the Chief Minister",
+  "gov": "RJ",
+  "src": [
+   "S299"
+  ],
+  "vs": "S",
+  "since": "2026-04-01"
+ },
+ {
+  "id": "RJ04",
+  "name": "Shikhar Agrawal",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Industries",
+  "gov": "RJ",
+  "src": [
+   "S296",
+   "S300"
+  ],
+  "vs": "X",
+  "since": "2025-11"
+ },
+ {
+  "id": "RJ05",
+  "name": "Alok Gupta",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Urban Development and Housing",
+  "gov": "RJ",
+  "src": [
+   "S297"
+  ],
+  "vs": "S",
+  "since": "2026-03-19"
+ },
+ {
+  "id": "RJ06",
+  "name": "Praveen Gupta",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Public Works, Tourism, Art and Culture",
+  "gov": "RJ",
+  "src": [
+   "S300"
+  ],
+  "vs": "S",
+  "since": "2025-11"
+ },
+ {
+  "id": "RJ07",
+  "name": "Suresh Kumar Ola",
+  "svc": "IAS",
+  "post": "Managing Director, RIICO",
+  "gov": "RJ",
+  "src": [
+   "S299"
+  ],
+  "vs": "S",
+  "since": "2026-04-01"
+ },
+ {
+  "id": "RJ08",
+  "name": "Vaibhav Galriya",
+  "svc": "IAS",
+  "post": "Principal Secretary, Finance, Excise and Taxation",
+  "gov": "RJ",
+  "src": [
+   "S301"
+  ],
+  "vs": "S",
+  "since": "2025-06"
+ },
+ {
+  "id": "RJ09",
+  "name": "Shivangi Swarnkar",
+  "svc": "IAS",
+  "post": "Special Secretary, Finance (Budget)",
+  "gov": "RJ",
+  "src": [
+   "S298",
+   "S299"
+  ],
+  "vs": "X",
+  "batch": 2011,
+  "since": "2026-04-01"
+ },
+ {
+  "id": "RJ10",
+  "name": "Gayatri Rathore",
+  "svc": "IAS",
+  "post": "Principal Secretary, Medical Education and Health",
+  "gov": "RJ",
+  "src": [
+   "S296"
+  ],
+  "vs": "S",
+  "since": "2025-11"
+ },
+ {
+  "id": "RJ11",
+  "name": "Ajitabh Sharma",
+  "svc": "IAS",
+  "post": "Chairman, Board of Revenue, Ajmer",
+  "gov": "RJ",
+  "src": [
+   "S297"
+  ],
+  "vs": "S",
+  "since": "2026-03-19"
+ },
+ {
+  "id": "SK01",
+  "name": "Rinzing Chewang Bhutia",
+  "svc": "IAS (retd.)",
+  "post": "Principal Secretary to the Chief Minister (retired IAS)",
+  "gov": "SK",
+  "src": [
+   "S302",
+   "S303"
+  ],
+  "vs": "X",
+  "since": "2026-10-01"
+ },
+ {
+  "id": "SK02",
+  "name": "Pradeep Kumar",
+  "svc": "IFS",
+  "post": "PCCF-cum-Additional Chief Secretary, Agriculture",
+  "gov": "SK",
+  "src": [
+   "S302"
+  ],
+  "vs": "P",
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "SK03",
+  "name": "Sandeep Tambe",
+  "svc": "IFS",
+  "post": "Principal Secretary, Science and Technology; Education",
+  "gov": "SK",
+  "src": [
+   "S302"
+  ],
+  "vs": "P",
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "SK04",
+  "name": "Raj Yadav",
+  "svc": "IAS",
+  "post": "Chief Electoral Officer; Commissioner-cum-Secretary, Tourism and Civil Aviation",
+  "gov": "SK",
+  "src": [
+   "S302"
+  ],
+  "vs": "P",
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "SK05",
+  "name": "Tshewang Gyachho Bhutia",
+  "svc": "IAS",
+  "post": "Secretary, Health and Family Welfare",
+  "gov": "SK",
+  "src": [
+   "S302"
+  ],
+  "vs": "P",
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "SK06",
+  "name": "Karma D. Youtso",
+  "svc": "SCS",
+  "post": "Secretary, Commerce and Industries",
+  "gov": "SK",
+  "src": [
+   "S302"
+  ],
+  "vs": "P",
+  "asOf": "as of 2026-12"
+ },
+ {
+  "id": "TG01",
+  "name": "N. Sridhar",
+  "svc": "IAS",
+  "post": "Principal Secretary to the Chief Minister",
+  "gov": "TG",
+  "src": [
+   "S304"
+  ],
+  "vs": "S",
+  "batch": 1997,
+  "since": "2026-06-26"
+ },
+ {
+  "id": "TG02",
+  "name": "B. Ajith Reddy",
+  "svc": "IDES",
+  "post": "Chief Executive Officer, Invest Telangana (Industries and Commerce)",
+  "gov": "TG",
+  "src": [
+   "S304"
+  ],
+  "vs": "S",
+  "since": "2026-06-26"
+ },
+ {
+  "id": "TG03",
+  "name": "Sandeep Kumar Sultania",
+  "svc": "IAS",
+  "post": "Principal Secretary, Finance",
+  "gov": "TG",
+  "src": [
+   "S307"
+  ],
+  "vs": "S",
+  "batch": 1998,
+  "asOf": "as of 2025-12"
+ },
+ {
+  "id": "TG04",
+  "name": "Sanjay Kumar",
+  "svc": "IAS",
+  "post": "Special Chief Secretary, Panchayat Raj and Rural Development, Rural Water Supply",
+  "gov": "TG",
+  "src": [
+   "S305",
+   "S308"
+  ],
+  "vs": "X",
+  "batch": 1995,
+  "since": "2026-02"
+ },
+ {
+  "id": "TG05",
+  "name": "Jayesh Ranjan",
+  "svc": "IAS",
+  "post": "Special Chief Secretary, Environment, Forests, Science and Technology",
+  "gov": "TG",
+  "src": [
+   "S306"
+  ],
+  "vs": "S",
+  "since": "2026-10-28"
+ },
+ {
+  "id": "TG06",
+  "name": "Vikas Raj",
+  "svc": "IAS",
+  "post": "Special Chief Secretary, Energy",
+  "gov": "TG",
+  "src": [
+   "S310"
+  ],
+  "vs": "S",
+  "since": "2026-10"
+ },
+ {
+  "id": "TG07",
+  "name": "Sabyasachi Ghosh",
+  "svc": "IAS",
+  "post": "Special Chief Secretary, Flagship Welfare and Development Schemes Unit; additional charge Tribal Welfare, Welfare, Handlooms and Textiles",
+  "gov": "TG",
+  "src": [
+   "S304",
+   "S307"
+  ],
+  "vs": "X",
+  "batch": 1994,
+  "since": "2026-06-26"
+ },
+ {
+  "id": "TG08",
+  "name": "A. Vani Prasad",
+  "svc": "IAS",
+  "post": "Special Chief Secretary, Youth Affairs, Tourism and Culture; additional charge Sports",
+  "gov": "TG",
+  "src": [
+   "S306"
+  ],
+  "vs": "S",
+  "since": "2026-10-28"
+ },
+ {
+  "id": "TG09",
+  "name": "Rahul Bojja",
+  "svc": "IAS",
+  "post": "Principal Secretary (Political), General Administration",
+  "gov": "TG",
+  "src": [
+   "S308"
+  ],
+  "vs": "S",
+  "since": "2026-02"
+ },
+ {
+  "id": "TG10",
+  "name": "M. Dana Kishore",
+  "svc": "IAS",
+  "post": "Special Chief Secretary to the Governor (re-employed after retirement)",
+  "gov": "TG",
+  "src": [
+   "S306"
+  ],
+  "vs": "S",
+  "batch": 1996,
+  "since": "2026-10-28"
+ },
+ {
+  "id": "TG11",
+  "name": "K. Ramakrishna Rao",
+  "svc": "IAS",
+  "post": "Adviser and ex-officio Special Chief Secretary to the Chief Minister (former Chief Secretary, retired 30 Jun 2026)",
+  "gov": "TG",
+  "src": [
+   "S309"
+  ],
+  "vs": "S",
+  "batch": 1991,
+  "since": "2026-07-01"
+ },
+ {
+  "id": "TN01",
+  "name": "P. Senthilkumar",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary and Secretary-I to the Chief Minister (oversees Finance, Home, Municipal Administration, Energy, Industries, Highways, Health, Public Works, Vigilance)",
+  "gov": "TN",
+  "src": [
+   "S311",
+   "S312"
+  ],
+  "vs": "X",
+  "since": "2026-05-10"
+ },
+ {
+  "id": "TN02",
+  "name": "G. Laxmi Priya",
+  "svc": "IAS",
+  "post": "Secretary-II to the Chief Minister",
+  "gov": "TN",
+  "src": [
+   "S311"
+  ],
+  "vs": "S",
+  "since": "2026-05-10"
+ },
+ {
+  "id": "TN03",
+  "name": "M.A. Siddique",
+  "svc": "IAS",
+  "post": "Secretary, Finance",
+  "gov": "TN",
+  "src": [
+   "S313"
+  ],
+  "vs": "S",
+  "since": "2026-05"
+ },
+ {
+  "id": "TN04",
+  "name": "S. Vijayakumar",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Industries, Investment Promotion and Commerce",
+  "gov": "TN",
+  "src": [
+   "S315"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "TN05",
+  "name": "T. Udhayachandran",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary and CMD, Tamil Nadu Industrial Investment Corporation (TIIC)",
+  "gov": "TN",
+  "src": [
+   "S314"
+  ],
+  "vs": "S",
+  "since": "2026-05-13"
+ },
+ {
+  "id": "TN06",
+  "name": "V. Arun Roy",
+  "svc": "IAS",
+  "post": "Secretary, Higher Education",
+  "gov": "TN",
+  "src": [
+   "S315",
+   "S316"
+  ],
+  "vs": "X",
+  "since": "2026"
+ },
+ {
+  "id": "TN07",
+  "name": "Darez Ahamed",
+  "svc": "IAS",
+  "post": "Secretary, Health and Family Welfare",
+  "gov": "TN",
+  "src": [
+   "S314"
+  ],
+  "vs": "S",
+  "since": "2026-05-13"
+ },
+ {
+  "id": "TN08",
+  "name": "K.S. Palanisamy",
+  "svc": "IAS",
+  "post": "Secretary, Revenue",
+  "gov": "TN",
+  "src": [
+   "S316"
+  ],
+  "vs": "S",
+  "since": "2026-05-18"
+ },
+ {
+  "id": "TN09",
+  "name": "J. Kumaragurubaran",
+  "svc": "IAS",
+  "post": "Secretary, Commercial Taxes",
+  "gov": "TN",
+  "src": [
+   "S316"
+  ],
+  "vs": "S",
+  "since": "2026-05-23"
+ },
+ {
+  "id": "TN10",
+  "name": "Pradeep Yadav",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Information Technology",
+  "gov": "TN",
+  "src": [
+   "S316"
+  ],
+  "vs": "S",
+  "since": "2026"
+ },
+ {
+  "id": "TN11",
+  "name": "Supriya Sahu",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Entrepreneurship Development and Innovation Institute (EDII)",
+  "gov": "TN",
+  "src": [
+   "S316"
+  ],
+  "vs": "S",
+  "since": "2026-07-16"
+ },
+ {
+  "id": "TN12",
+  "name": "K. Nanthakumar",
+  "svc": "IAS",
+  "post": "Managing Director, TASMAC",
+  "gov": "TN",
+  "src": [
+   "S317"
+  ],
+  "vs": "S",
+  "since": "2026-05-12"
+ },
+ {
+  "id": "TR01",
+  "name": "R.K. Samal",
+  "svc": "IAS",
+  "post": "Principal Secretary, Forests (PCCF and Head of Forest Force), CAMPA, Wildlife, Biodiversity Board",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "TR02",
+  "name": "Apurba Roy",
+  "svc": "IAS",
+  "post": "Secretary, Finance including Audit, Agriculture and Farmers Welfare, GA (Personnel and Training), SIPARD",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "TR03",
+  "name": "Pradeep Kumar Chakravarty",
+  "svc": "IAS",
+  "post": "Secretary to the Chief Minister, Education (Youth Affairs and Sports), GA (Confidential and Cabinet), Home, Information and Cultural Affairs",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "TR04",
+  "name": "Kiran Gitte",
+  "svc": "IAS",
+  "post": "Secretary, Industries and Commerce, Health and Family Welfare, PWD (Roads and Buildings), Good Governance",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "TR05",
+  "name": "Abhishek Singh",
+  "svc": "IAS",
+  "post": "Secretary, Urban Development, Public Works, Power",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "TR06",
+  "name": "Brijesh Pandey",
+  "svc": "IAS",
+  "post": "Secretary, Chief Electoral Officer, Revenue, Tribal Welfare, Home (Prisons)",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "TR07",
+  "name": "Chandra Kumar Jamatia",
+  "svc": "IAS",
+  "post": "Secretary, Transport; CEO, TTAADC",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "TR08",
+  "name": "Deepa D. Nair",
+  "svc": "IAS",
+  "post": "Secretary, Fisheries, Animal Resources Development, SC Welfare",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "TR09",
+  "name": "Lalhming Thanga Darlong",
+  "svc": "IAS",
+  "post": "Secretary, Industries and Commerce (Handloom, Handicrafts and Sericulture), Planning, Home (Fire and Emergency Services)",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "TR10",
+  "name": "Tarun Kanti Debnath",
+  "svc": "IAS",
+  "post": "Secretary, Labour, GA (Secretariat Administration), GA (Political)",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "TR11",
+  "name": "Sandeep R. Rathod",
+  "svc": "IAS",
+  "post": "Secretary, Rural Development including Panchayats",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "TR12",
+  "name": "Uttam Kumar Chakma",
+  "svc": "IAS",
+  "post": "Secretary, Tourism; Secretary to the Governor",
+  "gov": "TR",
+  "src": [
+   "S318"
+  ],
+  "vs": "O",
+  "asOf": "Undated official page (retrieved 2026-12-06)"
+ },
+ {
+  "id": "UK01",
+  "name": "Ramesh Kumar Sudhanshu",
+  "svc": "IAS",
+  "post": "Principal Secretary to the Chief Minister; Principal Secretary, Forest, Environment and Climate Change",
+  "gov": "UK",
+  "src": [
+   "S320"
+  ],
+  "vs": "S",
+  "batch": 1997
+ },
+ {
+  "id": "UK02",
+  "name": "R. Meenakshi Sundaram",
+  "svc": "IAS",
+  "post": "Secretary to the Chief Minister; Energy, Labour, Planning, Housing; MD, Uttarakhand Investment and Infrastructure Development Board",
+  "gov": "UK",
+  "src": [
+   "S320",
+   "S322"
+  ],
+  "vs": "X",
+  "batch": 2001
+ },
+ {
+  "id": "UK03",
+  "name": "Lalrinliana Fanai",
+  "svc": "IAS",
+  "post": "Principal Secretary, Food, Civil Supplies and Consumer Affairs; additional charge Excise",
+  "gov": "UK",
+  "src": [
+   "S319"
+  ],
+  "vs": "S",
+  "batch": 1997,
+  "since": "2026-11-26"
+ },
+ {
+  "id": "UK04",
+  "name": "Dilip Jawalkar",
+  "svc": "IAS",
+  "post": "Secretary (relieved of additional Finance charge, Nov 2026)",
+  "gov": "UK",
+  "src": [
+   "S319"
+  ],
+  "vs": "S",
+  "batch": 2003,
+  "since": "2026-11-26"
+ },
+ {
+  "id": "UK05",
+  "name": "Manuj Goyal",
+  "svc": "IAS",
+  "post": "Additional Secretary, Finance",
+  "gov": "UK",
+  "src": [
+   "S319"
+  ],
+  "vs": "S",
+  "batch": 2014,
+  "since": "2026-11-26"
+ },
+ {
+  "id": "UK06",
+  "name": "Rohit Meena",
+  "svc": "IAS",
+  "post": "Director General and Commissioner, Industries",
+  "gov": "UK",
+  "src": [
+   "S321"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "UK07",
+  "name": "Arvind Singh",
+  "svc": "IAS",
+  "post": "Transport Commissioner",
+  "gov": "UK",
+  "src": [
+   "S321"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "UP01",
+  "name": "Alok Kumar-II",
+  "svc": "IAS",
+  "post": "Infrastructure and Industrial Development Commissioner; Additional Chief Secretary, Infrastructure and Industrial Development and NRI",
+  "gov": "UP",
+  "src": [
+   "S323",
+   "S324"
+  ],
+  "vs": "X",
+  "batch": 1993,
+  "since": "2026-10-31"
+ },
+ {
+  "id": "UP02",
+  "name": "Anurag Srivastava",
+  "svc": "IAS",
+  "post": "Agriculture Production Commissioner",
+  "gov": "UP",
+  "src": [
+   "S323",
+   "S324"
+  ],
+  "vs": "X",
+  "batch": 1992,
+  "since": "2026-10-31"
+ },
+ {
+  "id": "UP03",
+  "name": "Alok Kumar-III",
+  "svc": "IAS",
+  "post": "Principal Secretary, Planning, Programme Implementation, IT and Electronics; additional charge Finance, Institutional Finance, Externally Aided Projects",
+  "gov": "UP",
+  "src": [
+   "S323"
+  ],
+  "vs": "S",
+  "since": "2026-10-31"
+ },
+ {
+  "id": "UP04",
+  "name": "Ajay Chauhan",
+  "svc": "IAS",
+  "post": "Principal Secretary, Public Works; CEO, UP Expressways Industrial Development Authority (UPEIDA)",
+  "gov": "UP",
+  "src": [
+   "S323"
+  ],
+  "vs": "S",
+  "since": "2026-10-31"
+ },
+ {
+  "id": "UP05",
+  "name": "M.K.S. Sundaram",
+  "svc": "IAS",
+  "post": "Principal Secretary, Agriculture; additional charge Coordination",
+  "gov": "UP",
+  "src": [
+   "S323"
+  ],
+  "vs": "S",
+  "since": "2026-10-31"
+ },
+ {
+  "id": "UP06",
+  "name": "Amit Kumar Ghosh",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Higher Education",
+  "gov": "UP",
+  "src": [
+   "S325"
+  ],
+  "vs": "S",
+  "since": "2026-09-20"
+ },
+ {
+  "id": "WB01",
+  "name": "Subrata Gupta",
+  "svc": "IAS (retd.)",
+  "post": "Adviser to the Chief Minister (retired IAS)",
+  "gov": "WB",
+  "src": [
+   "S327"
+  ],
+  "vs": "P",
+  "since": "2026-05-09"
+ },
+ {
+  "id": "WB02",
+  "name": "Shantanu Bala",
+  "svc": "IAS",
+  "post": "Private Secretary to the Chief Minister",
+  "gov": "WB",
+  "src": [
+   "S327"
+  ],
+  "vs": "P",
+  "batch": 2017,
+  "since": "2026-05-09"
+ },
+ {
+  "id": "WB03",
+  "name": "Dushyant Nariala",
+  "svc": "IAS",
+  "post": "Principal Resident Commissioner, New Delhi, in the rank of Additional Chief Secretary (previous Chief Secretary)",
+  "gov": "WB",
+  "src": [
+   "S326"
+  ],
+  "vs": "P",
+  "batch": 1993,
+  "since": "2026-05-11"
+ },
+ {
+  "id": "WB04",
+  "name": "Rajesh Pandey",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Personnel and Administrative Reforms",
+  "gov": "WB",
+  "src": [
+   "S331"
+  ],
+  "vs": "S",
+  "since": "2026-05"
+ },
+ {
+  "id": "WB05",
+  "name": "Surendra Gupta",
+  "svc": "IAS",
+  "post": "Principal Secretary, Transport (additional charge); Food Processing Industries and Horticulture",
+  "gov": "WB",
+  "src": [
+   "S326",
+   "S327"
+  ],
+  "vs": "P",
+  "batch": 1997,
+  "since": "2026-05-06"
+ },
+ {
+  "id": "WB06",
+  "name": "Neelam Meena",
+  "svc": "IAS",
+  "post": "Chief Electoral Officer and ex-officio Principal Secretary, Home and Hill Affairs (Election)",
+  "gov": "WB",
+  "src": [
+   "S326"
+  ],
+  "vs": "P",
+  "batch": 1998,
+  "since": "2026-06-05"
+ },
+ {
+  "id": "WB07",
+  "name": "Onkar Singh Meena",
+  "svc": "IAS",
+  "post": "Principal Secretary, Fire and Emergency Services (earlier Agriculture)",
+  "gov": "WB",
+  "src": [
+   "S329",
+   "S330"
+  ],
+  "vs": "X",
+  "batch": 1997,
+  "since": "2026-09-08"
+ },
+ {
+  "id": "WB08",
+  "name": "Pawan Kadyan",
+  "svc": "IAS",
+  "post": "Senior Special Secretary, Finance (Budget)",
+  "gov": "WB",
+  "src": [
+   "S329"
+  ],
+  "vs": "S",
+  "batch": 2012,
+  "since": "2026-09-08"
+ },
+ {
+  "id": "WB09",
+  "name": "Mukta Arya",
+  "svc": "IAS",
+  "post": "Chairman and Managing Director, West Bengal State Power Development Corporation",
+  "gov": "WB",
+  "src": [
+   "S330"
+  ],
+  "vs": "S",
+  "since": "2026-10-12"
+ },
+ {
+  "id": "WB10",
+  "name": "Randhir Kumar",
+  "svc": "IAS",
+  "post": "Secretary, Public Health Engineering (relieved of additional Finance charge, Nov 2026)",
+  "gov": "WB",
+  "src": [
+   "S328"
+  ],
+  "vs": "S",
+  "batch": 2006,
+  "since": "2026-11-23"
+ }
+]

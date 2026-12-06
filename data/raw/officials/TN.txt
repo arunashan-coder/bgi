@@ -1,0 +1,19 @@
+#SRC a | Vijay government creates 2 temporary IAS cadre posts in CMO | The South First | https://thesouthfirst.com/tamilnadu/vijay-government-creates-2-temporary-ias-cadre-posts-in-cmo-dr-senthilkumar-and-laxmi-priya-to-take-charge/
+#SRC b | Tamil Nadu CMO allocates portfolios among senior IAS officers (18 May 2026) | The South First | https://thesouthfirst.com/tamilnadu/tamil-nadu-chief-ministers-office-allocates-portfolios-among-senior-ias-officers/
+#SRC c | MA Siddique replaces Udhayachandran as Finance Secretary | DT Next | https://www.dtnext.in/amp/story/news/tamilnadu/tamil-nadu-ma-siddique-replaces-udhayachandran-as-finance-secretary-in-fresh-ias-reshuffle-2
+#SRC d | Major IAS transfers and key appointments in Tamil Nadu (13 May 2026) | Dynamite News | https://www.dynamitenews.com/bureaucracy/major-ias-transfers-and-key-appointments-announced-in-tamil-nadu/amp
+#SRC e | Tamil Nadu reshuffles top bureaucracy, recasts key administrative posts | The Secretariat | https://thesecretariat.in/article/tamil-nadu-reshuffles-top-bureaucracy-recasts-key-administrative-posts
+#SRC f | Tamil Nadu IAS transfer tag listing (May to July 2026 headlines) | Indian Masterminds | https://indianmasterminds.com/tag/tamil-nadu-ias-transfer
+#SRC g | Tamil Nadu government announces IAS reshuffle across key departments (12 May 2026) | The South First | https://thesouthfirst.com/tamilnadu/tamil-nadu-government-announces-ias-officers-reshuffle-across-key-departments/
+P. Senthilkumar | | Additional Chief Secretary and Secretary-I to the Chief Minister (oversees Finance, Home, Municipal Administration, Energy, Industries, Highways, Health, Public Works, Vigilance) | 2026-05-10 | a,b | X
+G. Laxmi Priya | | Secretary-II to the Chief Minister | 2026-05-10 | a | S
+M.A. Siddique | | Secretary, Finance | 2026-05 | c | S
+S. Vijayakumar | | Additional Chief Secretary, Industries, Investment Promotion and Commerce | 2026 | e | S
+T. Udhayachandran | | Additional Chief Secretary and CMD, Tamil Nadu Industrial Investment Corporation (TIIC) | 2026-05-13 | d | S
+V. Arun Roy | | Secretary, Higher Education | 2026 | e,f | X
+Darez Ahamed | | Secretary, Health and Family Welfare | 2026-05-13 | d | S
+K.S. Palanisamy | | Secretary, Revenue | 2026-05-18 | f | S
+J. Kumaragurubaran | | Secretary, Commercial Taxes | 2026-05-23 | f | S
+Pradeep Yadav | | Additional Chief Secretary, Information Technology | 2026 | f | S
+Supriya Sahu | | Additional Chief Secretary, Entrepreneurship Development and Innovation Institute (EDII) | 2026-07-16 | f | S
+K. Nanthakumar | | Managing Director, TASMAC | 2026-05-12 | g | S

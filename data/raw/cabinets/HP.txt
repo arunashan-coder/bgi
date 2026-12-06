@@ -1,0 +1,17 @@
+#URL https://www.oneindia.com/himachal-pradesh-cabinet-ministers-list/
+#T Himachal Pradesh cabinet ministers list
+#PUB Oneindia
+#VS S
+#ASOF Undated aggregator page (retrieved 2026-12-06)
+#PARTYNOTE All INC. Aggregator page with no date; some portfolios appear twice (Technical Education, Youth Services, Ayush). Verify against the HP Cabinet notification.
+Sukhvinder Singh Sukhu | INC | CM | Finance, General Administration, Home, Planning, Personnel
+Mukesh Agnihotri | INC | DyCM | Jal Shakti, Transport, Language, Arts and Culture
+Chander Kumar | INC | Cabinet | Agriculture, Animal Husbandry
+Harshwardhan Chauhan | INC | Cabinet | Industries, Parliamentary Affairs, Ayush
+Jagat Singh Negi | INC | Cabinet | Revenue, Horticulture, Tribal Development
+Rohit Thakur | INC | Cabinet | Elementary and Higher Education, Technical Education, Vocational and Industrial Training
+Anirudh Singh | INC | Cabinet | Rural Development and Panchayati Raj
+Vikramaditya Singh | INC | Cabinet | Public Works, Urban Development
+Rajesh Dharmani | INC | Cabinet | Town and Country Planning, Housing, Technical Education
+Yadvinder Goma | INC | Cabinet | Youth Services and Sports, Ayush, Law
+Harish Janartha | INC | Cabinet | Health and Family Welfare, Social Justice, Labour and Employment

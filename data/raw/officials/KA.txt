@@ -1,0 +1,16 @@
+#SRC a | Karnataka transfers two IAS officers; Tushar Giri Nath appointed ACS to Chief Minister (Jun 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/06/karnataka-transfers-two-ias-officers-tushar-giri-nath-appointed-acs-to-chief-minister/
+#SRC b | Karnataka IAS transfers tag listing (2025-2026 headlines) | Indian Masterminds | https://indianmasterminds.com/tag/karnataka-ias-transfers/
+#SRC c | Karnataka transfers 7 IAS officers; Nakul S S appointed Secretary to CM (Jul 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/07/karnataka-transfers-7-ias-officers-nakul-s-s-appointed-secretary-to-cm/
+#SRC d | Karnataka reshuffles senior bureaucracy, assigns additional charge in key departments | The South First | https://thesouthfirst.com/karnataka/karnataka-reshuffles-senior-bureaucracy-assigns-additional-charge-in-key-departments/
+#SRC e | Karnataka IAS reshuffle: Sivakumar K.B. appointed KSRTC MD (Jun 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/06/karnataka-ias-reshuffle-sivakumar-k-b-appointed-ksrtc-md-raghunandan-murthy-takes-over-bmtc/
+#SRC f | Karnataka transfers 5 IAS officers (Jul 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/07/karnataka-transfers-5-ias-officers-dr-ragapriya-r-appointed-labour-commissioner/
+Tushar Giri Nath | 1993 | Additional Chief Secretary to the Chief Minister | 2026-06-04 | a,b | X
+Munish Moudgil | 1998 | Principal Secretary, Chief Minister's Office | 2026-06-07 | b | S
+Rajendra Cholan P. | | Secretary to the Chief Minister | 2026-06-04 | a,b | X
+Nakul S.S. | 2010 | Secretary to the Chief Minister (earlier Secretary, Expenditure, Finance) | 2026-07-21 | c,b | X
+Anjum Parwez | | Additional Chief Secretary, Forest, Ecology and Environment; additional charge Public Works | 2026 | d,e | X
+Rajender Kumar Kataria | | Additional Chief Secretary, Revenue | 2026 | d | S
+Khushboo G. Chowdhary | | Commissioner for Industrial Development and Director of Industries and Commerce | 2026 | d | S
+Gyanendra Kumar Gangwar | 2016 | Director, MSME, Commerce and Industries | 2026-06-18 | e | S
+Sivakumar K.B. | | Managing Director, KSRTC | 2026-06-19 | e,b | X
+Harsha Gupta | | Principal Secretary, Praja Seva (Public Service) Department | 2026-07 | f | S

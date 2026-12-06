@@ -1,0 +1,20 @@
+#URL https://en.wikipedia.org/wiki/Revanth_Reddy_ministry
+#T Revanth Reddy ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2026-09-03
+Revanth Reddy | INC | CM | Municipal Administration and Urban Development, General Administration, Education, Law and Order, all unallocated
+Mallu Bhatti Vikramarka | INC | DyCM | Finance and Planning, Energy
+Nalamada Uttam Kumar Reddy | INC | Cabinet | Irrigation and CAD, Food and Civil Supplies
+Ponnam Prabhakar | INC | Cabinet | Transport, Backward Classes Welfare
+Komatireddy Venkat Reddy | INC | Cabinet | Roads and Buildings, Cinematography
+Dansari Anasuya Seethakka | INC | Cabinet | Panchayat Raj and Rural Development, Women and Child Development
+Duddilla Sridhar Babu | INC | Cabinet | IT, Electronics and Communications, Industries and Commerce, Legislative Affairs
+Ponguleti Srinivasa Reddy | INC | Cabinet | Revenue, Housing, Information and Public Relations
+Thummala Nageswara Rao | INC | Cabinet | Agriculture and Co-operation, Marketing, Handlooms and Textiles
+Cilarapu Damodar Raja Narasimha | INC | Cabinet | Health, Medical and Family Welfare, Science and Technology
+Jupally Krishna Rao | INC | Cabinet | Prohibition and Excise, Tourism and Culture, Archaeology
+Gaddam Vivekanand | INC | Cabinet | Labour, Employment, Training and Factories, Mines and Geology
+Adluri Laxman Kumar | INC | Cabinet | SC Development, Tribal Welfare, Persons with Disabilities and Senior Citizens
+Vakiti Srihari | INC | Cabinet | Animal Husbandry, Dairy and Fisheries, Sports and Youth Services
+Mohammad Azharuddin | INC | Cabinet | Public Enterprises, Minorities Welfare

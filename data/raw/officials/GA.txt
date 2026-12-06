@@ -1,0 +1,17 @@
+#SRC a | Secretaries and portfolios | Government of Goa | https://www.goa.gov.in/secretaries/
+#SRC b | Seven IAS officers reshuffled; Gadkar, Maralkar get key additional portfolios | The Navhind Times | https://navhindtimes.in/seven-ias-officers-reshuffled-gadkar-maralkar-get-key-additional-portfolios
+Asvin Chandru A. | 2019 | Secretary to the Chief Minister; Housing; Director, Industries, Trade and Commerce; CEO, Goa Investment Promotion and Facilitation Board; CEO, Entertainment Society of Goa | as of 2026-12 | a,b | X
+Sandip Jacques | 2009 | Commissioner-cum-Secretary, Revenue; Tourism; Law and Judiciary; Legislative Affairs; Labour and Employment; CEO, Imagine Panaji Smart City | as of 2026-12 | a | P
+Sarpreet Singh Gill | 2009 | Commissioner-cum-Secretary, Water Resources; Environment; Information and Publicity; Social Welfare; Planning and Statistics; Commissioner of State Taxes | as of 2026-12 | a | P
+Mahesh Kumar Shambhu | 2000 | Secretary, Co-operation; Printing and Stationery; Transport | as of 2026-12 | a | P
+Santosh G. Sukhadeve | 2017 | Secretary, Industries, Trade and Commerce; Art and Culture; Sports; Information Technology | as of 2026-12 | a | P
+Polumatla P. Abhishek | 2017 | Secretary, Science, Technology and Waste Management; Director, Transport; MD, Goa Industrial Development Corporation | as of 2026-12 | a | P
+Prasad Lolayekar | 2014 | Secretary, Education; Skill Development and Entrepreneurship; Power; New and Renewable Energy; Official Languages | as of 2026-12 | a | P
+Yetindra M. Maralkar | 2013 | Secretary, Health; Town and Country Planning; Women and Child Development; Urban Development | as of 2026-12 | a,b | X
+Sanjiv M. Gadkar | 2013 | Secretary, Civil Supplies; Factories and Boilers; Legal Metrology | as of 2026-12 | a,b | X
+Cheshta Yadav | 2014 | Secretary, Tribal Welfare; Public Grievances; Ports; River Navigation; Panchayats | as of 2026-12 | a | P
+Nikhil U. Dessai | 2016 | Secretary, Agriculture; Handicrafts, Textile and Coir; CEO, Goa CSR Authority | as of 2026-12 | a | P
+Prasanna A. Acharya | 2016 | Secretary, Fisheries; Empowerment of Persons with Disabilities; Provedoria | as of 2026-12 | a | P
+Michael M. D'Souza | 2015 | Secretary, Animal Husbandry and Veterinary Services; Protocol; Museum | as of 2026-12 | a | P
+Arjun Mohan | 2019 | Secretary to the Governor; General Administration; Rural Development | as of 2026-12 | a | P
+Shakeel Ul Rehman Rather | 2013 | Resident Commissioner, Goa Sadan, New Delhi | as of 2026-12 | a | P

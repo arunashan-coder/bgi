@@ -1,0 +1,15 @@
+{
+ "version": "0.3.0-phase3",
+ "baseline": "2026-12-06",
+ "lastRefresh": "2026-12-06",
+ "refreshMode": "manual research session (no scheduled ingestion is running)",
+ "vsLabels": {
+  "P": "Primary official",
+  "X": "Cross-verified",
+  "O": "Official, possibly outdated",
+  "S": "Secondary only",
+  "D": "Derived",
+  "R": "Reference, re-check pending",
+  "C": "Conflicting"
+ }
+}

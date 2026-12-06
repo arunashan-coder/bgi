@@ -1,0 +1,37 @@
+#URL https://en.wikipedia.org/wiki/Mohan_Yadav_ministry
+#T Mohan Yadav ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2024-12-04 (wiki copy retrieved 2026-09-04)
+#PARTYNOTE Source lists all below Deputy CM as Cabinet; MoS ranks not separated.
+Mohan Yadav | BJP | CM | General Administration, Home, Public Relations, Jails, Mining, Aviation, Industrial Policy and Investment Promotion, all unassigned
+Rajendra Shukla | BJP | DyCM | Public Health, Medical Education
+Jagdish Devda | BJP | DyCM | Finance, Commercial Tax
+Prahlad Singh Patel | BJP | Cabinet | Panchayat and Rural Development
+Rakesh Singh | BJP | Cabinet | Public Works
+Uday Pratap Singh | BJP | Cabinet | Transport, School Education
+Kailash Vijayvargiya | BJP | Cabinet | Urban Development, Housing, Parliamentary Affairs
+Vishvas Sarang | BJP | Cabinet | Sports and Youth Affairs, Co-operatives
+Pradhuman Singh Tomar | BJP | Cabinet | Energy
+Tulsi Ram Silawat | BJP | Cabinet | Water Resources
+Adal Singh Kansana | BJP | Cabinet | Farmers Welfare, Agricultural Development
+Narayan Singh Kushwah | BJP | Cabinet | Social Justice, Horticulture, Food Processing
+Kunwar Vijay Shah | BJP | Cabinet | Tribal Affairs, Public Assets Management, Bhopal Gas Tragedy Relief
+Karan Singh Verma | BJP | Cabinet | Revenue
+Sampatiya Uikey | BJP | Cabinet | Public Health Engineering
+Nirmala Bhuria | BJP | Cabinet | Women and Child Development
+Govind Singh Rajput | BJP | Cabinet | Food and Civil Supplies
+Inder Singh Parmar | BJP | Cabinet | Higher Education, Technical Education
+Nagar Singh Chouhan | BJP | Cabinet | Scheduled Castes Welfare
+Chetanya Kasyap | BJP | Cabinet | MSME
+Rakesh Shukla | BJP | Cabinet | New and Renewable Energy
+Krishna Gaur | BJP | Cabinet | OBC and Minority Welfare
+Dharmendra Singh Lodhi | BJP | Cabinet | Culture, Tourism, Religious Trusts and Endowments
+Dilip Jaiswal | BJP | Cabinet | Cottage and Village Industries
+Gautam Tetwal | BJP | Cabinet | Skill Development and Employment
+Lakhan Patel | BJP | Cabinet | Dairy and Animal Husbandry
+Narayan Singh Panwar | BJP | Cabinet | Fisheries and Fishermen Welfare
+Radha Ravindra Singh | BJP | Cabinet | Panchayat and Rural Development
+Pratima Bagri | BJP | Cabinet | Urban Development, Housing
+Dileep Ahirwar | BJP | Cabinet | Forest and Environment
+Narendra Shivaji Patel | BJP | Cabinet | Public Health

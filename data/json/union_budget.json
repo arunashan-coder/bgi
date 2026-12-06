@@ -1,0 +1,490 @@
+{
+ "fy": "2026-27",
+ "unit": "Rs crore",
+ "src": [
+  "S15"
+ ],
+ "vs": "S",
+ "glance": [
+  [
+   "Revenue expenditure",
+   3600914,
+   3944255,
+   3869087,
+   4125494
+  ],
+  [
+   "Capital expenditure",
+   1051953,
+   1121090,
+   1095755,
+   1221821
+  ],
+  [
+   "Total expenditure",
+   4652867,
+   5065345,
+   4964842,
+   5347315
+  ],
+  [
+   "Revenue receipts",
+   3036619,
+   3420409,
+   3342323,
+   3533150
+  ],
+  [
+   "Non-debt capital receipts",
+   41818,
+   76000,
+   64027,
+   118397
+  ],
+  [
+   "Fiscal deficit",
+   1574431,
+   1568936,
+   1558492,
+   1695768
+  ],
+  [
+   "Revenue deficit",
+   564296,
+   523846,
+   526764,
+   592344
+  ],
+  [
+   "Primary deficit",
+   458856,
+   292598,
+   284154,
+   291796
+  ]
+ ],
+ "glanceCols": [
+  "Actuals 2024-25",
+  "BE 2025-26",
+  "RE 2025-26",
+  "BE 2026-27"
+ ],
+ "ratios": [
+  {
+   "k": "Fiscal deficit",
+   "v": "4.3% of GDP",
+   "src": [
+    "S15",
+    "S18"
+   ],
+   "vs": "X"
+  },
+  {
+   "k": "Revenue deficit",
+   "v": "1.5% of GDP",
+   "src": [
+    "S15"
+   ],
+   "vs": "S"
+  },
+  {
+   "k": "Outstanding liabilities",
+   "v": "55.6% of GDP",
+   "src": [
+    "S15",
+    "S20"
+   ],
+   "vs": "X"
+  },
+  {
+   "k": "Nominal GDP growth assumed",
+   "v": "10%",
+   "src": [
+    "S15"
+   ],
+   "vs": "S"
+  },
+  {
+   "k": "Public capex",
+   "v": "Rs 12.2 lakh crore",
+   "src": [
+    "S37"
+   ],
+   "vs": "P"
+  }
+ ],
+ "receipts": [
+  [
+   "Gross tax revenue",
+   4077772,
+   4404086
+  ],
+  [
+   "Corporation tax",
+   1109000,
+   1231000
+  ],
+  [
+   "Taxes on income",
+   1312000,
+   1466000
+  ],
+  [
+   "Union excise duties",
+   336550,
+   388910
+  ],
+  [
+   "Customs",
+   258290,
+   271200
+  ]
+ ],
+ "receiptsNote": "GST line omitted: the source gives the same figure for total GST and CGST in BE 2026-27, which is inconsistent.",
+ "netTax": {
+  "v": 2866000,
+  "src": [
+   "S20"
+  ],
+  "vs": "S"
+ },
+ "interest": {
+  "v": 1404000,
+  "src": [
+   "S19"
+  ],
+  "vs": "S"
+ },
+ "transfers": [
+  [
+   "Tax devolution to states",
+   1392971,
+   1526255
+  ],
+  [
+   "Centrally Sponsored Schemes",
+   420078,
+   548798
+  ],
+  [
+   "Finance Commission grants",
+   152953,
+   129397
+  ],
+  [
+   "Capex loans to states",
+   144000,
+   185000
+  ]
+ ],
+ "subsidies": [
+  [
+   "Food",
+   228154,
+   227629
+  ],
+  [
+   "Fertiliser",
+   186460,
+   170799
+  ],
+  [
+   "Interest",
+   24666,
+   27441
+  ],
+  [
+   "LPG",
+   15121,
+   12085
+  ],
+  [
+   "Other",
+   15105,
+   16820
+  ]
+ ],
+ "ministries": [
+  [
+   "Finance",
+   1972509.48
+  ],
+  [
+   "Defence",
+   784678.28
+  ],
+  [
+   "Road Transport and Highways",
+   309875.3
+  ],
+  [
+   "Railways",
+   281377.32
+  ],
+  [
+   "Home Affairs",
+   255233.53
+  ],
+  [
+   "Consumer Affairs, Food and Public Distribution",
+   239521.37
+  ],
+  [
+   "Rural Development",
+   197023.14
+  ],
+  [
+   "Chemicals and Fertilisers",
+   177061.47
+  ],
+  [
+   "Agriculture and Farmers Welfare",
+   140528.78
+  ],
+  [
+   "Education",
+   139289.48
+  ],
+  [
+   "Health and Family Welfare",
+   106530.42
+  ],
+  [
+   "Communications",
+   102267.02
+  ],
+  [
+   "Jal Shakti",
+   94807.84
+  ],
+  [
+   "Housing and Urban Affairs",
+   85522.39
+  ],
+  [
+   "Science and Technology",
+   38260.94
+  ],
+  [
+   "New and Renewable Energy",
+   32914.67
+  ],
+  [
+   "Labour and Employment",
+   32666.31
+  ],
+  [
+   "Petroleum and Natural Gas",
+   30443.22
+  ],
+  [
+   "Power",
+   29996.85
+  ],
+  [
+   "Women and Child Development",
+   28183.06
+  ],
+  [
+   "Micro, Small and Medium Enterprises",
+   24566.27
+  ],
+  [
+   "Atomic Energy",
+   24123.92
+  ],
+  [
+   "External Affairs",
+   22118.97
+  ],
+  [
+   "Electronics and Information Technology",
+   21632.96
+  ],
+  [
+   "Commerce and Industry",
+   17843.9
+  ],
+  [
+   "Tribal Affairs",
+   15421.97
+  ],
+  [
+   "Social Justice and Empowerment",
+   15357.31
+  ],
+  [
+   "Space",
+   13705.63
+  ],
+  [
+   "Skill Development and Entrepreneurship",
+   9885.8
+  ],
+  [
+   "Fisheries, Animal Husbandry and Dairying",
+   8915.26
+  ],
+  [
+   "Heavy Industries",
+   7939.9
+  ],
+  [
+   "Development of North Eastern Region",
+   6812.3
+  ],
+  [
+   "Corporate Affairs",
+   5561.86
+  ],
+  [
+   "Law and Justice",
+   5513.39
+  ],
+  [
+   "Statistics and Programme Implementation",
+   5502.89
+  ],
+  [
+   "Textiles",
+   5279.01
+  ],
+  [
+   "Ports, Shipping and Waterways",
+   5164.8
+  ],
+  [
+   "Information and Broadcasting",
+   4551.94
+  ],
+  [
+   "Youth Affairs and Sports",
+   4479.88
+  ],
+  [
+   "AYUSH",
+   4408.93
+  ],
+  [
+   "Food Processing Industries",
+   4064.16
+  ],
+  [
+   "Mines",
+   3806.45
+  ],
+  [
+   "Earth Sciences",
+   3789.23
+  ],
+  [
+   "Environment, Forests and Climate Change",
+   3759.46
+  ],
+  [
+   "Coal",
+   3635.32
+  ],
+  [
+   "Culture",
+   3416.63
+  ],
+  [
+   "Minority Affairs",
+   3400
+  ],
+  [
+   "Personnel, Public Grievances and Pensions",
+   2662.01
+  ],
+  [
+   "Tourism",
+   2438.4
+  ],
+  [
+   "Civil Aviation",
+   2102.87
+  ],
+  [
+   "Cooperation",
+   1744.74
+  ],
+  [
+   "Planning",
+   1232.16
+  ],
+  [
+   "Panchayati Raj",
+   1190.16
+  ],
+  [
+   "Steel",
+   443.18
+  ],
+  [
+   "Parliamentary Affairs",
+   68.45
+  ]
+ ],
+ "ministriesNote": "BE 2026-27 from S16. The Finance Ministry figure includes tax devolution, interest and transfers to states; it is not money any official controls at discretion. Ministry figures exclude several smaller demands.",
+ "ministriesSrc": [
+  "S16",
+  "S15"
+ ],
+ "expSeries": {
+  "years": [
+   "2017-18",
+   "2018-19",
+   "2019-20",
+   "2020-21",
+   "2021-22",
+   "2022-23",
+   "2023-24",
+   "2024-25",
+   "2025-26 RE",
+   "2026-27 BE"
+  ],
+  "lakhCr": [
+   21.42,
+   23.15,
+   26.86,
+   35.1,
+   37.94,
+   41.93,
+   44.43,
+   46.53,
+   49.65,
+   53.47
+  ],
+  "src": [
+   "S17"
+  ],
+  "vs": "S"
+ },
+ "fdSeries": {
+  "years": [
+   "2019-20",
+   "2020-21",
+   "2021-22",
+   "2022-23",
+   "2023-24",
+   "2024-25",
+   "2025-26 RE",
+   "2026-27 BE"
+  ],
+  "pct": [
+   4.65,
+   9.16,
+   6.71,
+   6.46,
+   5.49,
+   4.76,
+   4.36,
+   4.31
+  ],
+  "src": [
+   "S18"
+  ],
+  "vs": "P"
+ }
+}

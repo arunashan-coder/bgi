@@ -1,0 +1,14 @@
+#SRC a | Assam government announces major bureaucratic reshuffle (5 Mar 2026) | India Today NE | https://www.indiatodayne.in/assam/story/assam-government-announces-major-bureaucratic-reshuffle-several-ias-and-acs-officers-transferred-1355107-2026-03-05
+#SRC b | Assam govt orders major bureaucratic reshuffle (Mar 2026) | The Sentinel | https://www.sentinelassam.com/topheadlines/assam-govt-orders-major-bureaucratic-reshuffle-key-ias-and-acs-officers-transferred
+#SRC c | Assam transfers 24 IAS and ACS officers (2026) | Indian Masterminds | https://indianmasterminds.com/news/assam-ias-acs-officers-reshuffle-dr-om-prakash-secretary-role-212734/
+#SRC d | Major bureaucratic reshuffle in Assam: Kailash Chand Samria gets ACS Irrigation | eGov (Elets) | https://egov.eletsonline.com/?p=102668
+#SRC e | Assam govt reshuffles IAS, ACS officers ahead of elections (6 Mar 2026) | Asianet Newsable (ANI) | https://newsable.asianetnews.com/amp/india/assam-govt-reshuffles-ias-acs-officers-ahead-of-assembly-elections-articleshow-sa67ypd
+Megha Nidhi Dahal | | Secretary, Finance; additional charge MD, Assam Industrial Development Corporation | 2026-03 | b | S
+Hivare Nisarg Gautam | | Secretary, Chief Minister's Office; MD, Assam Urban Infrastructure Development and Finance Corporation | 2026-03 | a,c | X
+Narendra Kumar Shah | | Secretary, Chief Minister's Secretariat | 2026-03-05 | e | S
+Masanda Magdalin Pertin | | Additional Secretary, Chief Minister's Secretariat | 2026-03 | b,c | X
+Anamika Tewari | | Additional Secretary, Industries, Commerce and Public Enterprises | 2026-03 | c | S
+L. Sweety Changsan | 1994 | Additional Chief Secretary, Revenue and Disaster Management, Tribal Affairs (Plain); CEO, ASDMA | date not stated | d | S
+Kailash Chand Samria | 1993 | Chairman, Board of Revenue; additional charge ACS, Irrigation | date not stated | d | S
+Syedain Abbasi | 1990 | Special Chief Secretary, Public Health Engineering and Water Resources | date not stated | d | S
+Gyanendra Dev Tripathi | 1998 | Principal Secretary, Transport; Border Protection, Assam Accord, Skill and Employment | date not stated | d | S

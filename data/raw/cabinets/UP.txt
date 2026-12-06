@@ -1,0 +1,65 @@
+#URL https://en.wikipedia.org/wiki/Second_Yogi_Adityanath_ministry
+#T Second Yogi Adityanath ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2026-05-10
+Yogi Adityanath | BJP | CM | Home, Appointment and Personnel, General Administration, Cabinet Affairs, Information, Housing, Revenue, Mining, Institutional Finance, Planning, Civil Aviation, Law, all unallotted
+Keshav Prasad Maurya | BJP | DyCM | Rural Development, Food Processing, Entertainment Tax
+Brajesh Pathak | BJP | DyCM | Health and Family Welfare, Medical Education, Maternity and Child Welfare
+Suresh Kumar Khanna | BJP | Cabinet | Finance, Parliamentary Affairs
+Surya Pratap Shahi | BJP | Cabinet | Agriculture, Agricultural Education and Research
+Swatantra Dev Singh | BJP | Cabinet | Jal Shakti, Disaster Management
+Baby Rani Maurya | BJP | Cabinet | Women Development, Child Development and Nutrition
+Laxmi Narayan Chaudhary | BJP | Cabinet | Sugarcane Development and Sugar Mills
+Jaiveer Singh | BJP | Cabinet | Tourism, Culture
+Dharmpal Singh | BJP | Cabinet | Animal Husbandry and Dairying, Political Pension
+Om Prakash Rajbhar | SBSP | Cabinet | Minority Welfare, Haj and Wakf, Panchayati Raj
+Nand Gopal Gupta | BJP | Cabinet | Industrial Development, Export Promotion, NRI and Investment Promotion
+Anil Rajbhar | BJP | Cabinet | Labour and Employment
+Rakesh Sachan | BJP | Cabinet | Khadi and Village Industries, Sericulture, Textiles and Handlooms
+A. K. Sharma | BJP | Cabinet | Urban Development, Urban Employment and Poverty Alleviation, Energy
+Yogendra Upadhyaya | BJP | Cabinet | Higher Education
+Sunil Sharma | BJP | Cabinet | Electronics and IT
+Anil Kumar | RLD | Cabinet | Science and Technology
+Ashish Patel | AD(S) | Cabinet | Technical Education, Consumer Protection
+Sanjay Nishad | NISHAD | Cabinet | Fisheries
+Dara Singh Chauhan | BJP | Cabinet | Prisons
+Bhupendra Chaudhary | BJP | Cabinet | MSME
+Manoj Kumar Pandey | IND | Cabinet | Food and Logistics, Civil Supplies
+Nitin Agrawal | BJP | MoS(I/C) | Excise and Liquor Prohibition
+Kapil Dev Agarwal | BJP | MoS(I/C) | Vocational Education and Skill Development
+Ravindra Jaiswal | BJP | MoS(I/C) | Stamp, Court Fees and Registration
+Sandeep Singh | BJP | MoS(I/C) | Basic Education
+Gulabo Devi | BJP | MoS(I/C) | Secondary Education
+Girish Yadav | BJP | MoS(I/C) | Sports and Youth Affairs
+Dharmveer Prajapati | BJP | MoS(I/C) | Civil Defence and Home Guards
+Asim Arun | BJP | MoS(I/C) | Social Welfare, SC/ST Welfare
+Jayendra Pratap Singh Rathore | BJP | MoS(I/C) | Co-operation
+Daya Shankar Singh | BJP | MoS(I/C) | Transport
+Narendra Kumar Kashyap | BJP | MoS(I/C) | Backward Classes Welfare, Disabled Empowerment
+Dinesh Pratap Singh | BJP | MoS(I/C) | Horticulture, Agricultural Exports and Foreign Trade
+Arun Saxena | BJP | MoS(I/C) | Environment and Forest, Climate Change
+Daya Shankar Mishra | BJP | MoS(I/C) | AYUSH
+Ajit Singh Pal | BJP | MoS(I/C) | Food Security and Drug Administration
+Somendra Tomar | BJP | MoS(I/C) | Political Pension, Sainik Welfare, PRD
+Mayankeshwar Singh | BJP | MoS | Parliamentary Affairs, Medical Education, Health and Family Welfare
+Dinesh Khatik | BJP | MoS | Jal Shakti
+Sanjiv Gond | BJP | MoS | Social Welfare, SC/ST Welfare
+Baldev Singh Aulakh | BJP | MoS | Agriculture
+Jaswant Saini | BJP | MoS | Parliamentary Affairs, Industrial Development
+Ramakesh Nishad | BJP | MoS | Jal Shakti
+Manohar Lal Panth | BJP | MoS | Labour and Employment
+Sanjay Singh Gangwar | BJP | MoS | Sugarcane Development
+Brijesh Singh | BJP | MoS | Public Works
+Krishnapal Malik | BJP | MoS | Environment and Forest, Climate Change
+Suresh Rahi | BJP | MoS | Prisons
+Pratibha Shukla | BJP | MoS | Women and Child Development
+Rakesh Rathour | BJP | MoS | Urban Development
+Rajani Tiwari | BJP | MoS | Higher Education
+Satish Chandra Sharma | BJP | MoS | Food and Civil Supplies
+Danish Azad Ansari | BJP | MoS | Minority Affairs, Haj and Wakf
+Vijay Laxmi Gautam | BJP | MoS | Rural Development
+Krishna Paswan | BJP | MoS | Animal Husbandry and Dairy Development
+Kailash Singh Rajput | BJP | MoS | Energy, Additional Sources of Energy
+Surender Diler | BJP | MoS | Revenue
+Hans Raj Vishwakarma | BJP | MoS | MSME

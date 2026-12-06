@@ -1,0 +1,13 @@
+#SRC a | Delhi govt transfers 72 IAS officers; Santosh D. Vaidya appointed Home Secretary (Feb 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/02/delhi-govt-transfers-72-ias-officers-santosh-d-vaidya-appointed-delhi-home-secretary/
+#SRC b | Delhi govt transfers 16 IAS, DANICS officers; Vivek Pandey gets Urban Development (7 Aug 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/08/delhi-govt-transfers-16-ias-danics-officers-vivek-pandey-gets-urban-development/
+#SRC c | Delhi govt IAS, DANICS officers transfer reshuffle (May 2026) | Indian Masterminds | https://indianmasterminds.com/news/bureaucracy-news/delhi-govt-ias-danics-officers-transfer-reshuffle-2026-202926/
+#SRC d | Delhi: over 20 IAS, DANICS officers reshuffled (9 Apr 2026) | Dynamite News | https://www.dynamitenews.com/bureaucracy/transfer-express-runs-through-delhi-over-20-ias-officers-transferred
+Santosh D. Vaidya | 1998 | Principal Secretary, Home; additional charge Finance and Planning, Industries; Chairperson, DSIIDC | 2026-02-15 | a | S
+Amjad Tak | 2005 | Secretary, Finance | 2026-08-07 | b | S
+Vivek Pandey | 2003 | Secretary, Urban Development | 2026-08-07 | b | S
+Garima Gupta | 2004 | Secretary, Administrative Reforms | 2026-08-07 | b | S
+Ajay Kumar Gupta | 2009 | Commissioner, Food Safety; additional charge Secretary, Home | 2026-08-07 | b | S
+Vikas Anand | | Secretary to the Chief Minister | 2026-05-09 | c | S
+Sandeep Kumar | | Principal Secretary, Public Works | 2026-05-09 | c | S
+Nandini Paliwal | 2003 | Secretary, Vigilance and Services; Chairman, DSSSB | 2026-05-09 | c | S
+Narendra Kumar | | Finance Commissioner | 2026-04-09 | d | S

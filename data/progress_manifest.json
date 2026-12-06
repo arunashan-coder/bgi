@@ -1,0 +1,130 @@
+{
+ "project": "Bharat Governance Intelligence",
+ "phase": "3b complete (state cabinets for all 31 legislatures; secretariat officials for 25 States/UTs)",
+ "baseline": "2026-12-06",
+ "session_log": [
+  {
+   "date": "2026-12-06",
+   "done": [
+    "National leadership; Union Council of Ministers with 2026 resignations (Pradhan, Kurian, Bittu, Murugan)",
+    "All 36 States/UTs: heads, CMs, parties, alliances, deputies; Governor rounds of 5 Mar and 12 Oct 2026",
+    "2026 elections: AS, KL (Keralam), TN, WB, PY; CM changes BR, KA, MN",
+    "Union Budget 2026-27 tables, 55 ministry allocations, deficit and expenditure series",
+    "State budgets 2026-27: MH, GJ, KA, TG, TN",
+    "Maharashtra: cabinet portfolios (secondary), CS, MIDC, MMB, ACS Transport and Ports, Logistics Policy 2024",
+    "9 evidence-linked proposals with scoring model"
+   ]
+  },
+  {
+   "date": "2026-12-06 (session 2)",
+   "done": [
+    "Chief Secretaries for all 12 priority states with tenure notes",
+    "2026-27 budgets for UP, AP, RJ, OD, HR, KL, WB (12 of 12 priority states)",
+    "ECI election-time tallies for MH, BR, AS, WB, KL, PY; Assam conflict resolved",
+    "132nd Amendment and delimitation bills passed by Parliament (1 and 3 Dec 2026)",
+    "Murugan relief gazetted; reshuffle reported before 15 Dec (unconfirmed)",
+    "Proposals OP10 (Keralam Mission Samudra) and OP11 (UP skill centres)",
+    "Cloudflare _headers and build_site.py"
+   ]
+  },
+  {
+   "date": "2026-12-06 (session 3)",
+   "done": [
+    "2026-27 budget profiles for 19 more legislatures (BR, MP, CG, PB, UK, JH, GA, HP, AS, TR, ML, MZ, NL, SK, AR, MN, DL, JK, PY); 31 of 31",
+    "Chief Secretaries or Advisers for 23 more States/UTs; 35 of 36 (Chandigarh open)",
+    "Election-time tallies for 25 more legislatures, mostly from ECI result pages; 31 of 31",
+    "App made null-safe for missing ratios; fiscal rank excludes states without ratios and names them",
+    "Validator extended to 702 checks"
+   ]
+  },
+  {
+   "date": "2026-12-06 (session 4)",
+   "done": [
+    "Councils of ministers for 30 more legislatures (566 ministers) in data/raw/cabinets, built by scripts/build_cabinets.py",
+    "Senior secretariat officials for 24 more States/UTs (232 records) in data/raw/officials, built by scripts/build_officials.py",
+    "State Ministers page with portfolio search across states",
+    "Validator extended to 1,775 checks"
+   ]
+  }
+ ],
+ "verified_as_of": {
+  "union_council": "2026-10-15 (plus PMO page 2026-09-16)",
+  "governors": "2026-10-12",
+  "chief_ministers": "2026-11-30",
+  "maharashtra_cs": "2026-11-30",
+  "chief_secretaries": "2026-12-06 (mixed; see vs codes)"
+ },
+ "open_checks": [
+  "Union reshuffle (reported before 15 Dec 2026): reload council after it happens",
+  "Gujarat Chief Secretary successor after 20 Dec 2026",
+  "Haryana Chief Secretary after 31 Dec 2026",
+  "Maharashtra GAD portfolio notification; Baramati by-election",
+  "State ratification count for the 132nd Amendment",
+  "Tamil Nadu ECI tally (page fetch failed; partial)",
+  "Chandigarh Chief Secretary (not collected)",
+  "Re-check O-coded Chief Secretaries: GA, MZ, AR, TR, PY, AN, LD, DD",
+  "Chhattisgarh CS notification; Himachal regular CS; J&K: Sajjan Singh Yadav joining",
+  "Itemise remaining single seats: RJ, JK, JH; full Manipur 2022 tally"
+ ],
+ "next_steps_in_order": [
+  {
+   "step": "Secretariat officials for AN, CH, DD, LD; refresh Jharkhand; confirm Nagaland CS change",
+   "tool": "official who's who pages and GAD orders"
+  },
+  {
+   "step": "Refresh stale cabinets: Tripura, Manipur, Puducherry portfolios, Rajasthan ranks",
+   "tool": "state cabinet notifications"
+  },
+  {
+   "step": "Reload Union council after the reshuffle",
+   "tool": "manual research"
+  },
+  {
+   "step": "State cabinets with portfolios: GJ, TG, AP, TN, KA, KL, UP, HR, RJ, OD, WB",
+   "tool": "manual research"
+  },
+  {
+   "step": "Lok Sabha and Rajya Sabha member directories",
+   "tool": "scripts/ingest.py members_csv"
+  },
+  {
+   "step": "Cloudflare Functions + D1 backend for CRM sync and scheduled alerts",
+   "tool": "Phase 5 design in docs/ARCHITECTURE.md"
+  }
+ ],
+ "priority_states": [
+  "MH",
+  "GJ",
+  "TG",
+  "AP",
+  "TN",
+  "KA",
+  "KL",
+  "UP",
+  "HR",
+  "RJ",
+  "OD",
+  "WB"
+ ],
+ "depth_status": {
+  "deep": [
+   "MH"
+  ],
+  "finance_and_chief_secretary": [
+   "GJ",
+   "TG",
+   "AP",
+   "TN",
+   "KA",
+   "KL",
+   "UP",
+   "HR",
+   "RJ",
+   "OD",
+   "WB"
+  ],
+  "foundation_only": "all other States and UTs"
+ },
+ "hosting": "Cloudflare Pages (from Dec 2026). Build with scripts/build_site.py; keep later phases on Cloudflare services (Functions, D1, R2, Cron, Access).",
+ "last_update": "2026-12-06"
+}

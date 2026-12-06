@@ -1,0 +1,12 @@
+#URL https://styandptg.py.gov.in/2026/AUGUST/EXTRAORDINARYPART-I/139-PART-I dated 05-08-2026.pdf
+#T Puducherry Gazette Extraordinary Part-I No. 139, allocation of business to Ministers (5 Aug 2026); parties from the Wikipedia ministry page
+#PUB Government of Puducherry
+#VS X
+#ASOF 2026-08-05
+#PARTYNOTE Portfolios from the official gazette. Party labels are not in the gazette; they come from the Wikipedia page for the Fifth Rangaswamy ministry, and one is not stated there.
+N. Rangasamy | AINRC | CM | Cabinet, Planning and Finance, Personnel and Administrative Reforms, Co-operation, Revenue and Excise, General Administration, Health, Religious Institutions and Wakf, Local Administration, Transport, Science, Technology and Environment, Town and Country Planning, Information, Fire Services, all unallocated
+A. Namassivayam | BJP | Cabinet | Home, Animal Husbandry, Forest and Wildlife, Electricity, Education including Collegiate Education, Law
+Malladi Krishna Rao | AINRC | Cabinet | Public Works, Tourism and Civil Aviation, Fisheries, Port, Industries and Commerce, Labour and Employment
+P. Rajavelu | AINRC | Cabinet | Adi Dravidar Welfare, Art and Culture, Housing, Information Technology, Economics and Statistics, Stationery and Printing
+V. P. Sivakolundhu | | Cabinet | Civil Supplies and Consumer Affairs, Social Welfare, Backward Class Welfare, Women and Child Development, Minority Affairs
+G. N. S. Rajasekaran | BJP | Cabinet | Agriculture and Farmers Welfare, Sports and Youth Affairs, Rural Development, Community Development, Sainik Welfare

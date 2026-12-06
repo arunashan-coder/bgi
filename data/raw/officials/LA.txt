@@ -1,0 +1,7 @@
+#SRC a | Ladakh allocation of departments among IAS officers (2026) | Indian Masterminds | https://indianmasterminds.com/news/ladakh-ias-department-allocation-2026-188428/
+#SRC b | Major admin reshuffle in Ladakh: Ashish Kundra retains Home, Revenue, Finance, Forest (2026) | Greater Kashmir | https://m.greaterkashmir.com/article/major-admin-reshuffle-in-ladakh-ashish-kundra-retains-home-revenue-finance-forest/482811
+#SRC c | General Administration Department orders | Government of Ladakh (UT Administration) | https://ladakh.gov.in/?p=18634
+#PENDING Two administrative secretaries were relieved in 2026 (Bhupesh Chaudhary, July; Shashanka Ala, November); their departments have not been confirmed as reallocated.
+Laltinkhuma Franklin | | Commissioner/Secretary; Secretary to the Lieutenant Governor; Health and Medical Education; Planning, Development and Monitoring; Secretary in Finance; Resident Commissioner, Delhi; Commissioner, State Taxes and Excise | 2026 | a,b | X
+Sanjit Rodrigues | | Administrative Secretary, Housing and Urban Development; Tourism | 2026 | b | S
+Michael M. D'Souza | | Administrative Secretary, General Administration | as of 2026-11 | c | P

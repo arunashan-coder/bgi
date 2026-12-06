@@ -1,0 +1,50 @@
+[
+ {
+  "id": "N1",
+  "role": "President of India",
+  "name": "Droupadi Murmu",
+  "since": "2022-07-25",
+  "src": [
+   "S02",
+   "S05"
+  ],
+  "vs": "P"
+ },
+ {
+  "id": "N2",
+  "role": "Vice President and Chairman, Rajya Sabha",
+  "name": "C. P. Radhakrishnan",
+  "src": [
+   "S41"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "N3",
+  "role": "Prime Minister",
+  "name": "Narendra Modi",
+  "since": "2024-06-09",
+  "src": [
+   "S01"
+  ],
+  "vs": "P"
+ },
+ {
+  "id": "N4",
+  "role": "Leader of the House, Rajya Sabha",
+  "name": "J. P. Nadda",
+  "src": [
+   "S48"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "N5",
+  "role": "Leader of Opposition, Lok Sabha",
+  "name": "Rahul Gandhi",
+  "src": [
+   "S45"
+  ],
+  "vs": "S"
+ }
+]

@@ -1,0 +1,15 @@
+#SRC a | Key IAS reshuffle in Andhra Pradesh; Vijayanand re-employed after superannuation | Deccan Chronicle | https://www.deccanchronicle.com/southern-states/andhra-pradesh/key-ias-reshuffle-in-andhra-pradesh-vijayanand-re-employed-after-superannuation-1940629
+#SRC b | 25 IAS officers transferred in Andhra Pradesh | AP7AM | https://www.ap7am.com/en/93933/25-ias-officers-transferred-in-andhra-pradesh
+#SRC c | Senior IAS officers reassigned in Andhra Pradesh | AP7AM | https://www.ap7am.com/en/108895/whatsapp:/send
+#SRC d | AP reshuffles 22 IAS, IFS officers (7 Aug 2026) | Deccan Chronicle | https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-reshuffles-22-ias-ifs-officers-1977521
+#SRC e | Andhra Pradesh transfers 11 IAS officers (Oct 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/10/andhra-pradesh-transfers-11-ias-officers-b-anil-kumar-reddy-gets-industries-post/
+#SRC f | AP: Eight IAS officers reshuffled (29 Mar 2026) | Deccan Chronicle | https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-eight-ias-officers-reshuffled-across-districts-and-departments-1947055
+#SRC g | Andhra Pradesh IAS reshuffle, Vijayanand re-employment (2026) | Indian Masterminds | https://indianmasterminds.com/news/andhra-pradesh-ias-reshuffle-vijayanand-reemployment-2026-188422/
+K. Vijayanand | | Ex-officio Special Chief Secretary to the Chief Minister (re-employed after retirement); additional charge Special Chief Secretary, Energy and CMD, APTransco | 2026-02-28 | a | S
+Peeyush Kumar | 1997 | Principal Finance Secretary; additional charge Planning | date not stated | b | S
+Krishna Babu | 1993 | Special Chief Secretary, Transport, Roads and Buildings; additional charge Infrastructure and Investments | date not stated | c | S
+Shamsher Singh Rawat | | Special Chief Secretary, Tourism and Culture | 2026-08-07 | d | S
+Shubham Bansal | | Director of Industries; additional charge MD, AP State Finance Corporation | 2026-10 | e | S
+Sagili Shan Mohan | | Chief Executive Officer, AP Economic Development Board | 2026-03-29 | f | S
+Anantha Ramu | 1990 | Special Chief Secretary to the Governor | date not stated | c | S
+Muddada Ravichandra | 1996 | Executive Officer, Tirumala Tirupati Devasthanams | 2026 | g | S

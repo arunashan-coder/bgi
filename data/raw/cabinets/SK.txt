@@ -1,0 +1,18 @@
+#URL https://www.oneindia.com/sikkim-cabinet-ministers-list/
+#T Sikkim cabinet ministers list
+#PUB Oneindia
+#VS S
+#ASOF 2024 (aggregator, after June 2024 swearing-in)
+#PARTYNOTE All SKM.
+Prem Singh Tamang | SKM | CM | Planning, Personnel, Power, Excise, Land Revenue and Disaster Management, Transport, Information, IT, Skill Development, all unallotted
+Sonam Lama | SKM | Cabinet | Public Health Engineering, Water Resources, Ecclesiastical
+Bhim Hang Limboo | SKM | Cabinet | Buildings and Housing, Labour
+Arun Kumar Upreti | SKM | Cabinet | Rural Development, Co-operation
+Bhoj Raj Rai | SKM | Cabinet | Urban Development, Food and Civil Supplies
+G.T. Dhungel | SKM | Cabinet | Health and Family Welfare, Culture
+Puran Kumar Gurung | SKM | Cabinet | Agriculture, Horticulture, Animal Husbandry, Fisheries
+Samdup Lepcha | SKM | Cabinet | Social Welfare, Women and Child Development
+Pintso Namgyal Lepcha | SKM | Cabinet | Forest and Environment, Mines and Geology, Science and Technology
+Raju Basnet | SKM | Cabinet | Education, Sports and Youth Affairs, Law, Parliamentary Affairs
+Nar Bahadur Dahal | SKM | Cabinet | Roads and Bridges
+Tshering Thendup Bhutia | SKM | Cabinet | Tourism and Civil Aviation, Commerce and Industries

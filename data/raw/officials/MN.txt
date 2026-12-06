@@ -1,0 +1,8 @@
+#SRC a | Manipur govt transfers 9 IAS officers; changes in Finance, Home, Tourism, PHE (2026) | Indian Masterminds | https://indianmasterminds.com/news/manipur-government-transfers-9-ias-officers-finance-home-tourism-phe-225866/
+#SRC b | Manipur government reshuffles nine IAS officers (2026) | Northeast Now | https://nenow.in/north-east-news/manipur/manipur-government-reshuffles-nine-ias-officers-with-immediate-effect.html
+#SRC c | Several officers transferred in Manipur (Feb 2025) | eGov (Elets) | https://egov.eletsonline.com/2025/02/several-officers-transferred-in-manipur-naorem-praveen-assigned-additional-charge-as-secretary-of-schools-education/
+N. Ashok Kumar | | Commissioner-cum-Secretary, Finance and Home; Commissioner to the Chief Minister; Resident Commissioner, Manipur Bhawan | 2026 | a,b | X
+W. Malemnganba Chenglei | | Secretary, Water Resources; Special Secretary, Finance | 2026 | b | S
+Hungyo Worshang | | Secretary, Public Health Engineering; Commissioner, Excise | 2026 | b | S
+Mohan Lal Meena | | Secretary, Commission of Inquiry and Lok Ayukta; additional charge Commissioner, Public Works | 2026 | b | S
+Anurag Bajpai | IFS | PCCF and Additional Chief Secretary, Textiles, Commerce and Industries; Tribal Affairs and Hills | 2025-02 | c | S

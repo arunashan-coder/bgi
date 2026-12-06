@@ -1,0 +1,30 @@
+#URL https://en.wikipedia.org/wiki/Bhajan_Lal_Sharma_ministry
+#T Bhajan Lal Sharma ministry
+#PUB Wikipedia
+#VS S
+#ASOF Wiki copy retrieved 2026-11-30; ranks below Deputy CM not given
+#PARTYNOTE Ranks below Deputy CM are not stated on the source page, so they are shown as "Minister". Some portfolios appear under two names; verify against the Rajasthan cabinet secretariat order.
+Bhajan Lal Sharma | BJP | CM | General Administration, Home, Excise, Personnel, Anti Corruption Bureau, Planning, Information and Public Relations
+Diya Kumari | BJP | DyCM | Finance, Tourism, Women and Child Development, Art and Culture, Public Works
+Prem Chand Bairwa | BJP | DyCM | Higher Education, Road Transport and Highways, Technical Education, Ayurveda
+Kirodi Lal Meena | BJP | Minister | Agriculture, Rural Development, Disaster Management, Public Grievance Redressal
+Gajendra Singh Khimsar | BJP | Minister | Medical and Health
+Rajyavardhan Singh Rathore | BJP | Minister | Industry and Commerce, IT and Communication, Youth Affairs and Sports, Skill and Entrepreneurship, Sainik Welfare
+Babulal Kharadi | BJP | Minister | Tribal Area Development, Home Guards
+Jogaram Patel | BJP | Minister | Parliamentary Affairs, Law and Legal Affairs
+Suresh Singh Rawat | BJP | Minister | Water Resources
+Madan Dilawar | BJP | Minister | School Education, Panchayati Raj, Sanskrit Education
+Avinash Gehlot | BJP | Minister | Social Justice and Empowerment
+Joraram Kumawat | BJP | Minister | Animal Husbandry and Dairy, Gopalan, Devasthan
+Hemant Meena | BJP | Minister | Revenue, Colonisation
+Sumit Godara | BJP | Minister | Food and Civil Supplies, Consumer Affairs
+Kanhaiya Lal Choudhary | BJP | Minister | Public Health Engineering, Ground Water
+Sanjay Sharma | BJP | Minister | Forest, Environment and Climate Change, Science and Technology
+Gautam Kumar | BJP | Minister | Co-operation, Civil Aviation
+Jhabar Singh Kharra | BJP | Minister | Urban Development, Local Self Government
+Heeralal Nagar | BJP | Minister | Energy
+Otaram Dewasi | BJP | Minister | Panchayati Raj and Rural Development, Disaster Management
+Manju Baghmar | BJP | Minister | Public Works, Women and Child Development
+Vijay Singh Chaudhary | BJP | Minister | Revenue, Colonisation, Sainik Kalyan
+KK Vishnoi | BJP | Minister | Industry and Commerce, Youth Affairs and Sports, Skill and Entrepreneurship
+Jawahar Singh Bedham | BJP | Minister | Home, Gopalan, Animal Husbandry and Dairy, Fisheries

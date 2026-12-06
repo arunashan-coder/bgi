@@ -1,0 +1,14 @@
+#SRC a | Kerala reshuffles 35 IAS officers, Jyothilal gets Home (2 Nov 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/11/kerala-ias-reshuffle-35-officers/
+#SRC b | Keralam effects major IAS reshuffle; new faces in Home, Finance, Power, Health (2 Nov 2026) | The South First | https://thesouthfirst.com/keralam/keralam-effects-major-ias-reshuffle-new-faces-in-home-finance-power-health/
+#SRC c | Major IAS reshuffle in Keralam (2 Nov 2026) | Onmanorama | https://www.onmanorama.com/news/kerala/2026/11/02/ias-officers-reshuffle-kerala.html
+#SRC d | Major bureaucratic reshuffle in Kerala (23 May 2026) | Kerala Kaumudi | https://keralakaumudi.com/en/kerala/general/major-bureaucratic-reshuffle-in-kerala-six-district-collectors-transferred-key-ias-postings-announced-1752176-amp
+#SRC e | Kerala: 47 IAS officers reshuffle by the UDF govt (9 Jun 2026) | Indian Mandarins | https://www.indianmandarins.com/news/kerala-47-ias-officers-reshuffle-by-the-udf-govt/32691
+K.R. Jyothilal | 1993 | Additional Chief Secretary, Home and Vigilance; additional charge Water Resources, Housing, Coir | 2026-11-02 | a,b | X
+Minhaj Alam | | Additional Chief Secretary, Finance; also Taxes, Rebuild Kerala Initiative, Chairman, Kerala Financial Corporation | 2026-11-02 | a,b | X
+Rathan U. Kelkar | | Principal Secretary to the Chief Minister (formerly Chief Electoral Officer) | 2026-05-23 | d | S
+M. Beena | | Principal Secretary, Industries; additional charge External Co-operation | 2026-11-02 | a,b | X
+Mohammed Hanish A.P.M. | | Additional Chief Secretary, Health and Family Welfare (moved from Industries) | 2026-11-02 | c | S
+Anupama T.V. | | Secretary, Finance (Expenditure); additional charge Environment | 2026-11-02 | a | S
+Patil Ajit Bhagwatrao | | Secretary, Finance (Resources) | 2026-05-23 | d | S
+Raju Narayanaswamy | 1991 | Principal Secretary, Sainik Welfare | 2026-06-09 | e | S
+Tinku Biswal | 1997 | Principal Secretary, Local Self Government; Director General, Institute of Management in Government | 2026-06-09 | e | S

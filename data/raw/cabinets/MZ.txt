@@ -1,0 +1,17 @@
+#URL https://en.wikipedia.org/wiki/Lalduhoma_ministry
+#T Lalduhoma ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2023-12-08 (wiki copy retrieved 2026-09-04)
+Lalduhoma | ZPM | CM | Finance, Planning, Vigilance, General Administration, Political and Cabinet, Law and Judicial, all unassigned
+K Sapdanga | ZPM | Cabinet | Home, Urban Development and Poverty Alleviation, Personnel, Disaster Management
+Vanlalhlana | ZPM | Cabinet | Public Works, Transport, Parliamentary Affairs
+C. Lalsawivunga | ZPM | Cabinet | Local Administration, District Council and Minority Affairs, Art and Culture, Animal Husbandry
+Lalthansanga | ZPM | Cabinet | Environment, Forests and Climate Change, Sericulture, Fisheries, Land Resources
+Vanlalthlana | ZPM | Cabinet | School, Higher and Technical Education, Taxation, Information and Public Relations, ICT
+P. C. Vanlalruata | ZPM | Cabinet | Agriculture, Irrigation and Water Resources, Co-operation
+Lalrinpuii | ZPM | Cabinet | Health and Family Welfare, Social Welfare and Tribal Affairs, Women and Child Development, Tourism
+F. Rodingliana | ZPM | MoS | Power and Electricity, Commerce and Industries, Printing and Stationery
+B. Lalchhanzova | ZPM | MoS | Food and Civil Supplies, Land Revenue and Settlement
+Lalnilawma | ZPM | MoS | Rural Development, Horticulture, Public Health Engineering
+Lalnghinglova Hmar | ZPM | MoS | Labour, Skill Development and Entrepreneurship, Sports and Youth Services, Excise and Narcotics

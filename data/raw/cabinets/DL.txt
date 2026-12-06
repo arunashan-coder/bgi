@@ -1,0 +1,12 @@
+#URL https://en.wikipedia.org/wiki/Rekha_Gupta_ministry
+#T Rekha Gupta ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2025-02-20 (wiki copy retrieved 2026-10-19)
+Rekha Gupta | BJP | CM | General Administration, Finance, Planning, Revenue, Women and Child Development, Land and Building, Services, Information, Vigilance, Administrative Reforms, all unallocated
+Parvesh Verma | BJP | Cabinet | Public Works, Legislative Affairs, Irrigation and Flood Control, Water
+Ashish Sood | BJP | Cabinet | Home, Power, Education, Higher Education, Training and Technical Education
+Manjinder Singh Sirsa | BJP | Cabinet | Food and Supplies, Forest and Environment, Industries
+Ravinder Indraj Singh | BJP | Cabinet | Social Welfare, SC and ST Welfare, Co-operative, Elections
+Kapil Mishra | BJP | Cabinet | Law and Justice, Labour, Employment, Development, Art and Culture, Language, Tourism
+Pankaj Kumar Singh | BJP | Cabinet | Health and Family Welfare, Transport, IT

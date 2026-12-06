@@ -1,0 +1,17 @@
+#URL https://en.wikipedia.org/wiki/Second_Pushkar_Singh_Dhami_ministry
+#T Second Pushkar Singh Dhami ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2026-03-20
+Pushkar Singh Dhami | BJP | CM | Finance, Personnel, Home, Planning, Revenue, Industries, Energy, Information, Labour, Drinking Water, Disaster Management, Excise, Civil Aviation
+Satpal Maharaj | BJP | Cabinet | Public Works, Panchayati Raj, Irrigation, Tourism, Religious Affairs and Culture
+Ganesh Joshi | BJP | Cabinet | Agriculture, Rural Development
+Dhan Singh Rawat | BJP | Cabinet | School and Higher Education, Co-operation, Health and Medical Education
+Subodh Uniyal | BJP | Cabinet | Forest, Parliamentary Affairs, Election, Technical Education
+Rekha Arya | BJP | Cabinet | Women and Child Development, Food and Civil Supplies, Sports and Youth Affairs
+Saurabh Bahuguna | BJP | Cabinet | Animal Husbandry, Dairying and Fisheries, Sugarcane, Protocol, Skill Development
+Madan Kaushik | BJP | Cabinet | Disaster Management and Rehabilitation, Ayush, Census
+Bharat Singh Chaudhary | BJP | Cabinet | Rural Development, MSME, Khadi and Village Industries
+Pradip Batra | BJP | Cabinet | Transport, IT and Good Governance, Science and Technology
+Khajan Dass | BJP | Cabinet | Social Welfare, Minority Welfare, Student Welfare
+Ram Singh Kaira | BJP | Cabinet | Urban Development, Environment and Climate Change

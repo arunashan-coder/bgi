@@ -1,0 +1,21 @@
+#URL https://en.wikipedia.org/wiki/Bhagwant_Mann_ministry
+#T Bhagwant Mann ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2026-01-17
+Bhagwant Mann | AAP | CM | Home and Justice, Civil Aviation, General Administration, Personnel, Vigilance, Sports and Youth Services
+Harpal Singh Cheema | AAP | Cabinet | Finance, Excise and Taxation, Planning, Programme Implementation
+Aman Arora | AAP | Cabinet | Employment Generation and Training, Governance Reforms, New and Renewable Energy, Printing and Stationery
+Baljit Kaur | AAP | Cabinet | Social Justice and Minorities, Women and Child Development
+Balbir Singh | AAP | Cabinet | Elections, Health and Family Welfare, Medical Education and Research
+Lal Chand Kataruchakk | AAP | Cabinet | Food and Civil Supplies, Forests and Wildlife
+Laljit Singh Bhullar | AAP | Cabinet | Jails, Transport
+Harjot Singh Bains | AAP | Cabinet | School, Higher and Technical Education, Languages, Information and Public Relations
+Harbhajan Singh ETO | AAP | Cabinet | Power, Public Works
+Gurmeet Singh Khudian | AAP | Cabinet | Agriculture, Animal Husbandry, Food Processing
+Mohinder Bhagat | AAP | Cabinet | Defence Services Welfare, Freedom Fighters, Horticulture
+Tarunpreet Singh Sond | AAP | Cabinet | Hospitality, Labour, Rural Development and Panchayats, Tourism and Culture
+Ravjot Singh | AAP | Cabinet | Local Government, Parliamentary Affairs
+Barinder Kumar Goyal | AAP | Cabinet | Soil and Water Conservation, Mines and Geology, Water Resources
+Hardeep Singh Mundian | AAP | Cabinet | Housing and Urban Development, Revenue and Disaster Management, Water Supply and Sanitation
+Sanjeev Arora | AAP | Cabinet | Investment Promotion, Industries and Commerce, NRI Affairs

@@ -1,0 +1,41 @@
+#URL https://www.jaanojunction.com/politics-law/bihar-cabinet-portfolio-allocation-who-gets-what-in-samrat-choudharys-government-heres-the-full-list
+#T Bihar cabinet portfolio allocation: Samrat Choudhary government, full list
+#PUB Jaano Junction
+#VS S
+#ASOF 2026-05-07
+#PARTYNOTE Party not stated in the source; the council is an NDA coalition (BJP, JD(U), LJP(RV), HAM, RLM). Some portfolio labels (for example "Income Tax", "Food and Culture") look garbled in the source and need checking against the Cabinet Secretariat notification.
+Samrat Choudhary | BJP | CM | General Administration, Home, Cabinet Secretariat, Vigilance, Election, Civil Aviation, all unallocated
+Vijay Kumar Chaudhary | JD(U) | DyCM | Water Resources, Parliamentary Affairs
+Bijendra Prasad Yadav | JD(U) | DyCM | Finance, Commercial Taxes
+Shravan Kumar | | Minister | Rural Development, Information and Public Relations
+Vijay Kumar Sinha | BJP | Minister | Agriculture
+Dilip Kumar Jaiswal | | Minister | Revenue and Land Reforms
+Nishant Kumar | JD(U) | Minister | Health
+Leshi Singh | | Minister | Building Construction
+Ram Kripal Yadav | | Minister | Co-operation
+Neeloo Mishra | | Minister | Urban Development and Housing, IT
+Damodar Rawat | | Minister | Transport
+Sanjay Singh Tiger | | Minister | Higher Education, Law
+Ashok Chaudhary | | Minister | Food and Consumer Protection
+Bhagwan Singh Kushwaha | | Minister | Planning and Development
+Arun Shankar Prasad | | Minister | Labour, Employment and Skill Development
+Madan Sahni | | Minister | Prohibition, Excise and Registration
+Santosh Kumar Suman | | Minister | Minor Water Resources
+Ramdeo Prasad Nishad | | Minister | SC and EBC Welfare
+Pallavi Saha | | Minister | Portfolio label unclear in source
+Kumar Dhirendra | | Minister | Road Construction
+Sheela Kumari | | Minister | Science, Technology and Technical Education
+Kedar Prasad Gupta | | Minister | Tourism
+Lakhendra Kumar Srivastava | | Minister | SC and ST Welfare
+Sunil Kumar | | Minister | Rural Works
+Shreyasi Singh | | Minister | Industries, Sports
+Mohd Zama Khan | | Minister | Minority Welfare
+Nand Kishor Ram | | Minister | Dairy, Fisheries and Animal Husbandry
+Shailesh Kumar (Bulo Mandal) | | Minister | Energy
+Pramod Kumar | | Minister | Art and Culture (label unclear in source)
+Shweta Gupta | | Minister | Social Welfare
+Mithilesh Tiwari | | Minister | Education
+Ram Chandra Prasad | | Minister | Environment, Forest and Climate Change
+Sanjay Kumar Singh | | Minister | Public Health Engineering
+Sanjay Kumar | | Minister | Sugarcane Industries
+Deepak Prakash | | Minister | Panchayati Raj

@@ -1,0 +1,484 @@
+[
+ {
+  "name": "Rajnath Singh",
+  "rank": "C",
+  "portfolios": "Defence",
+  "id": "UM01"
+ },
+ {
+  "name": "Amit Shah",
+  "rank": "C",
+  "portfolios": "Home Affairs; Cooperation",
+  "id": "UM02"
+ },
+ {
+  "name": "Nitin Gadkari",
+  "rank": "C",
+  "portfolios": "Road Transport and Highways",
+  "id": "UM03"
+ },
+ {
+  "name": "J. P. Nadda",
+  "rank": "C",
+  "portfolios": "Health and Family Welfare; Chemicals and Fertilizers",
+  "id": "UM04"
+ },
+ {
+  "name": "Shivraj Singh Chouhan",
+  "rank": "C",
+  "portfolios": "Agriculture and Farmers Welfare; Rural Development",
+  "id": "UM05"
+ },
+ {
+  "name": "Nirmala Sitharaman",
+  "rank": "C",
+  "portfolios": "Finance; Corporate Affairs",
+  "id": "UM06"
+ },
+ {
+  "name": "S. Jaishankar",
+  "rank": "C",
+  "portfolios": "External Affairs",
+  "id": "UM07"
+ },
+ {
+  "name": "Manohar Lal",
+  "rank": "C",
+  "portfolios": "Housing and Urban Affairs; Power",
+  "id": "UM08"
+ },
+ {
+  "name": "H. D. Kumaraswamy",
+  "rank": "C",
+  "portfolios": "Heavy Industries; Steel",
+  "id": "UM09"
+ },
+ {
+  "name": "Piyush Goyal",
+  "rank": "C",
+  "portfolios": "Commerce and Industry",
+  "id": "UM10"
+ },
+ {
+  "name": "Dharmendra Pradhan",
+  "rank": "C",
+  "portfolios": "Education",
+  "status": "resigned",
+  "left_on": "2026-07-25",
+  "sources": [
+   "S02",
+   "S42"
+  ],
+  "id": "UM11"
+ },
+ {
+  "name": "Jitan Ram Manjhi",
+  "rank": "C",
+  "portfolios": "Micro, Small and Medium Enterprises",
+  "id": "UM12"
+ },
+ {
+  "name": "Lalan Singh (Rajiv Ranjan Singh)",
+  "rank": "C",
+  "portfolios": "Panchayati Raj; Fisheries, Animal Husbandry and Dairying",
+  "id": "UM13"
+ },
+ {
+  "name": "Sarbananda Sonowal",
+  "rank": "C",
+  "portfolios": "Ports, Shipping and Waterways",
+  "id": "UM14"
+ },
+ {
+  "name": "Virendra Kumar",
+  "rank": "C",
+  "portfolios": "Social Justice and Empowerment",
+  "id": "UM15"
+ },
+ {
+  "name": "K. Rammohan Naidu",
+  "rank": "C",
+  "portfolios": "Civil Aviation",
+  "id": "UM16"
+ },
+ {
+  "name": "Pralhad Joshi",
+  "rank": "C",
+  "portfolios": "Consumer Affairs, Food and Public Distribution; New and Renewable Energy; Education (additional charge from 25 Jul 2026)",
+  "status": null,
+  "left_on": null,
+  "sources": [
+   "S01",
+   "S02"
+  ],
+  "id": "UM17"
+ },
+ {
+  "name": "Jual Oram",
+  "rank": "C",
+  "portfolios": "Tribal Affairs",
+  "id": "UM18"
+ },
+ {
+  "name": "Giriraj Singh",
+  "rank": "C",
+  "portfolios": "Textiles",
+  "id": "UM19"
+ },
+ {
+  "name": "Ashwini Vaishnaw",
+  "rank": "C",
+  "portfolios": "Railways; Information and Broadcasting; Electronics and IT",
+  "id": "UM20"
+ },
+ {
+  "name": "Jyotiraditya Scindia",
+  "rank": "C",
+  "portfolios": "Communications; Development of North Eastern Region",
+  "id": "UM21"
+ },
+ {
+  "name": "Bhupender Yadav",
+  "rank": "C",
+  "portfolios": "Environment, Forest and Climate Change",
+  "id": "UM22"
+ },
+ {
+  "name": "Gajendra Singh Shekhawat",
+  "rank": "C",
+  "portfolios": "Culture; Tourism",
+  "id": "UM23"
+ },
+ {
+  "name": "Annpurna Devi",
+  "rank": "C",
+  "portfolios": "Women and Child Development",
+  "id": "UM24"
+ },
+ {
+  "name": "Kiren Rijiju",
+  "rank": "C",
+  "portfolios": "Parliamentary Affairs; Minority Affairs",
+  "id": "UM25"
+ },
+ {
+  "name": "Hardeep Singh Puri",
+  "rank": "C",
+  "portfolios": "Petroleum and Natural Gas",
+  "status": null,
+  "left_on": null,
+  "sources": [
+   "S01",
+   "S03"
+  ],
+  "note": "Rajya Sabha term ended November 2026 without renomination; continues as minister (constitutional six-month window applies).",
+  "id": "UM26"
+ },
+ {
+  "name": "Mansukh Mandaviya",
+  "rank": "C",
+  "portfolios": "Labour and Employment; Youth Affairs and Sports",
+  "id": "UM27"
+ },
+ {
+  "name": "G. Kishan Reddy",
+  "rank": "C",
+  "portfolios": "Coal; Mines",
+  "id": "UM28"
+ },
+ {
+  "name": "Chirag Paswan",
+  "rank": "C",
+  "portfolios": "Food Processing Industries",
+  "id": "UM29"
+ },
+ {
+  "name": "C. R. Patil",
+  "rank": "C",
+  "portfolios": "Jal Shakti",
+  "id": "UM30"
+ },
+ {
+  "name": "Rao Inderjit Singh",
+  "rank": "I",
+  "portfolios": "Statistics and Programme Implementation (IC); Planning (IC); MoS Culture",
+  "id": "UM31"
+ },
+ {
+  "name": "Jitendra Singh",
+  "rank": "I",
+  "portfolios": "Science and Technology (IC); Earth Sciences (IC); MoS PMO, Personnel, Atomic Energy, Space",
+  "id": "UM32"
+ },
+ {
+  "name": "Arjun Ram Meghwal",
+  "rank": "I",
+  "portfolios": "Law and Justice (IC); MoS Parliamentary Affairs",
+  "id": "UM33"
+ },
+ {
+  "name": "Prataprao Jadhav",
+  "rank": "I",
+  "portfolios": "Ayush (IC); MoS Health and Family Welfare",
+  "id": "UM34"
+ },
+ {
+  "name": "Jayant Chaudhary",
+  "rank": "I",
+  "portfolios": "Skill Development and Entrepreneurship (IC); MoS Education",
+  "id": "UM35"
+ },
+ {
+  "name": "Jitin Prasada",
+  "rank": "M",
+  "portfolios": "Commerce and Industry; Electronics and IT",
+  "id": "UM36"
+ },
+ {
+  "name": "Shripad Naik",
+  "rank": "M",
+  "portfolios": "Power; New and Renewable Energy",
+  "id": "UM37"
+ },
+ {
+  "name": "Pankaj Chaudhary",
+  "rank": "M",
+  "portfolios": "Finance",
+  "status": null,
+  "left_on": null,
+  "sources": [
+   "S01",
+   "S03"
+  ],
+  "note": "Also appointed BJP Uttar Pradesh president; continues as minister.",
+  "id": "UM38"
+ },
+ {
+  "name": "Krishan Pal",
+  "rank": "M",
+  "portfolios": "Cooperation",
+  "id": "UM39"
+ },
+ {
+  "name": "Ramdas Athawale",
+  "rank": "M",
+  "portfolios": "Social Justice and Empowerment",
+  "id": "UM40"
+ },
+ {
+  "name": "Ram Nath Thakur",
+  "rank": "M",
+  "portfolios": "Agriculture and Farmers Welfare",
+  "id": "UM41"
+ },
+ {
+  "name": "Nityanand Rai",
+  "rank": "M",
+  "portfolios": "Home Affairs",
+  "id": "UM42"
+ },
+ {
+  "name": "Anupriya Patel",
+  "rank": "M",
+  "portfolios": "Health and Family Welfare; Chemicals and Fertilizers",
+  "id": "UM43"
+ },
+ {
+  "name": "V. Somanna",
+  "rank": "M",
+  "portfolios": "Jal Shakti; Railways",
+  "id": "UM44"
+ },
+ {
+  "name": "Chandra Sekhar Pemmasani",
+  "rank": "M",
+  "portfolios": "Rural Development; Communications",
+  "id": "UM45"
+ },
+ {
+  "name": "S. P. Singh Baghel",
+  "rank": "M",
+  "portfolios": "Fisheries, Animal Husbandry and Dairying; Panchayati Raj",
+  "id": "UM46"
+ },
+ {
+  "name": "Shobha Karandlaje",
+  "rank": "M",
+  "portfolios": "MSME; Labour and Employment",
+  "id": "UM47"
+ },
+ {
+  "name": "Kirti Vardhan Singh",
+  "rank": "M",
+  "portfolios": "Environment, Forest and Climate Change; External Affairs",
+  "id": "UM48"
+ },
+ {
+  "name": "B. L. Verma",
+  "rank": "M",
+  "portfolios": "Consumer Affairs, Food and Public Distribution; Social Justice and Empowerment",
+  "status": null,
+  "left_on": null,
+  "sources": [
+   "S01",
+   "S03"
+  ],
+  "note": "Rajya Sabha term ended November 2026 without renomination.",
+  "id": "UM49"
+ },
+ {
+  "name": "Shantanu Thakur",
+  "rank": "M",
+  "portfolios": "Ports, Shipping and Waterways",
+  "id": "UM50"
+ },
+ {
+  "name": "Suresh Gopi",
+  "rank": "M",
+  "portfolios": "Petroleum and Natural Gas; Tourism",
+  "id": "UM51"
+ },
+ {
+  "name": "L. Murugan",
+  "rank": "M",
+  "portfolios": "Information and Broadcasting; Parliamentary Affairs",
+  "status": "resigned",
+  "left_on": "2026-10-13",
+  "sources": [
+   "S03",
+   "S04"
+  ],
+  "id": "UM52"
+ },
+ {
+  "name": "Ajay Tamta",
+  "rank": "M",
+  "portfolios": "Road Transport and Highways",
+  "id": "UM53"
+ },
+ {
+  "name": "Bandi Sanjay Kumar",
+  "rank": "M",
+  "portfolios": "Home Affairs",
+  "id": "UM54"
+ },
+ {
+  "name": "Kamlesh Paswan",
+  "rank": "M",
+  "portfolios": "Rural Development",
+  "id": "UM55"
+ },
+ {
+  "name": "Bhagirath Choudhary",
+  "rank": "M",
+  "portfolios": "Agriculture and Farmers Welfare",
+  "id": "UM56"
+ },
+ {
+  "name": "Satish Chandra Dubey",
+  "rank": "M",
+  "portfolios": "Coal; Mines",
+  "id": "UM57"
+ },
+ {
+  "name": "Sanjay Seth",
+  "rank": "M",
+  "portfolios": "Defence",
+  "id": "UM58"
+ },
+ {
+  "name": "Ravneet Singh Bittu",
+  "rank": "M",
+  "portfolios": "Food Processing Industries; Railways",
+  "status": "resigned",
+  "left_on": "2026-07",
+  "sources": [
+   "S03"
+  ],
+  "id": "UM59"
+ },
+ {
+  "name": "Durgadas Uikey",
+  "rank": "M",
+  "portfolios": "Tribal Affairs",
+  "id": "UM60"
+ },
+ {
+  "name": "Raksha Nikhil Khadse",
+  "rank": "M",
+  "portfolios": "Youth Affairs and Sports",
+  "id": "UM61"
+ },
+ {
+  "name": "Sukanta Majumdar",
+  "rank": "M",
+  "portfolios": "Education; Development of North Eastern Region",
+  "id": "UM62"
+ },
+ {
+  "name": "Savitri Thakur",
+  "rank": "M",
+  "portfolios": "Women and Child Development",
+  "id": "UM63"
+ },
+ {
+  "name": "Tokhan Sahu",
+  "rank": "M",
+  "portfolios": "Housing and Urban Affairs",
+  "id": "UM64"
+ },
+ {
+  "name": "Raj Bhushan Choudhary",
+  "rank": "M",
+  "portfolios": "Jal Shakti",
+  "id": "UM65"
+ },
+ {
+  "name": "Bhupathiraju Srinivasa Varma",
+  "rank": "M",
+  "portfolios": "Heavy Industries; Steel",
+  "id": "UM66"
+ },
+ {
+  "name": "Harsh Malhotra",
+  "rank": "M",
+  "portfolios": "Corporate Affairs; Road Transport and Highways",
+  "status": null,
+  "left_on": null,
+  "sources": [
+   "S01",
+   "S03"
+  ],
+  "note": "Also appointed BJP Delhi president; continues as minister.",
+  "id": "UM67"
+ },
+ {
+  "name": "Nimuben Bambhaniya",
+  "rank": "M",
+  "portfolios": "Consumer Affairs, Food and Public Distribution",
+  "id": "UM68"
+ },
+ {
+  "name": "Murlidhar Mohol",
+  "rank": "M",
+  "portfolios": "Cooperation; Civil Aviation",
+  "id": "UM69"
+ },
+ {
+  "name": "George Kurian",
+  "rank": "M",
+  "portfolios": "Minority Affairs; Fisheries, Animal Husbandry and Dairying",
+  "status": "resigned",
+  "left_on": "2026-06",
+  "sources": [
+   "S03"
+  ],
+  "id": "UM70"
+ },
+ {
+  "name": "Pabitra Margherita",
+  "rank": "M",
+  "portfolios": "External Affairs; Textiles",
+  "id": "UM71"
+ }
+]

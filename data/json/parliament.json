@@ -1,0 +1,56 @@
+{
+ "ls": {
+  "sanctioned": 543,
+  "effective": 538,
+  "asOf": "2026-11-29",
+  "src": [
+   "S33"
+  ],
+  "vs": "S",
+  "note": "Effective strength reported as 540 (three vacancies) in June 2026 and 538 by late November 2026."
+ },
+ "rs": {
+  "sanctioned": 245,
+  "effective": 244,
+  "asOf": "2026-11-29",
+  "src": [
+   "S33"
+  ],
+  "vs": "S"
+ },
+ "blocs": [
+  {
+   "house": "Rajya Sabha",
+   "bloc": "NDA",
+   "seats": 152,
+   "asOf": "2026-06-18",
+   "src": [
+    "S34"
+   ],
+   "vs": "S",
+   "note": "After June 2026 biennial polls; seven AAP MPs merged with BJP earlier in 2026. November 2026 UP polls may have changed this."
+  },
+  {
+   "house": "Lok Sabha",
+   "bloc": "NDA",
+   "seats": 293,
+   "asOf": "2026-06",
+   "src": [
+    "S33"
+   ],
+   "vs": "C",
+   "note": "Reports vary between 293 and 313 depending on whether a breakaway group of TMC MPs is counted. Not reconciled."
+  }
+ ],
+ "pending": [
+  {
+   "t": "Constitution (132nd Amendment) Bill, 2026 with Delimitation (Second) Bill and UT Laws (Amendment) Second Bill: Lok Sabha ceiling to 850, assembly ceiling to 650, 33% reservation for women after the next delimitation",
+   "status": "Passed Lok Sabha 1 Dec (363 to 166) and Rajya Sabha 3 Dec (177 to 65); awaits ratification by at least half the state legislatures, then Presidential assent",
+   "asOf": "2026-12-03",
+   "src": [
+    "S58"
+   ],
+   "vs": "S"
+  }
+ ]
+}

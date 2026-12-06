@@ -1,0 +1,11 @@
+#SRC a | Around two dozen IAS officers transferred in Jharkhand (Aug 2024) | ThePrint (PTI) | https://theprint.in/india/around-two-dozen-ias-officers-transferred-in-major-bureaucratic-reshuffle-in-jharkhand/2218742
+#SRC b | 24 IAS transferred in Jharkhand; Amitabh Kaushal made Secretary IT (Aug 2024) | eGov (Elets) | https://egov.eletsonline.com/2024/08/24-ias-transferred-in-jharkhand-amitabh-kaushal-made-secretary-it-and-e-governance-department/
+#SRC c | Jharkhand: many IAS officers transferred; Rahul Sharma Principal Secretary to Governor | Indian Masterminds | https://indianmasterminds.com/movements/ias/jharkhand-many-ias-officers-transferred-ias-rahul-sinha-appointed-as-dc-and-ias-shashi-ranjan-as-municipal-commissioner-of-ranchi
+#SRC d | Jharkhand transfers 36 IAS officers; Chhavi Ranjan gets Sports (May 2026) | eGov (Elets) | https://egov.eletsonline.com/2026/05/jharkhand-transfers-36-ias-officers-in-major-bureaucratic-reshuffle-chhavi-ranjan-gets-sports-department/
+#PENDING A 36-officer reshuffle on 23 May 2026 is reported but its full list was not retrieved; postings below dated 2024 may have changed.
+Mast Ram Meena | 1996 | Principal Secretary, Planning and Development; additional charge Drinking Water and Sanitation | 2024-08 | a | S
+Sunil Kumar | | Principal Secretary, Road Construction; additional charge Urban Development and Housing; MD, JUIDCO and Greater Ranchi Development Agency | 2024-08 | a | S
+Jitendra Kumar Singh | | Secretary, Mines and Geology; additional charge Industries | 2024-08 | a,b | X
+Nitin Madan Kulkarni | 1995 | Chairman, State Finance Commission | date not stated | c | S
+Rahul Sharma | 1998 | Principal Secretary to the Governor | date not stated | c | S
+Chhavi Ranjan | | Sports Department | 2026-05 | d | S

@@ -1,0 +1,13 @@
+#SRC a | Chhattisgarh promotes four IAS officers to ACS and Principal Secretary ranks (19 Nov 2026) | eGov (Elets) | https://egov.eletsonline.com/?p=108426
+#SRC b | Chhattisgarh promotes senior IAS officers to higher ranks (20 Nov 2026) | The Hans India | https://www.thehansindia.com/amp/news/national/chhattisgarh-promotes-senior-ias-officers-to-higher-ranks-1143900
+#SRC c | Chhattisgarh govt transfers 42 officers (6 May 2026) | Lokmat Times (IANS) | https://www.lokmattimes.com/national/chhattisgarh-govt-announces-major-administrative-reshuffle-transfers-42-officers/amp/
+#SRC d | 14 IAS transferred in Chhattisgarh; Dr. Rohit Yadav appointed Secretary Energy (Oct 2025) | eGov (Elets) | https://egov.eletsonline.com/2025/10/14-ias-transferred-in-chhattisgarh-dr-rohit-yadav-appointed-secretary-energy/
+#SRC e | Chhattisgarh orders 14 IAS officers new assignments after Vikas Sheel became Chief Secretary | India CSR | https://indiacsr.in/?p=175073
+Subodh Kumar Singh | 1997 | Additional Chief Secretary to the Chief Minister; ACS, Energy; Chairman, Chhattisgarh State Power Companies; Principal Resident Commissioner, New Delhi | 2026-11-19 | a,b,c | X
+Niharika Barik | 1997 | Additional Chief Secretary, Home and Jails | 2026-11-19 | a,b | X
+Mukesh Bansal | 2005 | Secretary to the Chief Minister; Secretary, Finance (additional charge); Aviation | 2025-10 | d | S
+Rohit Yadav | 2002 | Secretary, Public Relations (earlier also Energy); promoted to Principal Secretary grade Nov 2026 | 2025-10 | d,a | S
+Rajesh Singh Rana | | Secretary, Village Industries | 2026-05-06 | c | S
+Prabhat Malik | | Joint Secretary to the Chief Minister | 2026-05-06 | c | S
+S. Jayavardhan | | Director, Treasury and Accounts | 2026-05-06 | c | S
+Mahadev Kavre | | Commissioner of Co-operation and Registrar of Co-operative Societies | 2026-05-06 | c | S

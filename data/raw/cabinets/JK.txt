@@ -1,0 +1,14 @@
+#URL https://en.wikipedia.org/wiki/Second_Omar_Abdullah_ministry
+#T Second Omar Abdullah ministry
+#PUB Wikipedia
+#VS S
+#ASOF 2026-10-27
+Omar Abdullah | JKNC | CM | All departments not allotted to another minister
+Surinder Kumar Choudhary | JKNC | DyCM | Public Works, Industries and Commerce, Mining, Labour and Employment, Skill Development
+Sakina Itoo | JKNC | Cabinet | Health and Medical Education, School Education, Higher Education, Social Welfare
+Javid Ahmad Dar | JKNC | Cabinet | Agriculture Production, Rural Development and Panchayati Raj, Co-operation, Elections
+Javed Ahmed Rana | JKNC | Cabinet | Jal Shakti, Forest, Ecology and Environment, Tribal Affairs
+Ali Mohammad Sagar | JKNC | Cabinet | Revenue, Power Development, Law and Justice, Parliamentary Affairs, Disaster Management
+Shamim Firdous | JKNC | Cabinet | Not yet allocated (inducted Oct 2026)
+Saifullah Mir | JKNC | Cabinet | Not yet allocated (inducted Oct 2026)
+Altaf Ahmad Wani | JKNC | Cabinet | Not yet allocated (inducted Oct 2026)
