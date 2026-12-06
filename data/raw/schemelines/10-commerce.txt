@@ -1,0 +1,17 @@
+#DEMAND 10 | Department of Commerce | Trade and exports
+#SRC Notes on Demands for Grants 2026-27, Demand No. 10 | Ministry of Finance (Budget Division) | https://www.indiabudget.gov.in/doc/eb/sbe10.pdf
+#VS P
+#TOTAL 5412.45 | 5300.99 | 6606.02 | 5873.07
+Export Promotion Mission | - | 2250.00 | 2250.00 | 2300.00 | Sub-schemes Niryat Protsahan and Niryat Disha; no separate figures
+National Export Insurance Account | - | - | 1800.00 | 887.30
+Interest Equalisation Scheme | 2482.00 | - | - | - | Ended; replaced by the Export Promotion Mission
+Tea Board | 469.60 | 771.55 | 278.47 | 380.00
+Rubber Board | 348.38 | 360.31 | 350.00 | 367.52
+Coffee Board | 254.47 | 280.00 | 290.00 | 285.60
+Duty Drawback Scheme | 257.81 | 181.90 | 182.29 | 185.54
+Spices Board | 130.00 | 153.81 | 157.00 | 156.89
+MPEDA | 108.85 | 133.00 | 133.00 | 135.66 | Marine Products Export Development Authority
+Assistance to Special Economic Zones | 112.14 | 124.05 | 121.86 | 121.90
+APEDA | 80.00 | 80.00 | 80.00 | 81.60 | Agricultural and Processed Food Products Export Development Authority
+Trade Infrastructure for Export Scheme (TIES) | 51.67 | 50.67 | 50.67 | 51.68
+Centre for WTO Studies (CRIT) | 45.00 | 48.15 | 48.15 | 49.11

@@ -2166,5 +2166,187 @@
   "pub": "Lokmat Times (ANI)",
   "url": "https://www.lokmattimes.com/national/west-bengal-govt-revamp-cmo-with-two-new-ias-officers/",
   "typ": "news"
+ },
+ {
+  "id": "S400",
+  "t": "Notes on Demands for Grants 2026-27, Demand No. 10",
+  "pub": "Ministry of Finance (Budget Division)",
+  "url": "https://www.indiabudget.gov.in/doc/eb/sbe10.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S401",
+  "t": "Notes on Demands for Grants 2026-27, Demand No. 11",
+  "pub": "Ministry of Finance (Budget Division)",
+  "url": "https://www.indiabudget.gov.in/doc/eb/sbe11.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S402",
+  "t": "Notes on Demands for Grants 2026-27, Demand No. 26",
+  "pub": "Ministry of Finance (Budget Division)",
+  "url": "https://www.indiabudget.gov.in/doc/eb/sbe26.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S403",
+  "t": "Notes on Demands for Grants 2026-27, Demand No. 27",
+  "pub": "Ministry of Finance (Budget Division)",
+  "url": "https://www.indiabudget.gov.in/doc/eb/sbe27.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S404",
+  "t": "Notes on Demands for Grants 2026-27, Demand No. 48",
+  "pub": "Ministry of Finance (Budget Division)",
+  "url": "https://www.indiabudget.gov.in/doc/eb/sbe48.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S405",
+  "t": "Notes on Demands for Grants 2026-27, Demand No. 64",
+  "pub": "Ministry of Finance (Budget Division)",
+  "url": "https://www.indiabudget.gov.in/doc/eb/sbe64.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S406",
+  "t": "Notes on Demands for Grants 2026-27, Demand No. 68",
+  "pub": "Ministry of Finance (Budget Division)",
+  "url": "https://www.indiabudget.gov.in/doc/eb/sbe68.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S407",
+  "t": "Notes on Demands for Grants 2026-27, Demand No. 78",
+  "pub": "Ministry of Finance (Budget Division)",
+  "url": "https://www.indiabudget.gov.in/doc/eb/sbe78.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S408",
+  "t": "Notes on Demands for Grants 2026-27, Demand No. 8",
+  "pub": "Ministry of Finance (Budget Division)",
+  "url": "https://www.indiabudget.gov.in/doc/eb/sbe8.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S409",
+  "t": "Demand for Grants 2026-27 Analysis: Railways (4 Feb 2026), Tables 1 and 6",
+  "pub": "PRS Legislative Research",
+  "url": "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Railways.pdf",
+  "typ": "secondary"
+ },
+ {
+  "id": "S410",
+  "t": "Notes on Demands for Grants 2026-27, Demand No. 86",
+  "pub": "Ministry of Finance (Budget Division)",
+  "url": "https://www.indiabudget.gov.in/doc/eb/sbe86.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S411",
+  "t": "Notes on Demands for Grants 2026-27, Demand No. 92",
+  "pub": "Ministry of Finance (Budget Division)",
+  "url": "https://www.indiabudget.gov.in/doc/eb/sbe92.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S412",
+  "t": "Modernisation of ITIs under PM-SETU: scheme-wise BE (1 Apr 2026)",
+  "pub": "PIB, Ministry of Skill Development and Entrepreneurship",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2247753",
+  "typ": "primary"
+ },
+ {
+  "id": "S413",
+  "t": "Five Years of PM GatiShakti: Transforming India's Infrastructure Planning (PIB backgrounder, 12 Oct 2026)",
+  "pub": "PIB, Ministry of Commerce and Industry",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2322164",
+  "typ": "primary"
+ },
+ {
+  "id": "S414",
+  "t": "PM GatiShakti completes five years; NPG evaluated 421 projects worth Rs 20.23 lakh crore in 2026",
+  "pub": "Indian Shipping News",
+  "url": "https://indiashippingnews.com/?p=98611",
+  "typ": "secondary"
+ },
+ {
+  "id": "S415",
+  "t": "Lok Sabha unstarred question 2827 on the PM GatiShakti District Master Plan",
+  "pub": "Ministry of Road Transport and Highways (Lok Sabha)",
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2985826/1/AU2827_6CGBet.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S416",
+  "t": "PM GatiShakti and logistics: three years (Oct 2024)",
+  "pub": "PIB",
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/oct/doc20241012415101.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S417",
+  "t": "MAITRI 2.0 home page",
+  "pub": "Government of Maharashtra (MAITRI cell)",
+  "url": "https://maitri.mahaonline.gov.in/",
+  "typ": "primary"
+ },
+ {
+  "id": "S418",
+  "t": "Nivesh Mitra home page",
+  "pub": "Government of Uttar Pradesh",
+  "url": "https://niveshmitra.up.nic.in/",
+  "typ": "primary"
+ },
+ {
+  "id": "S419",
+  "t": "TG-iPASS home page",
+  "pub": "Government of Telangana, Industries Department",
+  "url": "https://ipass.telangana.gov.in/",
+  "typ": "primary"
+ },
+ {
+  "id": "S420",
+  "t": "Tamil Nadu Single Window Portal",
+  "pub": "Guidance Tamil Nadu",
+  "url": "https://tnswp.com/",
+  "typ": "secondary"
+ },
+ {
+  "id": "S421",
+  "t": "Rajasthan One Stop Shop / single window",
+  "pub": "Government of Rajasthan",
+  "url": "https://rajnivesh.rajasthan.gov.in/",
+  "typ": "primary"
+ },
+ {
+  "id": "S422",
+  "t": "Invest Odisha and GO-SWIFT",
+  "pub": "IPICOL, Government of Odisha",
+  "url": "https://investodisha.gov.in/",
+  "typ": "primary"
+ },
+ {
+  "id": "S423",
+  "t": "K-SWIFT",
+  "pub": "Government of Kerala (KSIDC)",
+  "url": "https://kswift.kerala.gov.in/",
+  "typ": "primary"
+ },
+ {
+  "id": "S424",
+  "t": "Silpasathi single window",
+  "pub": "Government of West Bengal",
+  "url": "https://silpasathi.wb.gov.in/",
+  "typ": "primary"
+ },
+ {
+  "id": "S425",
+  "t": "Invest Haryana",
+  "pub": "Government of Haryana",
+  "url": "https://investharyana.in/",
+  "typ": "primary"
  }
 ]

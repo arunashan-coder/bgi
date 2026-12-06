@@ -1,0 +1,106 @@
+[
+ {
+  "k": "Launch",
+  "v": "13 October 2021",
+  "asOf": null,
+  "src": [
+   "S413"
+  ],
+  "vs": "P"
+ },
+ {
+  "k": "Coverage",
+  "v": "58 Central Ministries and Departments and all 36 States and UTs",
+  "asOf": "2026-10-12",
+  "src": [
+   "S413"
+  ],
+  "vs": "P"
+ },
+ {
+  "k": "Data layers on the National Master Plan",
+  "v": "23,493",
+  "asOf": "2026-10-12",
+  "src": [
+   "S413"
+  ],
+  "vs": "C",
+  "note": "The PIB backgrounder gives 23,493; the same week's official statement as reported by news outlets gives more than 1,800. The two figures probably count different things; treat with care."
+ },
+ {
+  "k": "Projects evaluated by the Network Planning Group",
+  "v": "396 projects, about Rs 18.66 lakh crore",
+  "asOf": "2026-08-11",
+  "src": [
+   "S413"
+  ],
+  "vs": "P",
+  "note": "NPG reviews logistics and connectivity projects of Rs 500 crore or more"
+ },
+ {
+  "k": "Projects sanctioned after NPG evaluation",
+  "v": "256 sanctioned, 198 under implementation",
+  "asOf": "2026-08-11",
+  "src": [
+   "S413"
+  ],
+  "vs": "P"
+ },
+ {
+  "k": "Projects evaluated in 2026 (reported)",
+  "v": "421 projects, Rs 20.23 lakh crore",
+  "asOf": "2026-10",
+  "src": [
+   "S414"
+  ],
+  "vs": "S"
+ },
+ {
+  "k": "ULIP integration",
+  "v": "46 government systems across 12 Central Ministries through 142 APIs",
+  "asOf": "2026-07",
+  "src": [
+   "S413"
+  ],
+  "vs": "P",
+  "note": "Unified Logistics Interface Platform"
+ },
+ {
+  "k": "Datasets on the PM GatiShakti public platform",
+  "v": "230 approved datasets",
+  "asOf": "2026-10-12",
+  "src": [
+   "S413"
+  ],
+  "vs": "P"
+ },
+ {
+  "k": "Officers trained (GatiShakti Vishwavidyalaya)",
+  "v": "more than 2.4 lakh",
+  "asOf": "2026-07",
+  "src": [
+   "S413"
+  ],
+  "vs": "P"
+ },
+ {
+  "k": "District Master Plan portal",
+  "v": "Trial launch 15 October 2024 in 27 aspirational districts",
+  "asOf": "2024-10-15",
+  "src": [
+   "S415"
+  ],
+  "vs": "P",
+  "note": "Current district coverage not confirmed from a primary source"
+ },
+ {
+  "k": "State Logistics Policies notified",
+  "v": "26 States and UTs",
+  "asOf": "2024-10",
+  "src": [
+   "S416"
+  ],
+  "vs": "O",
+  "note": "Count from Oct 2024; not re-checked"
+ }
+]

@@ -1,0 +1,9 @@
+#DEMAND 64 | Ministry of Labour and Employment | Skilling and labour
+#SRC Notes on Demands for Grants 2026-27, Demand No. 64 | Ministry of Finance (Budget Division) | https://www.indiabudget.gov.in/doc/eb/sbe64.pdf
+#VS P
+#TOTAL 11408.02 | 32646.19 | 12688.05 | 32666.31
+Pradhan Mantri Viksit Bharat Rozgar Yojana | - | - | - | 20082.70 | Replaces the New Employment Generation Scheme (BE 2025-26 20,000; RE 848.16)
+Employees Pension Scheme, 1995 | 10235.00 | 11250.00 | 10500.00 | 11144.00
+PM Shram Yogi Maandhan | 231.50 | 244.02 | 244.02 | 250.00
+National Career Services | 47.43 | 77.00 | 60.00 | 80.00
+Labour and Employment Statistical System | 12.72 | 72.72 | 25.00 | 75.00

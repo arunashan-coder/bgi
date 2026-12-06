@@ -59,15 +59,15 @@ const NAV = [
  ['Overview', [['overview','IO','India Overview'],['map','PM','Political Map'],['ask','AQ','Ask the data']]],
  ['Political', [['states','SE','State Explorer'],['union','UG','Union Government'],['parliament','PA','Parliament'],['ministers','SM','State Ministers'],['org','OC','Organisation Charts'],['mla','ML','MLAs and MLCs',1]]],
  ['Administrative', [['people','BU','Bureaucracy'],['districts','DC','District and Constituency',1]]],
- ['Financial', [['finance','BE','Budget Explorer'],['money','FM','Follow the Money'],['statefin','SF','State Finances']]],
- ['Development', [['schemes','SP','Schemes and Policies'],['projects','PJ','Project Intelligence',1],['tenders','TI','Tenders',1],['vendors','CV','Contracts and Vendors',1],['psu','PS','PSUs and Authorities',1],['audit','AG','Audit and Gaps',1]]],
+ ['Financial', [['finance','BE','Budget Explorer'],['money','FM','Follow the Money'],['statefin','SF','State Finances'],['lines','SL','Scheme Budget Lines']]],
+ ['Development', [['schemes','SP','Schemes and Policies'],['gatishakti','GS','Gati Shakti and Portals'],['projects','PJ','Project Intelligence',1],['tenders','TI','Tenders',1],['vendors','CV','Contracts and Vendors',1],['psu','PS','PSUs and Authorities',1],['audit','AG','Audit and Gaps',1]]],
  ['Opportunity', [['opps','OR','Opportunity Radar'],['crm','CR','My Government CRM'],['watch','WA','Watchlist and Alerts']]],
  ['Data', [['sources','SR','Source Registry'],['quality','DQ','Data Quality Centre'],['roadmap','RM','Build Status'],['settings','ST','Settings and Export']]]
 ];
 const NOTBUILT = {
  mla: ['MLA and MLC directory', 'No member records are loaded. The directory needs around 4,100 MLA records plus MLCs, each reconciled against house strength. Use scripts/ingest_members.py with the official assembly member lists, then rebuild data.'],
  districts: ['District and constituency explorer', 'Needs the official district list, parliamentary and assembly constituency mapping (ECI delimitation order 2008) and district officials. Not collected in Phase 1.'],
- projects: ['Project intelligence', 'Needs project records from official monitoring portals (PM Gati Shakti public data, state project dashboards, PRAGATI disclosures). Not collected; no placeholder projects are shown.'],
+ projects: ['Project intelligence', 'Project-level records are not collected; no placeholder projects are shown. Aggregate PM GatiShakti figures and state single-window portals are on the Gati Shakti and Portals page. Project records need PM GatiShakti public data, state project dashboards and PRAGATI disclosures.'],
  tenders: ['Tender intelligence', 'Needs GeM, CPPP and state e-procurement feeds. A reusable ingestion design is in docs/ARCHITECTURE.md; no tenders were collected, so none are shown.'],
  vendors: ['Contract and vendor intelligence', 'Needs awarded-contract disclosures (CPPP award of contract, GeM orders). Not collected.'],
  psu: ['PSUs and authorities', 'Needs the Department of Public Enterprises survey and state PSU lists. Not collected.'],
@@ -87,7 +87,7 @@ function allRecords() {
     ...B.national.map(r => ({cat: 'National', vs: r.vs})), ...UNION.map(r => ({cat: 'Union ministers', vs: r.vs})),
     ...B.states.map(r => ({cat: 'States and UTs', vs: r.vs})), ...B.officials.map(r => ({cat: 'Officials', vs: r.vs})),
     ...B.schemes.map(r => ({cat: 'Schemes and laws', vs: r.vs})), ...B.state_finance.map(r => ({cat: 'State finance', vs: r.vs})),
-    {cat: 'Union budget', vs: B.union_budget.vs}, ...B.parliament.blocs.map(r => ({cat: 'Parliament', vs: r.vs}))
+    {cat: 'Union budget', vs: B.union_budget.vs}, ...(B.scheme_lines?.demands || []).map(d => ({cat: 'Scheme budget lines', vs: d.vs})), ...(B.gatishakti || []).map(g => ({cat: 'Gati Shakti', vs: g.vs})), ...(B.portals || []).map(p => ({cat: 'Portals', vs: p.vs})), ...B.parliament.blocs.map(r => ({cat: 'Parliament', vs: r.vs}))
   ];
 }
 
@@ -192,6 +192,7 @@ V.state = (id, tab) => {
       ${s.seats ? `<dt>Assembly strength</dt><dd>${s.seats} · majority ${Math.floor(s.seats / 2) + 1}</dd><dt>Last election</dt><dd>${esc(s.last)}</dd><dt>Next due</dt><dd>${esc(s.next)}</dd>` : ''}
       ${CSOF[id] ? `<dt>Chief Secretary</dt><dd>${esc(CSOF[id].name)} <span class="note">${esc(/^Adviser/.test(CSOF[id].post) ? 'Adviser to the Administrator, ' : '')}IAS ${CSOF[id].batch || 'batch n/a'}, since ${esc(CSOF[id].since || 'date n/a')}${CSOF[id].retire ? '; ' + esc(CSOF[id].retire) : ''}</span> ${srcs(CSOF[id].src)}</dd>` : ''}
       ${s.aka ? `<dt>Also known as</dt><dd>${esc(s.aka)}</dd>` : ''}
+      ${(B.portals || []).filter(p => p.gov === id).map(p => `<dt>Investment single window</dt><dd><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.n)}</a> <span class="note">${esc(p.owner)}</span></dd>`).join('')}
       </dl>${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}<p>${vsTag(s.vs)} ${srcs(s.src)}</p></div>
       <div class="card"><h3>Seat distribution at last election</h3>${tally}</div></div>`;
   } else if (tab === 'finance') {
@@ -356,6 +357,39 @@ V.schemes = () => {
   `<div class="row" style="margin-bottom:10px">${kinds.map(k => `<button class="btn sm ${f === k ? 'on' : ''}" data-schf="${esc(k)}">${k === 'all' ? 'All' : esc(k)}</button>`).join('')}</div>` + schemeCards(list);
 };
 
+/* ---------- Phase 3c: scheme budget lines, Gati Shakti, portals ---------- */
+const SL = B.scheme_lines || {demands: [], cols: []};
+const chg = (a, b) => a == null || b == null || a === 0 ? null : (b - a) / a * 100;
+const chgTag = v => v == null ? '<span class="note">n/a</span>' : `<span class="${v < 0 ? 'neg' : 'pos'}">${v > 0 ? '+' : ''}${v.toFixed(0)}%</span>`;
+function lineRows() { const r = []; SL.demands.forEach(d => d.lines.forEach(l => r.push({d, l}))); return r; }
+V.lines = () => {
+  const sec = store.get('slsec', 'all');
+  const secs = ['all', ...new Set(SL.demands.map(d => d.sector))];
+  const ds = SL.demands.filter(d => sec === 'all' || d.sector === sec).slice().sort((a, b) => b.total[3] - a.total[3]);
+  const rows = lineRows();
+  const nLines = rows.length;
+  const up = rows.filter(x => x.l.v[2] != null && x.l.v[3] != null && x.l.v[3] - x.l.v[2] >= 100).map(x => ({...x, g: x.l.v[3] - x.l.v[2]})).sort((a, b) => b.g - a.g).slice(0, 8);
+  const under = rows.filter(x => x.l.v[1] >= 100 && x.l.v[2] != null && x.l.v[2] / x.l.v[1] < 0.6).map(x => ({...x, u: x.l.v[2] / x.l.v[1] * 100})).sort((a, b) => a.u - b.u).slice(0, 8);
+  const q = store.get('slq', '');
+  return head(crumb('<a href="#finance">Budget Explorer</a>', 'Scheme Budget Lines'), `${nLines} scheme lines in ${SL.demands.length} Union demands, ${SL.fy}`, 'Scheme-level figures from the Notes on Demands for Grants 2026-27 (Railways from the PRS analysis). Rs crore. Each demand total is checked against the ministry allocation on the Budget Explorer page. Only the larger and sector-relevant lines are listed, so lines do not add up to the demand total.') +
+  `<div class="grid g2">
+    <div class="card"><h3>Largest increases, BE 2026-27 over RE 2025-26</h3><table class="stack"><tbody>${up.map(x => `<tr><td>${esc(x.l.n)}<div class="note">${esc(x.d.min)}</div></td><td class="n">+${fmt(Math.round(x.g))}</td></tr>`).join('')}</tbody></table></div>
+    <div class="card"><h3>Spent well below budget in 2025-26</h3><p class="note">RE 2025-26 under 60% of BE 2025-26, for lines budgeted at Rs 100 crore or more. A signal of slow uptake or redesign, worth asking about.</p><table class="stack"><tbody>${under.map(x => `<tr><td>${esc(x.l.n)}<div class="note">${esc(x.d.min)}</div></td><td class="n">${x.u.toFixed(0)}% of BE</td></tr>`).join('')}</tbody></table></div>
+  </div>
+  <div class="row" style="margin:12px 0 10px">${secs.map(k => `<button class="btn sm ${sec === k ? 'on' : ''}" data-slsec="${esc(k)}">${k === 'all' ? 'All sectors' : esc(k)}</button>`).join('')}<input class="ctrl" id="slq" style="flex:1;min-width:180px" placeholder="Filter lines, for example PM-SETU, Sagarmala, PLI" value="${esc(q)}"></div>` +
+  ds.map(d => `<div class="card" style="margin-bottom:12px"><div class="row" style="justify-content:space-between"><h3>${esc(d.min)} <span class="note">Demand ${d.no} · ${esc(d.sector)}</span></h3><span>${vsTag(d.vs)} ${srcs(d.src)}</span></div>
+    <div class="tw"><table class="stack sltable"><thead><tr><th>Line</th>${SL.cols.map(c => `<th class="n">${esc(c)}</th>`).join('')}<th class="n">BE vs BE</th><th class="n">BE vs RE</th></tr></thead><tbody>
+    ${d.lines.map(l => `<tr data-f="${esc((l.n + ' ' + (l.note || '') + ' ' + d.min).toLowerCase())}"><td>${esc(l.n)}${l.note ? `<div class="note">${esc(l.note)}</div>` : ''}</td>${l.v.map(v => `<td class="n">${fmt(v)}</td>`).join('')}<td class="n">${chgTag(chg(l.v[1], l.v[3]))}</td><td class="n">${chgTag(chg(l.v[2], l.v[3]))}</td></tr>`).join('')}
+    <tr data-f="${esc(d.min.toLowerCase())} total" style="font-weight:600"><td>${d.no === 85 ? 'Total capital expenditure' : 'Demand total'}${d.totalNote ? `<div class="note">${esc(d.totalNote)}</div>` : ''}</td>${d.total.map(v => `<td class="n">${fmt(v)}</td>`).join('')}<td class="n">${chgTag(chg(d.total[1], d.total[3]))}</td><td class="n">${chgTag(chg(d.total[2], d.total[3]))}</td></tr>
+    </tbody></table></div></div>`).join('');
+};
+V.gatishakti = () => {
+  const G = B.gatishakti || [], P = B.portals || [];
+  return head(crumb('Gati Shakti and Portals'), 'PM GatiShakti and state single windows', 'Aggregate PM GatiShakti figures from official releases, each with its own date, and the state investment single-window portals verified for the priority states. Project-level records are not collected yet.') +
+  `<div class="grid g2"><div class="card"><h3>PM GatiShakti National Master Plan</h3><table class="stack"><tbody>${G.map(g => `<tr><td><b>${esc(g.k)}</b>${g.note ? `<div class="note">${esc(g.note)}</div>` : ''}</td><td>${esc(g.v)}<div class="note">${g.asOf ? 'as of ' + esc(g.asOf) : ''}</div></td><td>${vsTag(g.vs)} ${srcs(g.src)}</td></tr>`).join('')}</tbody></table></div>
+  <div class="card"><h3>State investment single windows</h3><p class="note">Checked on ${esc(B.meta.baseline)} by opening each portal. ${esc((B.portals_gap || []).join(' '))}</p><table class="stack"><thead><tr><th>State</th><th>Portal</th><th>Run by</th><th></th></tr></thead><tbody>${P.map(p => `<tr><td><a href="#state-${esc(p.gov)}">${esc(govName(p.gov))}</a></td><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.n)}</a><div class="note">${esc(p.kind)}</div></td><td>${esc(p.owner)}</td><td>${vsTag(p.vs)} ${srcs(p.src)}</td></tr>`).join('')}</tbody></table></div></div>`;
+};
+
 /* ---------- opportunities ---------- */
 function weights() { return store.get('weights', B.weightsDefault.map(w => w[1])); }
 const CONF = {High: 1, Medium: .95, Low: .85};
@@ -447,6 +481,8 @@ function index() {
   B.states.forEach(st => { const c = cabinetOf(st.id); if (c) c.m.forEach(m => I.push({t: m[0], s: st.n + ' · ' + (RANKLBL[m[2]] || m[2]) + ' · ' + m[3], h: '#state-' + st.id, k: 'State minister', src: c.src, x: (m.join(' ') + ' ' + st.n).toLowerCase()})); });
   B.schemes.forEach(x => I.push({t: x.n, s: x.status + ' · ' + govName(x.gov), h: '#schemes', k: 'Scheme/policy', src: x.src, x: [x.n, x.fact, x.owner, x.sector, govName(x.gov)].join(' ')}));
   B.union_budget.ministries.forEach(m => I.push({t: 'Ministry of ' + m[0], s: 'BE 2026-27: Rs ' + fmt(m[1]) + ' crore', h: '#finance', k: 'Budget line', src: B.union_budget.ministriesSrc, x: 'ministry budget allocation ' + m[0]}));
+  (B.scheme_lines?.demands || []).forEach(d => d.lines.forEach(l => I.push({t: l.n, s: `${d.min} · BE 2026-27 Rs ${fmt(l.v[3])} crore`, h: '#lines', k: 'Scheme line', src: d.src, x: [l.n, l.note || '', d.min, d.sector, 'scheme budget allocation'].join(' ')})));
+  (B.portals || []).forEach(p => I.push({t: p.n, s: govName(p.gov) + ' · ' + p.kind, h: '#gatishakti', k: 'Portal', src: p.src, x: [p.n, p.kind, p.owner, govName(p.gov), 'single window investment portal'].join(' ')}));
   B.opportunities.forEach(o => I.push({t: o.t, s: o.unit + ' · proposal', h: '#opp-' + o.id, k: 'Proposal', src: o.src, x: [o.t, o.unit, o.problem, govName(o.gov)].join(' ')}));
   B.sources.forEach(s => I.push({t: s.id + ' ' + s.t, s: s.pub, h: '#sources', k: 'Source', src: [s.id], x: s.t + ' ' + s.pub}));
   UPCOMING.forEach(e => I.push({t: e[2], s: 'Upcoming ' + e[0], h: e[1] === 'IN' ? '#overview' : '#state-' + e[1], k: 'Upcoming', src: [e[3]], x: e[2] + ' ' + govName(e[1])}));
@@ -560,6 +596,7 @@ function route() {
   if (h === 'finance') { lineChart($('#fdfig'), B.union_budget.fdSeries.years, B.union_budget.fdSeries.pct, '%', true); lineChart($('#expfig'), B.union_budget.expSeries.years, B.union_budget.expSeries.lakhCr, ''); }
   if (h === 'money') drawSankey();
   if (h === 'ministers' && store.get('smq', '')) filterRows('#mintable', store.get('smq', ''));
+  if (h === 'lines' && store.get('slq', '')) filterRows('.sltable', store.get('slq', ''));
   const ss = $('#stsort'); if (ss) ss.value = store.get('stsort', 'priority');
   $('#app').classList.remove('navopen');
 }
@@ -575,6 +612,7 @@ document.addEventListener('click', e => {
   else if (d.sttab) { store.set('sttab', d.sttab); $('#main').innerHTML = V.state(d.st, d.sttab); }
   else if (d.unf) { store.set('unfilter', d.unf); route(); }
   else if (d.schf) { store.set('schf', d.schf); route(); }
+  else if (d.slsec) { store.set('slsec', d.slsec); route(); }
   else if (d.unit) { store.set('oppunit', d.unit); route(); }
   else if (d.wreset !== undefined) { store.set('weights', B.weightsDefault.map(w => w[1])); route(); }
   else if (d.minshow !== undefined) { store.set('minshow', store.get('minshow', 20) > 20 ? 20 : 999); route(); }
@@ -591,6 +629,7 @@ document.addEventListener('input', e => {
   if (t.id === 'stfilter') filterRows('#sttable', t.value);
   if (t.id === 'smq') { store.set('smq', t.value); filterRows('#mintable', t.value); }
   if (t.id === 'unq') filterRows('#untable', t.value);
+  if (t.id === 'slq') { store.set('slq', t.value); filterRows('.sltable', t.value); }
   if (t.dataset.w) { const w = weights(); w[+t.dataset.w] = +t.value; store.set('weights', w); $('#wv' + t.dataset.w).textContent = t.value; $('#wt').textContent = w.reduce((a, b) => a + b, 0); clearTimeout(window.__wt); window.__wt = setTimeout(route, 250); }
   if (t.id === 'minq') { store.set('minq', t.value); clearTimeout(window.__mq); window.__mq = setTimeout(() => { route(); const m = $('#minq'); m.focus(); m.setSelectionRange(m.value.length, m.value.length); }, 400); }
   if (t.id === 'q') liveSearch(t.value);

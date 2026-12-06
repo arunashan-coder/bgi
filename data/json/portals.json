@@ -1,0 +1,101 @@
+[
+ {
+  "gov": "MH",
+  "n": "MAITRI 2.0",
+  "kind": "Single window for industry clearances",
+  "owner": "Maharashtra Industry, Trade and Investment Facilitation Cell",
+  "url": "https://maitri.mahaonline.gov.in/",
+  "src": [
+   "S417"
+  ],
+  "vs": "P"
+ },
+ {
+  "gov": "UP",
+  "n": "Nivesh Mitra",
+  "kind": "Single window for investor clearances",
+  "owner": "Government of Uttar Pradesh",
+  "url": "https://niveshmitra.up.nic.in/",
+  "src": [
+   "S418"
+  ],
+  "vs": "P"
+ },
+ {
+  "gov": "TG",
+  "n": "TG-iPASS",
+  "kind": "Industrial single window",
+  "owner": "Industries Department",
+  "url": "https://ipass.telangana.gov.in/",
+  "src": [
+   "S419"
+  ],
+  "vs": "P"
+ },
+ {
+  "gov": "TN",
+  "n": "Tamil Nadu Single Window Portal",
+  "kind": "Single window",
+  "owner": "Guidance Tamil Nadu",
+  "url": "https://tnswp.com/",
+  "src": [
+   "S420"
+  ],
+  "vs": "P"
+ },
+ {
+  "gov": "RJ",
+  "n": "Rajasthan One Stop Shop",
+  "kind": "Single window",
+  "owner": "Government of Rajasthan",
+  "url": "https://rajnivesh.rajasthan.gov.in/",
+  "src": [
+   "S421"
+  ],
+  "vs": "P"
+ },
+ {
+  "gov": "OD",
+  "n": "GO-SWIFT (Invest Odisha)",
+  "kind": "Single window and investment portal",
+  "owner": "IPICOL",
+  "url": "https://investodisha.gov.in/",
+  "src": [
+   "S422"
+  ],
+  "vs": "P"
+ },
+ {
+  "gov": "KL",
+  "n": "K-SWIFT",
+  "kind": "Single window clearance",
+  "owner": "KSIDC (nodal agency named on the page)",
+  "url": "https://kswift.kerala.gov.in/",
+  "src": [
+   "S423"
+  ],
+  "vs": "P"
+ },
+ {
+  "gov": "WB",
+  "n": "Silpasathi",
+  "kind": "Single window services",
+  "owner": "Government of West Bengal",
+  "url": "https://silpasathi.wb.gov.in/",
+  "src": [
+   "S424"
+  ],
+  "vs": "P"
+ },
+ {
+  "gov": "HR",
+  "n": "Invest Haryana",
+  "kind": "Investment and single window portal",
+  "owner": "Government of Haryana",
+  "url": "https://investharyana.in/",
+  "src": [
+   "S425"
+  ],
+  "vs": "P"
+ }
+]

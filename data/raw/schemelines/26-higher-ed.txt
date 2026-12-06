@@ -1,0 +1,12 @@
+#DEMAND 26 | Department of Higher Education | Education
+#SRC Notes on Demands for Grants 2026-27, Demand No. 26 | Ministry of Finance (Budget Division) | https://www.indiabudget.gov.in/doc/eb/sbe26.pdf
+#VS P
+#TOTAL 45571.68 | 50067.68 | 51371.40 | 55724.54
+Central Universities | 16042.44 | 16691.31 | 17085.14 | 17440.00
+IITs | 10309.30 | 11349.00 | 11525.00 | 12123.00
+NITs and IIEST | 5393.21 | 5687.47 | 5854.00 | 6260.00
+UGC | 3678.47 | 3335.97 | 3470.00 | 3709.00
+PM One Nation One Subscription | - | - | 2023.25 | 2200.00
+PM-USHA | 357.83 | 1815.00 | 800.00 | 1850.00
+National Apprenticeship Training Scheme | 758.00 | 1178.00 | 1178.00 | 1250.00
+National Mission in Education through ICT | 1563.20 | 655.00 | 500.00 | 650.00

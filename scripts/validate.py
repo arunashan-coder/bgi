@@ -77,6 +77,36 @@ def main():
         names = [m[0] for m in c["m"]]
         check(f"cabinets/{gid}: no duplicate names", len(names) == len(set(names)))
 
+    # scheme lines (Phase 3c)
+    sl = B.get("scheme_lines") or {"demands": []}
+    MAP = {78: "Ports, Shipping and Waterways", 92: "Skill Development and Entrepreneurship", 68: "Micro, Small and Medium Enterprises",
+           86: "Road Transport and Highways", 8: "Civil Aviation", 27: "Electronics and Information Technology", 48: "Heavy Industries", 64: "Labour and Employment"}
+    mins = dict((m[0], m[1]) for m in B["union_budget"]["ministries"])
+    seen = set()
+    for d in sl["demands"]:
+        tag = f"scheme_lines/{d['no']} {d['min']}"
+        check(f"{tag}: unique demand", d["no"] not in seen); seen.add(d["no"])
+        check(f"{tag}: has sources", bool(d["src"]) and all(x in src for x in d["src"]))
+        check(f"{tag}: verification code valid", d["vs"] in "PXOSDRC")
+        names = [l["n"] for l in d["lines"]]
+        check(f"{tag}: no duplicate line names", len(names) == len(set(names)))
+        for i in range(4):
+            vals = [l["v"][i] for l in d["lines"] if l["v"][i] is not None]
+            check(f"{tag}: column {i} values non-negative", all(v >= 0 for v in vals))
+            if d["total"][i] is not None:
+                check(f"{tag}: column {i} lines do not exceed the demand total", sum(vals) <= (d["total"][i] + (d.get("rec") or [0, 0, 0, 0])[i]) * 1.001)
+        if d["no"] in MAP:
+            check(f"{tag}: BE 2026-27 total matches ministry allocation", abs(d["total"][3] - mins[MAP[d["no"]]]) < 0.05)
+    t10 = next((d["total"][3] for d in sl["demands"] if d["no"] == 10), None); t11 = next((d["total"][3] for d in sl["demands"] if d["no"] == 11), None)
+    if t10 and t11:
+        check("scheme_lines: Commerce (10) + DPIIT (11) BE 2026-27 equals Commerce and Industry allocation", abs(t10 + t11 - mins["Commerce and Industry"]) < 0.05)
+    for g in B.get("gatishakti") or []:
+        check(f"gatishakti/{g['k']}: sources exist", all(x in src for x in g["src"]))
+        check(f"gatishakti/{g['k']}: verification code valid", g["vs"] in "PXOSDRC")
+    for p_ in B.get("portals") or []:
+        check(f"portals/{p_['gov']}: state exists", p_["gov"] in st)
+        check(f"portals/{p_['gov']}: url is https", p_["url"].startswith("https://"))
+
     # seats
     for s in B["states"]:
         if s.get("tally"):
@@ -101,6 +131,8 @@ def main():
            f"| MLAs | 0 | {seats} | Sum of house strengths; not collected |",
            f"| State budget profiles 2026-27 | {len(B["state_finance"])} | 31 | All 28 states and 3 UTs with legislatures (PRS); 5 UTs without legislatures have no state budget |",
            f"| Union ministry allocations | {len(B['union_budget']['ministries'])} | all demands | BE 2026-27 |",
+           f"| Union scheme lines (priority ministries) | {sum(len(d['lines']) for d in sl['demands'])} lines in {len(sl['demands'])} demands | priority sectors | Notes on Demands for Grants 2026-27; Railways from PRS |",
+           f"| State investment single windows | {len(B.get('portals') or [])} | 12 priority states | GJ, KA, AP not verified |",
            f"| Senior officials | {len(B['officials'])} | n/a | Maharashtra in depth; Chief Secretaries or Advisers for {len(set(cs))} of 36 States/UTs |",
            f"| State councils of ministers | {len(B.get('cabinets') or {}) + 1} | 31 | Maharashtra plus {len(B.get('cabinets') or {})} others; {sum(len(c['m']) for c in (B.get('cabinets') or {}).values()) + len(B['mh_cabinet'])} ministers |",
            f"| Election-time seat tallies | {sum(1 for s in B['states'] if s.get('tally'))} | 31 | One per legislature |",

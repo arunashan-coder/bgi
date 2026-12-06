@@ -1,0 +1,11 @@
+#DEMAND 85 | Ministry of Railways | Transport infrastructure
+#SRC Demand for Grants 2026-27 Analysis: Railways (4 Feb 2026), Tables 1 and 6 | PRS Legislative Research | https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Railways.pdf
+#VS S
+#TOTAL 269361 | 265200 | 265200 | 293030 | Total capital expenditure, not the whole demand
+Rolling stock | 60625 | 58895 | 63373 | 65497
+Doubling | 32791 | 32000 | 29026 | 37750
+New lines | 33363 | 32235 | 30632 | 36722
+Track renewals | 23433 | 22800 | 25166 | 22853
+Investment in PSUs and commercial undertakings | 25741 | 22444 | 21598 | 17251
+Customer amenities | 13034 | 12118 | 12121 | 11972
+Gauge conversion | 5212 | 4550 | 4284 | 4600

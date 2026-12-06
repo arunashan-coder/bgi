@@ -1,0 +1,19 @@
+#SRC MH | MAITRI 2.0 home page | Government of Maharashtra (MAITRI cell) | https://maitri.mahaonline.gov.in/
+#SRC UP | Nivesh Mitra home page | Government of Uttar Pradesh | https://niveshmitra.up.nic.in/
+#SRC TG | TG-iPASS home page | Government of Telangana, Industries Department | https://ipass.telangana.gov.in/
+#SRC TN | Tamil Nadu Single Window Portal | Guidance Tamil Nadu | https://tnswp.com/
+#SRC RJ | Rajasthan One Stop Shop / single window | Government of Rajasthan | https://rajnivesh.rajasthan.gov.in/
+#SRC OD | Invest Odisha and GO-SWIFT | IPICOL, Government of Odisha | https://investodisha.gov.in/
+#SRC KL | K-SWIFT | Government of Kerala (KSIDC) | https://kswift.kerala.gov.in/
+#SRC WB | Silpasathi single window | Government of West Bengal | https://silpasathi.wb.gov.in/
+#SRC HR | Invest Haryana | Government of Haryana | https://investharyana.in/
+#GAP GJ, KA, AP: portal pages could not be fetched for verification on 2026-12-06; not listed.
+MH | MAITRI 2.0 | Single window for industry clearances | Maharashtra Industry, Trade and Investment Facilitation Cell | MH | P
+UP | Nivesh Mitra | Single window for investor clearances | Government of Uttar Pradesh | UP | P
+TG | TG-iPASS | Industrial single window | Industries Department | TG | P
+TN | Tamil Nadu Single Window Portal | Single window | Guidance Tamil Nadu | TN | P
+RJ | Rajasthan One Stop Shop | Single window | Government of Rajasthan | RJ | P
+OD | GO-SWIFT (Invest Odisha) | Single window and investment portal | IPICOL | OD | P
+KL | K-SWIFT | Single window clearance | KSIDC (nodal agency named on the page) | KL | P
+WB | Silpasathi | Single window services | Government of West Bengal | WB | P
+HR | Invest Haryana | Investment and single window portal | Government of Haryana | HR | P

@@ -1,0 +1,15 @@
+#DEMAND 11 | Department for Promotion of Industry and Internal Trade | Manufacturing and industry
+#SRC Notes on Demands for Grants 2026-27, Demand No. 11 | Ministry of Finance (Budget Division) | https://www.indiabudget.gov.in/doc/eb/sbe11.pdf
+#VS P
+#TOTAL 7886.69 | 13145.06 | 8616.15 | 11970.83
+National Industrial Corridor Development and Implementation Trust (NICDIT) | 1543.84 | 2500.00 | 3000.00 | 3000.00
+New Scheme for Plug and Play Industrial Parks | - | 2500.00 | 250.00 | 3000.00
+Fund of Funds for Startups | 1200.00 | 1200.00 | 1200.00 | 1200.00
+PLI for White Goods (ACs and LED lights) | 213.56 | 444.54 | 303.54 | 1003.54
+Startup India Fund of Funds 2.0 | - | - | - | 900.00 | Fund of Funds 2.0 shown separately in 2025-26 (BE 2,000, RE 300; figures hard to read in source)
+Refund of Central and Integrated GST to industrial units in NE and Himalayan states | 2108.55 | 1852.83 | 1510.76 | 724.21
+Industrial Development of UT of Jammu and Kashmir | 209.64 | 300.00 | 400.00 | 410.00
+Footwear, Leather and Accessories Development Programme | 282.59 | 350.00 | 220.00 | 300.00
+Scheme for Investment Promotion | 161.84 | 191.18 | 170.00 | 171.00
+Manufacturing Mission (Furthering Make in India) | - | 100.00 | 0.01 | 50.00
+UNNATI 2024 (North East industrialisation) | 8.05 | 175.00 | 33.00 | 50.00

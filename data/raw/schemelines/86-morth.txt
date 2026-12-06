@@ -1,0 +1,10 @@
+#DEMAND 86 | Ministry of Road Transport and Highways | Transport infrastructure
+#SRC Notes on Demands for Grants 2026-27, Demand No. 86 | Ministry of Finance (Budget Division) | https://www.indiabudget.gov.in/doc/eb/sbe86.pdf
+#VS P
+#TOTAL 299460.35 | 287333.16 | 287141.87 | 309875.30
+Investment in NHAI | - | 170266.00 | 170266.00 | 187293.16 | Net figure for 2024-25 is 1,68,602.30 after fund transfers
+Works under Roads Wing | 99791.35 | 78295.00 | 78963.02 | 86125.00
+SARDP for North Eastern Areas | 12372.99 | 19499.09 | 19499.09 | 18361.00
+Schemes of States financed from CRIF | 8493.21 | 9342.53 | 9342.53 | 9809.66
+Maintenance of National Highways (CRIF) | 4708.76 | 4595.00 | 4915.02 | 5020.00
+Research, Training, Studies and Road Safety | 208.77 | 595.02 | 360.00 | 400.00

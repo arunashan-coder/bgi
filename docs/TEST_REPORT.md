@@ -1,5 +1,8 @@
 # Test report
 
+## Phase 3c run (6 Dec 2026)
+Added Scheme Budget Lines and Gati Shakti and Portals pages. Validator: 1,968 checks, 0 failures (new: each demand total matches the ministry allocation on the Budget Explorer page, Commerce plus DPIIT matches Commerce and Industry, listed lines never exceed the demand total after recoveries, no negative figures, sources exist, portal states exist). Both new pages render with no "NaN", "undefined" or render failure at 1366 px and 375 px; the sector filter and line search work; scheme lines and portals appear in global search; each priority state with a verified portal shows it on its overview tab.
+
 ## Phase 3b re-run (6 Dec 2026)
 Added state cabinets and secretariat officials. Validator: 1,775 checks, 0 failures (new: one CM per cabinet and matching the state record, council size within the constitutional ceiling, no duplicate names, unique official ids). Cabinet, overview, finance and bureaucracy tabs open for all 36 States/UTs with no "NaN", "undefined" or render failure; the new State Ministers page renders and filters.
 

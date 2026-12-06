@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": "0.3.0-phase3",
+  "version": "0.3.2-phase3c",
   "baseline": "2026-12-06",
   "lastRefresh": "2026-12-06",
   "refreshMode": "manual research session (no scheduled ingestion is running)",
@@ -2182,6 +2182,188 @@
    "pub": "Lokmat Times (ANI)",
    "url": "https://www.lokmattimes.com/national/west-bengal-govt-revamp-cmo-with-two-new-ias-officers/",
    "typ": "news"
+  },
+  {
+   "id": "S400",
+   "t": "Notes on Demands for Grants 2026-27, Demand No. 10",
+   "pub": "Ministry of Finance (Budget Division)",
+   "url": "https://www.indiabudget.gov.in/doc/eb/sbe10.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S401",
+   "t": "Notes on Demands for Grants 2026-27, Demand No. 11",
+   "pub": "Ministry of Finance (Budget Division)",
+   "url": "https://www.indiabudget.gov.in/doc/eb/sbe11.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S402",
+   "t": "Notes on Demands for Grants 2026-27, Demand No. 26",
+   "pub": "Ministry of Finance (Budget Division)",
+   "url": "https://www.indiabudget.gov.in/doc/eb/sbe26.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S403",
+   "t": "Notes on Demands for Grants 2026-27, Demand No. 27",
+   "pub": "Ministry of Finance (Budget Division)",
+   "url": "https://www.indiabudget.gov.in/doc/eb/sbe27.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S404",
+   "t": "Notes on Demands for Grants 2026-27, Demand No. 48",
+   "pub": "Ministry of Finance (Budget Division)",
+   "url": "https://www.indiabudget.gov.in/doc/eb/sbe48.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S405",
+   "t": "Notes on Demands for Grants 2026-27, Demand No. 64",
+   "pub": "Ministry of Finance (Budget Division)",
+   "url": "https://www.indiabudget.gov.in/doc/eb/sbe64.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S406",
+   "t": "Notes on Demands for Grants 2026-27, Demand No. 68",
+   "pub": "Ministry of Finance (Budget Division)",
+   "url": "https://www.indiabudget.gov.in/doc/eb/sbe68.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S407",
+   "t": "Notes on Demands for Grants 2026-27, Demand No. 78",
+   "pub": "Ministry of Finance (Budget Division)",
+   "url": "https://www.indiabudget.gov.in/doc/eb/sbe78.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S408",
+   "t": "Notes on Demands for Grants 2026-27, Demand No. 8",
+   "pub": "Ministry of Finance (Budget Division)",
+   "url": "https://www.indiabudget.gov.in/doc/eb/sbe8.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S409",
+   "t": "Demand for Grants 2026-27 Analysis: Railways (4 Feb 2026), Tables 1 and 6",
+   "pub": "PRS Legislative Research",
+   "url": "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Railways.pdf",
+   "typ": "secondary"
+  },
+  {
+   "id": "S410",
+   "t": "Notes on Demands for Grants 2026-27, Demand No. 86",
+   "pub": "Ministry of Finance (Budget Division)",
+   "url": "https://www.indiabudget.gov.in/doc/eb/sbe86.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S411",
+   "t": "Notes on Demands for Grants 2026-27, Demand No. 92",
+   "pub": "Ministry of Finance (Budget Division)",
+   "url": "https://www.indiabudget.gov.in/doc/eb/sbe92.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S412",
+   "t": "Modernisation of ITIs under PM-SETU: scheme-wise BE (1 Apr 2026)",
+   "pub": "PIB, Ministry of Skill Development and Entrepreneurship",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2247753",
+   "typ": "primary"
+  },
+  {
+   "id": "S413",
+   "t": "Five Years of PM GatiShakti: Transforming India's Infrastructure Planning (PIB backgrounder, 12 Oct 2026)",
+   "pub": "PIB, Ministry of Commerce and Industry",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2322164",
+   "typ": "primary"
+  },
+  {
+   "id": "S414",
+   "t": "PM GatiShakti completes five years; NPG evaluated 421 projects worth Rs 20.23 lakh crore in 2026",
+   "pub": "Indian Shipping News",
+   "url": "https://indiashippingnews.com/?p=98611",
+   "typ": "secondary"
+  },
+  {
+   "id": "S415",
+   "t": "Lok Sabha unstarred question 2827 on the PM GatiShakti District Master Plan",
+   "pub": "Ministry of Road Transport and Highways (Lok Sabha)",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/2985826/1/AU2827_6CGBet.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S416",
+   "t": "PM GatiShakti and logistics: three years (Oct 2024)",
+   "pub": "PIB",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/oct/doc20241012415101.pdf",
+   "typ": "primary"
+  },
+  {
+   "id": "S417",
+   "t": "MAITRI 2.0 home page",
+   "pub": "Government of Maharashtra (MAITRI cell)",
+   "url": "https://maitri.mahaonline.gov.in/",
+   "typ": "primary"
+  },
+  {
+   "id": "S418",
+   "t": "Nivesh Mitra home page",
+   "pub": "Government of Uttar Pradesh",
+   "url": "https://niveshmitra.up.nic.in/",
+   "typ": "primary"
+  },
+  {
+   "id": "S419",
+   "t": "TG-iPASS home page",
+   "pub": "Government of Telangana, Industries Department",
+   "url": "https://ipass.telangana.gov.in/",
+   "typ": "primary"
+  },
+  {
+   "id": "S420",
+   "t": "Tamil Nadu Single Window Portal",
+   "pub": "Guidance Tamil Nadu",
+   "url": "https://tnswp.com/",
+   "typ": "secondary"
+  },
+  {
+   "id": "S421",
+   "t": "Rajasthan One Stop Shop / single window",
+   "pub": "Government of Rajasthan",
+   "url": "https://rajnivesh.rajasthan.gov.in/",
+   "typ": "primary"
+  },
+  {
+   "id": "S422",
+   "t": "Invest Odisha and GO-SWIFT",
+   "pub": "IPICOL, Government of Odisha",
+   "url": "https://investodisha.gov.in/",
+   "typ": "primary"
+  },
+  {
+   "id": "S423",
+   "t": "K-SWIFT",
+   "pub": "Government of Kerala (KSIDC)",
+   "url": "https://kswift.kerala.gov.in/",
+   "typ": "primary"
+  },
+  {
+   "id": "S424",
+   "t": "Silpasathi single window",
+   "pub": "Government of West Bengal",
+   "url": "https://silpasathi.wb.gov.in/",
+   "typ": "primary"
+  },
+  {
+   "id": "S425",
+   "t": "Invest Haryana",
+   "pub": "Government of Haryana",
+   "url": "https://investharyana.in/",
+   "typ": "primary"
   }
  ],
  "national": [
@@ -15106,5 +15288,1313 @@
   "JH": "A 36-officer reshuffle on 23 May 2026 is reported but its full list was not retrieved; postings below dated 2024 may have changed.",
   "LA": "Two administrative secretaries were relieved in 2026 (Bhupesh Chaudhary, July; Shashanka Ala, November); their departments have not been confirmed as reallocated.",
   "NL": "The Nagaland DP&AR site lists an order appointing Benchilo Thong, IAS, Additional Chief Secretary, as Chief Secretary; Sentiyanger Imchen is due to retire in January 2027. Effective date not confirmed."
- }
+ },
+ "scheme_lines": {
+  "fy": "2026-27",
+  "unit": "Rs crore",
+  "cols": [
+   "Actuals 2024-25",
+   "BE 2025-26",
+   "RE 2025-26",
+   "BE 2026-27"
+  ],
+  "demands": [
+   {
+    "lines": [
+     {
+      "n": "Export Promotion Mission",
+      "v": [
+       null,
+       2250,
+       2250,
+       2300
+      ],
+      "note": "Sub-schemes Niryat Protsahan and Niryat Disha; no separate figures"
+     },
+     {
+      "n": "National Export Insurance Account",
+      "v": [
+       null,
+       null,
+       1800,
+       887.3
+      ]
+     },
+     {
+      "n": "Interest Equalisation Scheme",
+      "v": [
+       2482,
+       null,
+       null,
+       null
+      ],
+      "note": "Ended; replaced by the Export Promotion Mission"
+     },
+     {
+      "n": "Tea Board",
+      "v": [
+       469.6,
+       771.55,
+       278.47,
+       380
+      ]
+     },
+     {
+      "n": "Rubber Board",
+      "v": [
+       348.38,
+       360.31,
+       350,
+       367.52
+      ]
+     },
+     {
+      "n": "Coffee Board",
+      "v": [
+       254.47,
+       280,
+       290,
+       285.6
+      ]
+     },
+     {
+      "n": "Duty Drawback Scheme",
+      "v": [
+       257.81,
+       181.9,
+       182.29,
+       185.54
+      ]
+     },
+     {
+      "n": "Spices Board",
+      "v": [
+       130,
+       153.81,
+       157,
+       156.89
+      ]
+     },
+     {
+      "n": "MPEDA",
+      "v": [
+       108.85,
+       133,
+       133,
+       135.66
+      ],
+      "note": "Marine Products Export Development Authority"
+     },
+     {
+      "n": "Assistance to Special Economic Zones",
+      "v": [
+       112.14,
+       124.05,
+       121.86,
+       121.9
+      ]
+     },
+     {
+      "n": "APEDA",
+      "v": [
+       80,
+       80,
+       80,
+       81.6
+      ],
+      "note": "Agricultural and Processed Food Products Export Development Authority"
+     },
+     {
+      "n": "Trade Infrastructure for Export Scheme (TIES)",
+      "v": [
+       51.67,
+       50.67,
+       50.67,
+       51.68
+      ]
+     },
+     {
+      "n": "Centre for WTO Studies (CRIT)",
+      "v": [
+       45,
+       48.15,
+       48.15,
+       49.11
+      ]
+     }
+    ],
+    "src": [
+     "S400"
+    ],
+    "no": 10,
+    "min": "Department of Commerce",
+    "sector": "Trade and exports",
+    "vs": "P",
+    "total": [
+     5412.45,
+     5300.99,
+     6606.02,
+     5873.07
+    ]
+   },
+   {
+    "lines": [
+     {
+      "n": "National Industrial Corridor Development and Implementation Trust (NICDIT)",
+      "v": [
+       1543.84,
+       2500,
+       3000,
+       3000
+      ]
+     },
+     {
+      "n": "New Scheme for Plug and Play Industrial Parks",
+      "v": [
+       null,
+       2500,
+       250,
+       3000
+      ]
+     },
+     {
+      "n": "Fund of Funds for Startups",
+      "v": [
+       1200,
+       1200,
+       1200,
+       1200
+      ]
+     },
+     {
+      "n": "PLI for White Goods (ACs and LED lights)",
+      "v": [
+       213.56,
+       444.54,
+       303.54,
+       1003.54
+      ]
+     },
+     {
+      "n": "Startup India Fund of Funds 2.0",
+      "v": [
+       null,
+       null,
+       null,
+       900
+      ],
+      "note": "Fund of Funds 2.0 shown separately in 2025-26 (BE 2,000, RE 300; figures hard to read in source)"
+     },
+     {
+      "n": "Refund of Central and Integrated GST to industrial units in NE and Himalayan states",
+      "v": [
+       2108.55,
+       1852.83,
+       1510.76,
+       724.21
+      ]
+     },
+     {
+      "n": "Industrial Development of UT of Jammu and Kashmir",
+      "v": [
+       209.64,
+       300,
+       400,
+       410
+      ]
+     },
+     {
+      "n": "Footwear, Leather and Accessories Development Programme",
+      "v": [
+       282.59,
+       350,
+       220,
+       300
+      ]
+     },
+     {
+      "n": "Scheme for Investment Promotion",
+      "v": [
+       161.84,
+       191.18,
+       170,
+       171
+      ]
+     },
+     {
+      "n": "Manufacturing Mission (Furthering Make in India)",
+      "v": [
+       null,
+       100,
+       0.01,
+       50
+      ]
+     },
+     {
+      "n": "UNNATI 2024 (North East industrialisation)",
+      "v": [
+       8.05,
+       175,
+       33,
+       50
+      ]
+     }
+    ],
+    "src": [
+     "S401"
+    ],
+    "no": 11,
+    "min": "Department for Promotion of Industry and Internal Trade",
+    "sector": "Manufacturing and industry",
+    "vs": "P",
+    "total": [
+     7886.69,
+     13145.06,
+     8616.15,
+     11970.83
+    ]
+   },
+   {
+    "lines": [
+     {
+      "n": "Central Universities",
+      "v": [
+       16042.44,
+       16691.31,
+       17085.14,
+       17440
+      ]
+     },
+     {
+      "n": "IITs",
+      "v": [
+       10309.3,
+       11349,
+       11525,
+       12123
+      ]
+     },
+     {
+      "n": "NITs and IIEST",
+      "v": [
+       5393.21,
+       5687.47,
+       5854,
+       6260
+      ]
+     },
+     {
+      "n": "UGC",
+      "v": [
+       3678.47,
+       3335.97,
+       3470,
+       3709
+      ]
+     },
+     {
+      "n": "PM One Nation One Subscription",
+      "v": [
+       null,
+       null,
+       2023.25,
+       2200
+      ]
+     },
+     {
+      "n": "PM-USHA",
+      "v": [
+       357.83,
+       1815,
+       800,
+       1850
+      ]
+     },
+     {
+      "n": "National Apprenticeship Training Scheme",
+      "v": [
+       758,
+       1178,
+       1178,
+       1250
+      ]
+     },
+     {
+      "n": "National Mission in Education through ICT",
+      "v": [
+       1563.2,
+       655,
+       500,
+       650
+      ]
+     }
+    ],
+    "src": [
+     "S402"
+    ],
+    "no": 26,
+    "min": "Department of Higher Education",
+    "sector": "Education",
+    "vs": "P",
+    "total": [
+     45571.68,
+     50067.68,
+     51371.4,
+     55724.54
+    ]
+   },
+   {
+    "lines": [
+     {
+      "n": "Semiconductors and Display Manufacturing Ecosystem (modified programme)",
+      "v": [
+       638.07,
+       7000,
+       4300.08,
+       8000
+      ]
+     },
+     {
+      "n": "Digital India Programme (total)",
+      "v": [
+       3760.38,
+       4071,
+       4344.45,
+       4741.51
+      ],
+      "note": "Includes e-governance, cyber security, R&D and skilling lines"
+     },
+     {
+      "n": "PLI for Large Scale Electronics Manufacturing",
+      "v": [
+       5738.61,
+       8885,
+       6960,
+       1345.04
+      ]
+     },
+     {
+      "n": "Electronics Components Manufacturing Scheme",
+      "v": [
+       null,
+       null,
+       6.8,
+       1500
+      ]
+     },
+     {
+      "n": "IndiaAI Mission",
+      "v": [
+       19.24,
+       2000,
+       800,
+       1000
+      ]
+     },
+     {
+      "n": "India Semiconductor Mission 2.0",
+      "v": [
+       null,
+       null,
+       null,
+       1000
+      ]
+     },
+     {
+      "n": "Cyber Security Projects",
+      "v": [
+       210.99,
+       782,
+       600,
+       790
+      ]
+     },
+     {
+      "n": "Promotion of Electronics and IT Hardware Manufacturing",
+      "v": [
+       676.53,
+       712,
+       619.81,
+       720
+      ]
+     },
+     {
+      "n": "Electronic Governance",
+      "v": [
+       669.74,
+       617,
+       617,
+       628.18
+      ]
+     },
+     {
+      "n": "Capacity Building and Skill Development",
+      "v": [
+       476.19,
+       575,
+       500,
+       600
+      ]
+     },
+     {
+      "n": "UIDAI",
+      "v": [
+       600,
+       600,
+       605,
+       572.41
+      ]
+     }
+    ],
+    "src": [
+     "S403"
+    ],
+    "no": 27,
+    "min": "Ministry of Electronics and Information Technology",
+    "sector": "Digital and electronics",
+    "vs": "P",
+    "total": [
+     13661.31,
+     26026.25,
+     20232.95,
+     21632.96
+    ]
+   },
+   {
+    "lines": [
+     {
+      "n": "PLI for Automobiles and Auto Components",
+      "v": [
+       325.35,
+       2818.85,
+       2091.26,
+       5939.87
+      ]
+     },
+     {
+      "n": "PM E-DRIVE",
+      "v": [
+       993.05,
+       4000,
+       1300,
+       1500
+      ]
+     },
+     {
+      "n": "Construction and Infrastructure Equipment scheme",
+      "v": [
+       null,
+       null,
+       null,
+       200
+      ]
+     },
+     {
+      "n": "Capital Goods competitiveness scheme",
+      "v": [
+       171.62,
+       120,
+       120,
+       125.36
+      ]
+     },
+     {
+      "n": "PLI for ACC Battery Storage",
+      "v": [
+       12.28,
+       155.76,
+       13.31,
+       86.01
+      ]
+     },
+     {
+      "n": "PM-eBus Sewa (Payment Security Mechanism)",
+      "v": [
+       4.92,
+       510,
+       510,
+       12
+      ]
+     }
+    ],
+    "src": [
+     "S404"
+    ],
+    "no": 48,
+    "min": "Ministry of Heavy Industries",
+    "sector": "Manufacturing and industry",
+    "vs": "P",
+    "total": [
+     2647.97,
+     7680.23,
+     5293.85,
+     7939.9
+    ]
+   },
+   {
+    "lines": [
+     {
+      "n": "Pradhan Mantri Viksit Bharat Rozgar Yojana",
+      "v": [
+       null,
+       null,
+       null,
+       20082.7
+      ],
+      "note": "Replaces the New Employment Generation Scheme (BE 2025-26 20,000; RE 848.16)"
+     },
+     {
+      "n": "Employees Pension Scheme, 1995",
+      "v": [
+       10235,
+       11250,
+       10500,
+       11144
+      ]
+     },
+     {
+      "n": "PM Shram Yogi Maandhan",
+      "v": [
+       231.5,
+       244.02,
+       244.02,
+       250
+      ]
+     },
+     {
+      "n": "National Career Services",
+      "v": [
+       47.43,
+       77,
+       60,
+       80
+      ]
+     },
+     {
+      "n": "Labour and Employment Statistical System",
+      "v": [
+       12.72,
+       72.72,
+       25,
+       75
+      ]
+     }
+    ],
+    "src": [
+     "S405"
+    ],
+    "no": 64,
+    "min": "Ministry of Labour and Employment",
+    "sector": "Skilling and labour",
+    "vs": "P",
+    "total": [
+     11408.02,
+     32646.19,
+     12688.05,
+     32666.31
+    ]
+   },
+   {
+    "lines": [
+     {
+      "n": "Guarantee Emergency Credit Line (GECL) facility",
+      "v": [
+       null,
+       9000,
+       null,
+       9000
+      ],
+      "note": "Budgeted in both years; nothing in RE 2025-26"
+     },
+     {
+      "n": "PMEGP",
+      "v": [
+       2277,
+       2954.42,
+       2548.66,
+       4500
+      ],
+      "note": "Prime Minister's Employment Generation Programme"
+     },
+     {
+      "n": "PM Vishwakarma",
+      "v": [
+       3993.1,
+       5100,
+       4400,
+       3860.89
+      ]
+     },
+     {
+      "n": "Fund of Funds (SME equity)",
+      "v": [
+       575,
+       700,
+       900,
+       1900
+      ]
+     },
+     {
+      "n": "RAMP",
+      "v": [
+       662.34,
+       1500,
+       1468,
+       1500
+      ],
+      "note": "Raising and Accelerating MSME Performance (World Bank assisted)"
+     },
+     {
+      "n": "Khadi Gramodyog Vikas Yojana",
+      "v": [
+       842.54,
+       1065.77,
+       870.04,
+       1094.51
+      ]
+     },
+     {
+      "n": "Establishment of New Technology Centres",
+      "v": [
+       37.45,
+       591,
+       150,
+       531.2
+      ]
+     },
+     {
+      "n": "Technology Centre Systems Programme (EAP)",
+      "v": [
+       161.06,
+       400,
+       228.5,
+       417.84
+      ]
+     },
+     {
+      "n": "MSE Cluster Development Programme",
+      "v": [
+       290.11,
+       410,
+       320,
+       410
+      ]
+     },
+     {
+      "n": "SFURTI",
+      "v": [
+       0.08,
+       362,
+       140,
+       197.49
+      ],
+      "note": "Scheme of Fund for Regeneration of Traditional Industries"
+     },
+     {
+      "n": "ESDP",
+      "v": [
+       73.79,
+       96,
+       95.7,
+       96
+      ],
+      "note": "Entrepreneurship cum Skill Development Programme"
+     },
+     {
+      "n": "Assistance to Training Institutions",
+      "v": [
+       24.5,
+       40,
+       55,
+       90
+      ]
+     },
+     {
+      "n": "Procurement and Marketing Support Scheme",
+      "v": [
+       61.73,
+       65,
+       65,
+       65
+      ]
+     }
+    ],
+    "src": [
+     "S406"
+    ],
+    "no": 68,
+    "min": "Ministry of Micro, Small and Medium Enterprises",
+    "sector": "MSME and credit",
+    "vs": "P",
+    "total": [
+     8230.97,
+     23168.15,
+     12095.98,
+     24566.27
+    ],
+    "totalNote": "2024-25 total is net of actual recoveries of 1,469.33",
+    "rec": [
+     1469.33,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "lines": [
+     {
+      "n": "Sagarmala Schemes and Projects",
+      "v": [
+       658.29,
+       866,
+       699,
+       616.88
+      ]
+     },
+     {
+      "n": "Maritime Development Fund",
+      "v": [
+       null,
+       null,
+       null,
+       1000
+      ],
+      "note": "New in 2026-27; funding moved to the Shipping sector from 2026-27"
+     },
+     {
+      "n": "SBFAS and National Shipbuilding Mission",
+      "v": [
+       null,
+       null,
+       null,
+       515
+      ],
+      "note": "Shipbuilding Financial Assistance Scheme"
+     },
+     {
+      "n": "Assistance to Ship Building, R&D",
+      "v": [
+       149.25,
+       365,
+       195,
+       340
+      ]
+     },
+     {
+      "n": "Grants to IWAI",
+      "v": [
+       3.71,
+       15,
+       7,
+       265
+      ],
+      "note": "Inland Waterways Authority of India"
+     },
+     {
+      "n": "Shipbuilding Development Scheme (SbDS)",
+      "v": [
+       null,
+       null,
+       null,
+       250
+      ]
+     },
+     {
+      "n": "Cargo Promotion Scheme (Jalvahak)",
+      "v": [
+       null,
+       null,
+       13,
+       30
+      ]
+     }
+    ],
+    "src": [
+     "S407"
+    ],
+    "no": 78,
+    "min": "Ministry of Ports, Shipping and Waterways",
+    "sector": "Logistics and ports",
+    "vs": "P",
+    "total": [
+     2837.58,
+     3470.58,
+     2899.11,
+     5164.8
+    ]
+   },
+   {
+    "lines": [
+     {
+      "n": "Air India Asset Holding Limited (SPV)",
+      "v": [
+       977.18,
+       1025.51,
+       945.51,
+       758.39
+      ]
+     },
+     {
+      "n": "Regional Connectivity Scheme (UDAN)",
+      "v": [
+       789.31,
+       540,
+       434.5,
+       550
+      ]
+     },
+     {
+      "n": "Customs cost recovery charges for tier II and III airports",
+      "v": [
+       124.17,
+       142.75,
+       1.17,
+       47.39
+      ]
+     }
+    ],
+    "src": [
+     "S408"
+    ],
+    "no": 8,
+    "min": "Ministry of Civil Aviation",
+    "sector": "Transport infrastructure",
+    "vs": "P",
+    "total": [
+     2600.63,
+     2400.31,
+     2055.49,
+     2102.87
+    ]
+   },
+   {
+    "lines": [
+     {
+      "n": "Rolling stock",
+      "v": [
+       60625,
+       58895,
+       63373,
+       65497
+      ]
+     },
+     {
+      "n": "Doubling",
+      "v": [
+       32791,
+       32000,
+       29026,
+       37750
+      ]
+     },
+     {
+      "n": "New lines",
+      "v": [
+       33363,
+       32235,
+       30632,
+       36722
+      ]
+     },
+     {
+      "n": "Track renewals",
+      "v": [
+       23433,
+       22800,
+       25166,
+       22853
+      ]
+     },
+     {
+      "n": "Investment in PSUs and commercial undertakings",
+      "v": [
+       25741,
+       22444,
+       21598,
+       17251
+      ]
+     },
+     {
+      "n": "Customer amenities",
+      "v": [
+       13034,
+       12118,
+       12121,
+       11972
+      ]
+     },
+     {
+      "n": "Gauge conversion",
+      "v": [
+       5212,
+       4550,
+       4284,
+       4600
+      ]
+     }
+    ],
+    "src": [
+     "S409"
+    ],
+    "no": 85,
+    "min": "Ministry of Railways",
+    "sector": "Transport infrastructure",
+    "vs": "S",
+    "total": [
+     269361,
+     265200,
+     265200,
+     293030
+    ],
+    "totalNote": "Total capital expenditure, not the whole demand"
+   },
+   {
+    "lines": [
+     {
+      "n": "Investment in NHAI",
+      "v": [
+       null,
+       170266,
+       170266,
+       187293.16
+      ],
+      "note": "Net figure for 2024-25 is 1,68,602.30 after fund transfers"
+     },
+     {
+      "n": "Works under Roads Wing",
+      "v": [
+       99791.35,
+       78295,
+       78963.02,
+       86125
+      ]
+     },
+     {
+      "n": "SARDP for North Eastern Areas",
+      "v": [
+       12372.99,
+       19499.09,
+       19499.09,
+       18361
+      ]
+     },
+     {
+      "n": "Schemes of States financed from CRIF",
+      "v": [
+       8493.21,
+       9342.53,
+       9342.53,
+       9809.66
+      ]
+     },
+     {
+      "n": "Maintenance of National Highways (CRIF)",
+      "v": [
+       4708.76,
+       4595,
+       4915.02,
+       5020
+      ]
+     },
+     {
+      "n": "Research, Training, Studies and Road Safety",
+      "v": [
+       208.77,
+       595.02,
+       360,
+       400
+      ]
+     }
+    ],
+    "src": [
+     "S410"
+    ],
+    "no": 86,
+    "min": "Ministry of Road Transport and Highways",
+    "sector": "Transport infrastructure",
+    "vs": "P",
+    "total": [
+     299460.35,
+     287333.16,
+     287141.87,
+     309875.3
+    ]
+   },
+   {
+    "lines": [
+     {
+      "n": "PM-SETU (ITI upgradation)",
+      "v": [
+       0.01,
+       3000,
+       356,
+       6140.5
+      ],
+      "note": "2025-26 figures are for the New ITI Upgradation Scheme, which PM-SETU replaced"
+     },
+     {
+      "n": "Skill India Programme (PMKVY, Jan Shikshan Sansthan, PM-NAPS)",
+      "v": [
+       2318,
+       2700,
+       2000,
+       2800
+      ]
+     },
+     {
+      "n": "Integrated Scheme in Skilling Architecture",
+      "v": [
+       null,
+       null,
+       null,
+       600
+      ]
+     },
+     {
+      "n": "NCVET",
+      "v": [
+       14.19,
+       13.87,
+       12.8,
+       16
+      ],
+      "note": "National Council for Vocational Education and Training"
+     },
+     {
+      "n": "Strengthening of Infrastructure for Institutional Training",
+      "v": [
+       17.89,
+       49.9,
+       11,
+       0
+      ]
+     }
+    ],
+    "src": [
+     "S411",
+     "S412"
+    ],
+    "no": 92,
+    "min": "Ministry of Skill Development and Entrepreneurship",
+    "sector": "Skilling and labour",
+    "vs": "X",
+    "total": [
+     2774.7,
+     6100.1,
+     2703.54,
+     9885.8
+    ]
+   }
+  ]
+ },
+ "gatishakti": [
+  {
+   "k": "Launch",
+   "v": "13 October 2021",
+   "asOf": null,
+   "src": [
+    "S413"
+   ],
+   "vs": "P"
+  },
+  {
+   "k": "Coverage",
+   "v": "58 Central Ministries and Departments and all 36 States and UTs",
+   "asOf": "2026-10-12",
+   "src": [
+    "S413"
+   ],
+   "vs": "P"
+  },
+  {
+   "k": "Data layers on the National Master Plan",
+   "v": "23,493",
+   "asOf": "2026-10-12",
+   "src": [
+    "S413"
+   ],
+   "vs": "C",
+   "note": "The PIB backgrounder gives 23,493; the same week's official statement as reported by news outlets gives more than 1,800. The two figures probably count different things; treat with care."
+  },
+  {
+   "k": "Projects evaluated by the Network Planning Group",
+   "v": "396 projects, about Rs 18.66 lakh crore",
+   "asOf": "2026-08-11",
+   "src": [
+    "S413"
+   ],
+   "vs": "P",
+   "note": "NPG reviews logistics and connectivity projects of Rs 500 crore or more"
+  },
+  {
+   "k": "Projects sanctioned after NPG evaluation",
+   "v": "256 sanctioned, 198 under implementation",
+   "asOf": "2026-08-11",
+   "src": [
+    "S413"
+   ],
+   "vs": "P"
+  },
+  {
+   "k": "Projects evaluated in 2026 (reported)",
+   "v": "421 projects, Rs 20.23 lakh crore",
+   "asOf": "2026-10",
+   "src": [
+    "S414"
+   ],
+   "vs": "S"
+  },
+  {
+   "k": "ULIP integration",
+   "v": "46 government systems across 12 Central Ministries through 142 APIs",
+   "asOf": "2026-07",
+   "src": [
+    "S413"
+   ],
+   "vs": "P",
+   "note": "Unified Logistics Interface Platform"
+  },
+  {
+   "k": "Datasets on the PM GatiShakti public platform",
+   "v": "230 approved datasets",
+   "asOf": "2026-10-12",
+   "src": [
+    "S413"
+   ],
+   "vs": "P"
+  },
+  {
+   "k": "Officers trained (GatiShakti Vishwavidyalaya)",
+   "v": "more than 2.4 lakh",
+   "asOf": "2026-07",
+   "src": [
+    "S413"
+   ],
+   "vs": "P"
+  },
+  {
+   "k": "District Master Plan portal",
+   "v": "Trial launch 15 October 2024 in 27 aspirational districts",
+   "asOf": "2024-10-15",
+   "src": [
+    "S415"
+   ],
+   "vs": "P",
+   "note": "Current district coverage not confirmed from a primary source"
+  },
+  {
+   "k": "State Logistics Policies notified",
+   "v": "26 States and UTs",
+   "asOf": "2024-10",
+   "src": [
+    "S416"
+   ],
+   "vs": "O",
+   "note": "Count from Oct 2024; not re-checked"
+  }
+ ],
+ "portals": [
+  {
+   "gov": "MH",
+   "n": "MAITRI 2.0",
+   "kind": "Single window for industry clearances",
+   "owner": "Maharashtra Industry, Trade and Investment Facilitation Cell",
+   "url": "https://maitri.mahaonline.gov.in/",
+   "src": [
+    "S417"
+   ],
+   "vs": "P"
+  },
+  {
+   "gov": "UP",
+   "n": "Nivesh Mitra",
+   "kind": "Single window for investor clearances",
+   "owner": "Government of Uttar Pradesh",
+   "url": "https://niveshmitra.up.nic.in/",
+   "src": [
+    "S418"
+   ],
+   "vs": "P"
+  },
+  {
+   "gov": "TG",
+   "n": "TG-iPASS",
+   "kind": "Industrial single window",
+   "owner": "Industries Department",
+   "url": "https://ipass.telangana.gov.in/",
+   "src": [
+    "S419"
+   ],
+   "vs": "P"
+  },
+  {
+   "gov": "TN",
+   "n": "Tamil Nadu Single Window Portal",
+   "kind": "Single window",
+   "owner": "Guidance Tamil Nadu",
+   "url": "https://tnswp.com/",
+   "src": [
+    "S420"
+   ],
+   "vs": "P"
+  },
+  {
+   "gov": "RJ",
+   "n": "Rajasthan One Stop Shop",
+   "kind": "Single window",
+   "owner": "Government of Rajasthan",
+   "url": "https://rajnivesh.rajasthan.gov.in/",
+   "src": [
+    "S421"
+   ],
+   "vs": "P"
+  },
+  {
+   "gov": "OD",
+   "n": "GO-SWIFT (Invest Odisha)",
+   "kind": "Single window and investment portal",
+   "owner": "IPICOL",
+   "url": "https://investodisha.gov.in/",
+   "src": [
+    "S422"
+   ],
+   "vs": "P"
+  },
+  {
+   "gov": "KL",
+   "n": "K-SWIFT",
+   "kind": "Single window clearance",
+   "owner": "KSIDC (nodal agency named on the page)",
+   "url": "https://kswift.kerala.gov.in/",
+   "src": [
+    "S423"
+   ],
+   "vs": "P"
+  },
+  {
+   "gov": "WB",
+   "n": "Silpasathi",
+   "kind": "Single window services",
+   "owner": "Government of West Bengal",
+   "url": "https://silpasathi.wb.gov.in/",
+   "src": [
+    "S424"
+   ],
+   "vs": "P"
+  },
+  {
+   "gov": "HR",
+   "n": "Invest Haryana",
+   "kind": "Investment and single window portal",
+   "owner": "Government of Haryana",
+   "url": "https://investharyana.in/",
+   "src": [
+    "S425"
+   ],
+   "vs": "P"
+  }
+ ],
+ "portals_gap": [
+  "GJ, KA, AP: portal pages could not be fetched for verification on 2026-12-06; not listed."
+ ]
 }

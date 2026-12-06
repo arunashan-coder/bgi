@@ -28,12 +28,17 @@
 - Lok Sabha NDA strength is reported differently depending on the treatment of the breakaway TMC group; flagged as conflicting.
 - Opportunity parameter scores are analyst judgements, editable through the weights and visible per proposal.
 
+- Scheme budget lines (Phase 3c) list the larger and sector-relevant lines only, so they do not add up to each demand total. Railways figures are capital expenditure heads from the PRS analysis (secondary), not the full demand. Each other demand total matches the ministry allocation on the Budget Explorer page. 2025-26 figures for renamed schemes (PM-SETU, PM Viksit Bharat Rozgar Yojana) are the predecessor schemes' lines, as noted on each row.
+- PM GatiShakti data-layer counts conflict between official releases (23,493 in the PIB backgrounder; more than 1,800 in the same week's statement as reported). Both are shown as conflicting. District Master Plan coverage and the State Logistics Policy count are older figures.
+- Single-window portals for Gujarat, Karnataka and Andhra Pradesh could not be opened for verification and are not listed.
+
 ## Roadmap
 | Phase | Scope | Outcome |
 |---|---|---|
 | 2 (done 6 Dec 2026) | Chief Secretaries for 12 priority states; budgets for all 12; ECI tallies for MH, BR, AS, WB, KL, PY; delimitation bills; Cloudflare packaging | Political and administrative depth |
 | 3 (done 6 Dec 2026) | 2026-27 budget profiles for all 31 legislatures; Chief Secretaries or Advisers for 35 of 36 States/UTs; election-time tallies for all 31 legislatures | Every State/UT filled where data exists |
-| 3b (next) | State cabinets for the 11 other priority states; ECI tallies for remaining legislatures; Lok Sabha and Rajya Sabha member lists; post-reshuffle Union council | Political depth |
-| 3c | Ministry and scheme lines in priority sectors; Gati Shakti and state project portals | Financial and development intelligence |
+| 3b (done 6 Dec 2026) | Councils of ministers for all 31 legislatures (608 ministers); senior secretariat officials for 31 States/UTs; State Ministers page | Political and administrative depth |
+| 3c (done 6 Dec 2026) | 95 scheme budget lines in 12 Union demands (ports, commerce, DPIIT, MSME, skills, labour, roads, railways, aviation, IT, heavy industries, higher education); PM GatiShakti aggregate figures; verified single-window portals for 9 priority states | Financial and development intelligence |
+| 3d (next) | Lok Sabha and Rajya Sabha member lists; post-reshuffle Union council; scheme lines for the remaining demands; GJ, KA and AP portals; Gati Shakti project-level data where published | Coverage completion |
 | 4 | GeM and CPPP tenders, awarded contracts, vendor map, PSU profiles | Commercial intelligence |
 | 5 | Backend, scheduled refresh, alerts, document intelligence, Claude-based assistant with citations, multi-user CRM | Advanced intelligence |

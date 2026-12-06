@@ -433,7 +433,7 @@ coverage: [
    36 States/UTs, and election-time tallies for every legislature.
    Nulls mean "not published in the source", never zero. */
 (function (B) {
-  B.meta.version = "0.3.0-phase3";
+  B.meta.version = "0.3.2-phase3c";
   const prs = (id, slug, name) => ({id, t: name + " Budget Analysis 2026-27", pub: "PRS Legislative Research", url: "https://prsindia.org/budgets/states/" + slug + "-budget-analysis-2026-27", typ: "research"});
   const S = (id, t, pub, url, typ) => ({id, t, pub, url, typ});
   B.sources.push(

@@ -1,0 +1,15 @@
+#DEMAND 27 | Ministry of Electronics and Information Technology | Digital and electronics
+#SRC Notes on Demands for Grants 2026-27, Demand No. 27 | Ministry of Finance (Budget Division) | https://www.indiabudget.gov.in/doc/eb/sbe27.pdf
+#VS P
+#TOTAL 13661.31 | 26026.25 | 20232.95 | 21632.96
+Semiconductors and Display Manufacturing Ecosystem (modified programme) | 638.07 | 7000.00 | 4300.08 | 8000.00
+Digital India Programme (total) | 3760.38 | 4071.00 | 4344.45 | 4741.51 | Includes e-governance, cyber security, R&D and skilling lines
+PLI for Large Scale Electronics Manufacturing | 5738.61 | 8885.00 | 6960.00 | 1345.04
+Electronics Components Manufacturing Scheme | - | - | 6.80 | 1500.00
+IndiaAI Mission | 19.24 | 2000.00 | 800.00 | 1000.00
+India Semiconductor Mission 2.0 | - | - | - | 1000.00
+Cyber Security Projects | 210.99 | 782.00 | 600.00 | 790.00
+Promotion of Electronics and IT Hardware Manufacturing | 676.53 | 712.00 | 619.81 | 720.00
+Electronic Governance | 669.74 | 617.00 | 617.00 | 628.18
+Capacity Building and Skill Development | 476.19 | 575.00 | 500.00 | 600.00
+UIDAI | 600.00 | 600.00 | 605.00 | 572.41

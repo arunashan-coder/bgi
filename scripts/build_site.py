@@ -11,7 +11,7 @@ import shutil, pathlib, zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
-FILES = ["index.html", "_headers", "assets/app.css", "assets/app.js", "data/bgi-data.js", "data/bgi-cabinets.js", "data/bgi-officials.js"]
+FILES = ["index.html", "_headers", "assets/app.css", "assets/app.js", "data/bgi-data.js", "data/bgi-cabinets.js", "data/bgi-officials.js", "data/bgi-schemelines.js"]
 
 def main():
     if DIST.exists():

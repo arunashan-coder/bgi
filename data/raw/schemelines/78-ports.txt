@@ -1,0 +1,11 @@
+#DEMAND 78 | Ministry of Ports, Shipping and Waterways | Logistics and ports
+#SRC Notes on Demands for Grants 2026-27, Demand No. 78 | Ministry of Finance (Budget Division) | https://www.indiabudget.gov.in/doc/eb/sbe78.pdf
+#VS P
+#TOTAL 2837.58 | 3470.58 | 2899.11 | 5164.80
+Sagarmala Schemes and Projects | 658.29 | 866.00 | 699.00 | 616.88
+Maritime Development Fund | - | - | - | 1000.00 | New in 2026-27; funding moved to the Shipping sector from 2026-27
+SBFAS and National Shipbuilding Mission | - | - | - | 515.00 | Shipbuilding Financial Assistance Scheme
+Assistance to Ship Building, R&D | 149.25 | 365.00 | 195.00 | 340.00
+Grants to IWAI | 3.71 | 15.00 | 7.00 | 265.00 | Inland Waterways Authority of India
+Shipbuilding Development Scheme (SbDS) | - | - | - | 250.00
+Cargo Promotion Scheme (Jalvahak) | - | - | 13.00 | 30.00

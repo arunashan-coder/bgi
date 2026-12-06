@@ -1,0 +1,10 @@
+#DEMAND 92 | Ministry of Skill Development and Entrepreneurship | Skilling and labour
+#SRC Notes on Demands for Grants 2026-27, Demand No. 92 | Ministry of Finance (Budget Division) | https://www.indiabudget.gov.in/doc/eb/sbe92.pdf
+#SRC2 Modernisation of ITIs under PM-SETU: scheme-wise BE (1 Apr 2026) | PIB, Ministry of Skill Development and Entrepreneurship | https://pib.gov.in/PressReleasePage.aspx?PRID=2247753
+#VS X
+#TOTAL 2774.70 | 6100.10 | 2703.54 | 9885.80
+PM-SETU (ITI upgradation) | 0.01 | 3000.00 | 356.00 | 6140.50 | 2025-26 figures are for the New ITI Upgradation Scheme, which PM-SETU replaced
+Skill India Programme (PMKVY, Jan Shikshan Sansthan, PM-NAPS) | 2318.00 | 2700.00 | 2000.00 | 2800.00
+Integrated Scheme in Skilling Architecture | - | - | - | 600.00
+NCVET | 14.19 | 13.87 | 12.80 | 16.00 | National Council for Vocational Education and Training
+Strengthening of Infrastructure for Institutional Training | 17.89 | 49.90 | 11.00 | 0.00

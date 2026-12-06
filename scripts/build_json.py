@@ -18,7 +18,7 @@ process.stdout.write(JSON.stringify(ctx.window.BGI));
 """
 
 def load():
-    extra = [str(ROOT / "data" / f) for f in ("bgi-cabinets.js", "bgi-officials.js")]
+    extra = [str(ROOT / "data" / f) for f in ("bgi-cabinets.js", "bgi-officials.js", "bgi-schemelines.js")]
     r = subprocess.run(["node", "-e", JS, str(SRC), *extra], capture_output=True, text=True)
     if r.returncode:
         sys.exit("Could not evaluate data file: " + r.stderr)

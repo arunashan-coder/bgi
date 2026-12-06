@@ -1,0 +1,10 @@
+#DEMAND 48 | Ministry of Heavy Industries | Manufacturing and industry
+#SRC Notes on Demands for Grants 2026-27, Demand No. 48 | Ministry of Finance (Budget Division) | https://www.indiabudget.gov.in/doc/eb/sbe48.pdf
+#VS P
+#TOTAL 2647.97 | 7680.23 | 5293.85 | 7939.90
+PLI for Automobiles and Auto Components | 325.35 | 2818.85 | 2091.26 | 5939.87
+PM E-DRIVE | 993.05 | 4000.00 | 1300.00 | 1500.00
+Construction and Infrastructure Equipment scheme | - | - | - | 200.00
+Capital Goods competitiveness scheme | 171.62 | 120.00 | 120.00 | 125.36
+PLI for ACC Battery Storage | 12.28 | 155.76 | 13.31 | 86.01
+PM-eBus Sewa (Payment Security Mechanism) | 4.92 | 510.00 | 510.00 | 12.00

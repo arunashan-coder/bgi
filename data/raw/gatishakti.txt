@@ -1,0 +1,15 @@
+#SRC a | Five Years of PM GatiShakti: Transforming India's Infrastructure Planning (PIB backgrounder, 12 Oct 2026) | PIB, Ministry of Commerce and Industry | https://pib.gov.in/PressReleasePage.aspx?PRID=2322164
+#SRC b | PM GatiShakti completes five years; NPG evaluated 421 projects worth Rs 20.23 lakh crore in 2026 | Indian Shipping News | https://indiashippingnews.com/?p=98611
+#SRC c | Lok Sabha unstarred question 2827 on the PM GatiShakti District Master Plan | Ministry of Road Transport and Highways (Lok Sabha) | https://eparlib.sansad.in/bitstream/123456789/2985826/1/AU2827_6CGBet.pdf
+#SRC d | PM GatiShakti and logistics: three years (Oct 2024) | PIB | https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/oct/doc20241012415101.pdf
+Launch | 13 October 2021 | | a | P
+Coverage | 58 Central Ministries and Departments and all 36 States and UTs | 2026-10-12 | a | P
+Data layers on the National Master Plan | 23,493 | 2026-10-12 | a | C | The PIB backgrounder gives 23,493; the same week's official statement as reported by news outlets gives more than 1,800. The two figures probably count different things; treat with care.
+Projects evaluated by the Network Planning Group | 396 projects, about Rs 18.66 lakh crore | 2026-08-11 | a | P | NPG reviews logistics and connectivity projects of Rs 500 crore or more
+Projects sanctioned after NPG evaluation | 256 sanctioned, 198 under implementation | 2026-08-11 | a | P
+Projects evaluated in 2026 (reported) | 421 projects, Rs 20.23 lakh crore | 2026-10 | b | S
+ULIP integration | 46 government systems across 12 Central Ministries through 142 APIs | 2026-07 | a | P | Unified Logistics Interface Platform
+Datasets on the PM GatiShakti public platform | 230 approved datasets | 2026-10-12 | a | P
+Officers trained (GatiShakti Vishwavidyalaya) | more than 2.4 lakh | 2026-07 | a | P
+District Master Plan portal | Trial launch 15 October 2024 in 27 aspirational districts | 2024-10-15 | c | P | Current district coverage not confirmed from a primary source
+State Logistics Policies notified | 26 States and UTs | 2024-10 | d | O | Count from Oct 2024; not re-checked

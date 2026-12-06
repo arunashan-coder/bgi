@@ -1,6 +1,6 @@
 {
  "project": "Bharat Governance Intelligence",
- "phase": "3b complete (state cabinets for all 31 legislatures; secretariat officials for 25 States/UTs)",
+ "phase": "3c complete (scheme budget lines, PM GatiShakti figures, state single-window portals)",
  "baseline": "2026-12-06",
  "session_log": [
   {
@@ -45,6 +45,17 @@
     "State Ministers page with portfolio search across states",
     "Validator extended to 1,775 checks"
    ]
+  },
+  {
+   "date": "2026-12-06 (session 5)",
+   "done": [
+    "95 scheme budget lines in 12 Union demands from the Notes on Demands for Grants 2026-27 (Railways from PRS), in data/raw/schemelines, built by scripts/build_schemelines.py",
+    "Demand totals reconciled with ministry allocations",
+    "PM GatiShakti aggregate figures (PIB backgrounder, 12 Oct 2026) with one conflict flagged",
+    "Verified single-window portals for 9 priority states",
+    "Scheme Budget Lines and Gati Shakti and Portals pages",
+    "Repository on GitHub (arunashan-coder/bgi); Cloudflare Workers Builds deploys from main; weekly scheduled update opens pull requests"
+   ]
   }
  ],
  "verified_as_of": {
@@ -72,15 +83,7 @@
    "tool": "official who's who pages and GAD orders"
   },
   {
-   "step": "Refresh stale cabinets: Tripura, Manipur, Puducherry portfolios, Rajasthan ranks",
-   "tool": "state cabinet notifications"
-  },
-  {
    "step": "Reload Union council after the reshuffle",
-   "tool": "manual research"
-  },
-  {
-   "step": "State cabinets with portfolios: GJ, TG, AP, TN, KA, KL, UP, HR, RJ, OD, WB",
    "tool": "manual research"
   },
   {
@@ -88,8 +91,12 @@
    "tool": "scripts/ingest.py members_csv"
   },
   {
-   "step": "Cloudflare Functions + D1 backend for CRM sync and scheduled alerts",
-   "tool": "Phase 5 design in docs/ARCHITECTURE.md"
+   "step": "Scheme lines for remaining demands (Textiles, Food Processing, Agriculture, Jal Shakti, Housing and Urban Affairs); GJ, KA, AP portals",
+   "tool": "indiabudget.gov.in Notes on Demands for Grants"
+  },
+  {
+   "step": "Phase 4: GeM and CPPP tenders, awarded contracts, PSU profiles",
+   "tool": "docs/ARCHITECTURE.md"
   }
  ],
  "priority_states": [
@@ -125,6 +132,6 @@
   ],
   "foundation_only": "all other States and UTs"
  },
- "hosting": "Cloudflare Pages (from Dec 2026). Build with scripts/build_site.py; keep later phases on Cloudflare services (Functions, D1, R2, Cron, Access).",
+ "hosting": "GitHub arunashan-coder/bgi; Cloudflare Workers Builds (Worker bgi) deploys dist/ from main via wrangler.jsonc; weekly scheduled update opens pull requests.",
  "last_update": "2026-12-06"
 }
