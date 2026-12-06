@@ -1,31 +1,68 @@
 # BGI scheduled update procedure
 
-This is the runbook a scheduled update run follows. Every run starts fresh, so it reads this file first.
+This is the runbook the Monday morning run follows. Every run starts fresh, so it reads this file first. The window to check is from `last_update` in data/progress_manifest.json to today.
 
 ## Rules that never change
 
 - Never invent data. Every new or changed record needs a source with a URL, a publisher and a date, and a verification code (P, X, O, S, D, R, C) as defined in docs/METHODOLOGY.md.
-- Primary sources (government orders, gazettes, official directories) outrank news. A news-only change is coded S, never P or X.
-- If a change is reported but not confirmed (for example, an officer "named" or "likely"), record it as PENDING in the raw file, not as fact.
+- Primary sources (government orders, gazettes, official directories, PIB, ECI, Lok Sabha and Rajya Sabha sites, state assembly sites) outrank news. A news-only change is coded S, never P or X.
+- If a change is reported but not confirmed (an officer "named", a reshuffle "likely"), record it as PENDING or as an upcoming item, not as fact.
 - No em dashes and no exclamation marks in any text. Restrained tone.
 - Only the files that scripts/build_site.py copies are public. Docs, scripts, raw files and db stay in the private repository.
-- Never push to main. Every run works on a new branch and opens a pull request for the owner to review.
+- Never push to main. Every run works on a branch named `update/YYYY-MM-DD` and opens a pull request for the owner to review.
+- Depth: the 12 priority states (MH, GJ, TG, AP, TN, KA, KL, UP, HR, RJ, OD, WB, in data/progress_manifest.json) are checked in depth. All other States and UTs are checked for headline changes only (Governor, CM, cabinet, Chief Secretary, elections).
 
-## Steps
+## The weekly checklist
 
-1. Create a branch named `update/YYYY-MM-DD`.
-2. Search for changes since the date in data/progress_manifest.json (`last_update`):
-   - IAS transfers and postings for each State and UT, Chief Secretary changes, retirements and extensions;
-   - Council of Ministers changes: swearing-in, resignations, portfolio reallocations, new governments;
-   - Union Cabinet changes;
-   - anything listed under PENDING in data/raw/officials/*.txt, to confirm or drop it.
-   Prefer state GAD or DoPT orders, state government who's-who pages and gazettes. Use news aggregators only to find leads.
-3. Edit the raw files only:
+Work through every section. For each one, record in the run notes either the changes found or "checked, no change".
+
+### A. Dated items in the dataset (always first)
+1. Every entry in `B.upcoming` (data/bgi-data.js) whose date has passed or falls in the window: confirm what happened, then move it to `B.events` with its source, or update it if it slipped.
+2. Every `open_checks` item in data/progress_manifest.json: resolve it or note why it is still open.
+3. Every `#PENDING` line in data/raw/officials/*.txt: confirm, update or drop.
+4. Every official whose tenure note (`retire`) falls in the window or the next 30 days: check for retirement, extension or successor.
+
+### B. Union government
+1. Union Council of Ministers: swearing-in, resignations, portfolio changes (President's Secretariat and PIB notifications; pmindia.gov.in council list).
+2. Cabinet and CCEA decisions announced through PIB in the window that touch the priority sectors: logistics, ports and shipping, railways, roads, civil aviation, trade and exports, MSME, skills and employment, electronics and IT, manufacturing and PLI, higher education. Record new schemes or approved outlays in `B.schemes` with status "Approved by Cabinet".
+3. Appointments Committee of the Cabinet: Secretaries appointed to the ministries above (DoPT ACC orders).
+4. Parliament: session dates, bills passed or introduced in the priority sectors, and the state ratification count for the 132nd Amendment.
+5. Governors and Lieutenant Governors: appointments and transfers (President's Secretariat).
+
+### C. States and UTs
+1. Chief Ministers, Deputy CMs and governments: resignations, swearing-in, President's Rule, floor tests.
+2. Councils of ministers: expansions, resignations, dismissals and portfolio reallocations. Prefer the state gazette or the Governor's notification.
+3. Chief Secretaries: appointments, additional charge, extensions, retirements (all 36).
+4. Senior secretariat (priority states in depth): transfers and postings of ACS, Principal Secretaries and Secretaries in industries, finance, planning, transport, ports, skills, IT, MSME and the CM's office, and heads of industrial development bodies (MIDC, GIDC, TSIIC and their equivalents).
+5. Elections: ECI schedules announced, by-election results, and changes in assembly strength.
+
+### D. Money
+1. State budgets: if any state presented a budget, supplementary demands or a vote on account in the window, add or update its `state_finance` profile from the budget documents or the PRS analysis. Peak season is February to March.
+2. Union: supplementary demands for grants, mid-year review, revised estimates (from the next Union Budget), and any official release that changes a scheme figure in data/raw/schemelines.
+3. Major sanctioned outlays announced for the priority sectors (Cabinet approvals, Network Planning Group recommendations).
+
+### E. Policy and development
+1. New or amended state policies in the priority states: logistics, industrial, IT, export, MSME, skilling, EV and warehousing policies; state logistics plans. Use the state gazette or the department's order where possible.
+2. PM GatiShakti: Network Planning Group meetings and recommendations, new aggregate figures from PIB, ULIP and National Logistics Policy updates; update data/raw/gatishakti.txt with date and source.
+3. State single-window portals: try once more for Gujarat, Karnataka and Andhra Pradesh; record any that can now be verified.
+
+### F. Opportunity radar
+1. For each proposal in `B.opportunities`, look for new evidence in the window: a policy, a budget line, an appointment or an announcement that strengthens or weakens it. Add the source to the proposal and note the change; do not change scores without saying why.
+2. List any new development that fits Softlink, Softlink Academy or KVF areas (logistics technology, customs and trade compliance, port community systems, skilling and academic partnerships, MSME digitisation) as a lead in the pull request body. Leads are not added to the dataset until the owner approves them.
+
+### G. Data health (first Monday of each month only)
+1. Open a sample of 20 source URLs across the registry; record dead links and look for the current official location.
+2. Records coded O or R that are more than 90 days old in the priority states: re-check and upgrade or leave with a note.
+3. Re-run the full checklist for the non-priority states at the same depth as the priority states, one region per month in rotation (North, South, East and North East, West and Central).
+
+## Editing and building
+
+1. Edit the raw files only:
    - data/raw/cabinets/XX.txt for ministers (update #ASOF and #VS);
    - data/raw/officials/XX.txt for secretariat officials (add #SRC lines, update posts and dates);
-   - data/bgi-data.js only for Chief Secretaries, events and upcoming dates, and only by editing the existing records;
-   - data/raw/schemelines, gatishakti.txt and portals.txt only when a new official figure is published (revised estimates, a new PIB release); budget lines do not change week to week.
-4. Rebuild and check:
+   - data/bgi-data.js for Chief Secretaries, Union ministers, Governors and CMs, events, upcoming dates, schemes, opportunities and state finance, editing existing records rather than appending duplicates;
+   - data/raw/schemelines, gatishakti.txt and portals.txt only when a new official figure is published.
+2. Rebuild and check:
    ```
    python3 scripts/build_cabinets.py
    python3 scripts/build_officials.py
@@ -35,5 +72,15 @@ This is the runbook a scheduled update run follows. Every run starts fresh, so i
    python3 scripts/build_site.py
    ```
    `validate.py` must report 0 failed. Check that no em dash has entered any file: `grep -rlP '\x{2014}' data assets index.html` must print nothing.
-5. Update data/progress_manifest.json `last_update` to today and add a one-line entry describing the run.
-6. Commit with a message listing the states touched, push the branch and open a pull request. The pull request body lists every change as: state, person, old value, new value, source, verification code. A second section lists leads that could not be confirmed. If nothing changed, do not open a pull request; report "no confirmed changes" with the leads checked.
+3. Update data/progress_manifest.json: set `last_update` to today, add a session_log entry, and update `open_checks` and `verified_as_of`.
+
+## Reporting
+
+1. If there are confirmed changes: commit with a message listing the states touched, push the branch and open a pull request. The body has these sections:
+   - Summary: number of changes by section (A to G).
+   - Changes: one row each with state or ministry, person or item, old value, new value, source, verification code.
+   - Leads not confirmed: what was reported, where, and what would confirm it.
+   - Opportunity leads: new developments relevant to Softlink, Softlink Academy or KVF, each with a source.
+   - Coming up in the next 30 days: dated items from `B.upcoming` and newly announced dates.
+   - Checked with no change: the sections and states covered.
+2. If nothing changed: open no pull request. End the run with the same report (leads, opportunity leads, coming up, checked with no change) as the final message, so the owner still gets the weekly digest.
