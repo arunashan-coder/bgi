@@ -9,7 +9,7 @@ This is the runbook the Monday morning run follows. Every run starts fresh, so i
 - If a change is reported but not confirmed (an officer "named", a reshuffle "likely"), record it as PENDING or as an upcoming item, not as fact.
 - No em dashes and no exclamation marks in any text. Restrained tone.
 - Only the files that scripts/build_site.py copies are public. Docs, scripts, raw files and db stay in the private repository.
-- Never push to main. Every run works on a branch named `update/YYYY-MM-DD` and opens a pull request for the owner to review.
+- Publishing is automatic, but only through the checks in "Checks before publishing" below. Work on a branch named `update/YYYY-MM-DD`; merge into main only when every check passes. Anything that fails a check is held back for the owner, never published.
 - Depth: the 12 priority states (MH, GJ, TG, AP, TN, KA, KL, UP, HR, RJ, OD, WB, in data/progress_manifest.json) are checked in depth. All other States and UTs are checked for headline changes only (Governor, CM, cabinet, Chief Secretary, elections).
 
 ## The weekly checklist
@@ -48,7 +48,7 @@ Work through every section. For each one, record in the run notes either the cha
 
 ### F. Opportunity radar
 1. For each proposal in `B.opportunities`, look for new evidence in the window: a policy, a budget line, an appointment or an announcement that strengthens or weakens it. Add the source to the proposal and note the change; do not change scores without saying why.
-2. List any new development that fits Softlink, Softlink Academy or KVF areas (logistics technology, customs and trade compliance, port community systems, skilling and academic partnerships, MSME digitisation) as a lead in the pull request body. Leads are not added to the dataset until the owner approves them.
+2. List any new development that fits Softlink, Softlink Academy or KVF areas (logistics technology, customs and trade compliance, port community systems, skilling and academic partnerships, MSME digitisation) as an opportunity lead in the digest. Leads are not added to the dataset until the owner approves them.
 
 ### G. Data health (first Monday of each month only)
 1. Open a sample of 20 source URLs across the registry; record dead links and look for the current official location.
@@ -62,25 +62,44 @@ Work through every section. For each one, record in the run notes either the cha
    - data/raw/officials/XX.txt for secretariat officials (add #SRC lines, update posts and dates);
    - data/bgi-data.js for Chief Secretaries, Union ministers, Governors and CMs, events, upcoming dates, schemes, opportunities and state finance, editing existing records rather than appending duplicates;
    - data/raw/schemelines, gatishakti.txt and portals.txt only when a new official figure is published.
-2. Rebuild and check:
+2. Keep a change list as you go (data/runs/YYYY-MM-DD.md): one row per change with the item, old value, new value, source URL and the exact sentence in the source that supports it.
+3. Rebuild:
    ```
    python3 scripts/build_cabinets.py
    python3 scripts/build_officials.py
    python3 scripts/build_schemelines.py
-   python3 scripts/validate.py
    python3 scripts/build_json.py
    python3 scripts/build_site.py
    ```
-   `validate.py` must report 0 failed. Check that no em dash has entered any file: `grep -rlP '\x{2014}' data assets index.html` must print nothing.
-3. Update data/progress_manifest.json: set `last_update` to today, add a session_log entry, and update `open_checks` and `verified_as_of`.
+
+## Checks before publishing
+
+Every check must pass. Do them in this order.
+
+1. **Self-check.** Re-read every row of the change list against its source sentence. Fix or undo anything that does not match exactly (names, dates, posts, figures).
+2. **Second-pass source check (independent).** Start a separate subagent that has not seen your work. Give it only the change list (item, new value, source URL). It opens every source again and answers, for each row, "confirmed", "not confirmed" or "source unreachable". Undo every change that is not confirmed, and record it under "Held" in the run notes. Changes to a Chief Minister, Governor, Union minister or Chief Secretary must be confirmed by an official source in this pass.
+3. **Validator.** `python3 scripts/validate.py` must report 0 failed.
+4. **Change guard.** `git fetch origin main` then `python3 scripts/guard.py origin/main` must print "OK to publish". It blocks: shrinking datasets, removed or altered sources, records without sources, high-impact changes without an official source, more than 60 changed records in one run, em dashes, exclamation marks and confidential names in public data. If it blocks, undo the blocked changes (keep them on a separate branch `hold/YYYY-MM-DD`), rebuild, and run checks 3 and 4 again.
+5. **Load check.** Evaluate the built data with Node (scripts/build_json.py does this) and confirm the counts in the report are in line with last week. If Playwright is available, open dist/index.html and confirm the overview, a priority state page and the Scheme Budget Lines page render without errors.
+6. **Hygiene.** `grep -rlP '\x{2014}' data assets index.html` prints nothing.
+
+## Publishing
+
+1. Update data/progress_manifest.json: set `last_update` to today, add a session_log entry, and update `open_checks` and `verified_as_of`. Commit the run notes in data/runs/.
+2. Tag the current main as a restore point: `git tag pre-update-YYYY-MM-DD origin/main`.
+3. Merge the update branch into main, then push main and the tag. Cloudflare runs the validator again before it deploys; if that fails, the live site stays on the previous version.
+4. If anything was held, push `hold/YYYY-MM-DD` and open a pull request for it, listing each held change and why it was held. Nothing on that branch goes live unless the owner merges it.
+5. If nothing changed, publish nothing.
+
+To undo a published update: `git push origin pre-update-YYYY-MM-DD:main --force-with-lease` restores the previous data, and Cloudflare redeploys it. Put this line in every digest that published something.
 
 ## Reporting
 
-1. If there are confirmed changes: commit with a message listing the states touched, push the branch and open a pull request. The body has these sections:
-   - Summary: number of changes by section (A to G).
-   - Changes: one row each with state or ministry, person or item, old value, new value, source, verification code.
-   - Leads not confirmed: what was reported, where, and what would confirm it.
-   - Opportunity leads: new developments relevant to Softlink, Softlink Academy or KVF, each with a source.
-   - Coming up in the next 30 days: dated items from `B.upcoming` and newly announced dates.
-   - Checked with no change: the sections and states covered.
-2. If nothing changed: open no pull request. End the run with the same report (leads, opportunity leads, coming up, checked with no change) as the final message, so the owner still gets the weekly digest.
+End every run with a weekly digest, short enough to read on a phone:
+- Published: number of changes by section (A to G), and the main ones in one line each.
+- Held for you: changes that failed a check, with the reason and the pull request link.
+- Leads not confirmed: what was reported, where, and what would confirm it.
+- Opportunity leads: new developments relevant to Softlink, Softlink Academy or KVF, each with a source.
+- Coming up in the next 30 days.
+- Checked with no change: the sections and states covered.
+- The undo line, if anything was published.
