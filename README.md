@@ -67,5 +67,5 @@ No API keys exist anywhere in the frontend.
 
 ## Hosting and updates
 
-- Cloudflare Pages builds from this repository's main branch. Build command: `python3 scripts/validate.py && python3 scripts/build_site.py`. Output directory: `dist`. A failed validation stops the deploy.
+- Cloudflare (Worker named bgi, Workers Builds) builds from this repository's main branch. Build command: `python3 scripts/validate.py && python3 scripts/build_site.py`. Deploy command: `npx wrangler deploy`, which serves `dist/` as static assets per wrangler.jsonc. Root directory: empty. A failed validation stops the deploy.
 - A scheduled update run follows docs/UPDATE_PROCEDURE.md and opens a pull request. Merging it publishes the change.
