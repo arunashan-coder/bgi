@@ -90,8 +90,8 @@ Every check must pass. Do them in this order.
 3. Merge the update branch into main, then push main and the tag. Cloudflare runs the validator again before it deploys; if that fails, the live site stays on the previous version.
 4. If anything was held, push `hold/YYYY-MM-DD` and open a pull request for it, listing each held change and why it was held. Nothing on that branch goes live unless the owner merges it.
 5. If nothing changed, publish nothing.
-6. **Live check.** About five minutes after pushing main, open https://bgi.ashan-arun.workers.dev/data/bgi-data.js and confirm it contains today's `lastRefresh` date, then open https://bgi.ashan-arun.workers.dev/ and confirm it loads. Try again after ten more minutes if it does not. If the live site still shows the old date, report "Published to GitHub but not live: check the Cloudflare build log" at the top of the digest.
-7. **Weekly site health, even with no changes:** open the live site once and report in the digest whether it loaded.
+6. **Live check.** The live site sits behind Cloudflare Access (owner login), so the run cannot read its pages. About five minutes after pushing main, open https://bgi.ashan-arun.workers.dev/ : a redirect to a cloudflareaccess.com login page means the site is up and protected; an error page or a site that opens without a login means something is wrong, and the digest must say so at the top ("Site down" or "Site no longer protected by login"). Confirm the deploy itself from the build result in GitHub (commit status or check run on main) where available.
+7. **Weekly site health, even with no changes:** open the live site once and report in the digest whether it showed the login page as expected.
 
 To undo a published update: `git push origin pre-update-YYYY-MM-DD:main --force-with-lease` restores the previous data, and Cloudflare redeploys it. Put this line in every digest that published something.
 
