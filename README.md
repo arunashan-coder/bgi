@@ -67,5 +67,7 @@ No API keys exist anywhere in the frontend.
 
 ## Hosting and updates
 
+- Live site: https://bgi.ashan-arun.workers.dev/
+
 - Cloudflare (Worker named bgi, Workers Builds) builds from this repository's main branch. Build command: `python3 scripts/validate.py && python3 scripts/build_site.py`. Deploy command: `npx wrangler deploy`, which serves `dist/` as static assets per wrangler.jsonc. Root directory: empty. A failed validation stops the deploy.
 - A weekly scheduled run follows docs/UPDATE_PROCEDURE.md and publishes automatically after a self-check, an independent second-pass source check, the validator and scripts/guard.py. Changes that fail any check are held on a hold/ branch with a pull request. Each run tags a restore point (pre-update-YYYY-MM-DD).

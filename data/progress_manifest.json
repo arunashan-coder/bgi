@@ -132,6 +132,6 @@
   ],
   "foundation_only": "all other States and UTs"
  },
- "hosting": "GitHub arunashan-coder/bgi; Cloudflare Workers Builds (Worker bgi) deploys dist/ from main via wrangler.jsonc; weekly scheduled update opens pull requests.",
+ "hosting": "Live at https://bgi.ashan-arun.workers.dev/ . GitHub arunashan-coder/bgi; Cloudflare Workers Builds (Worker bgi) deploys dist/ from main via wrangler.jsonc; weekly scheduled run publishes automatically after layered checks.",
  "last_update": "2026-12-06"
 }

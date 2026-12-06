@@ -85,11 +85,13 @@ Every check must pass. Do them in this order.
 
 ## Publishing
 
-1. Update data/progress_manifest.json: set `last_update` to today, add a session_log entry, and update `open_checks` and `verified_as_of`. Commit the run notes in data/runs/.
+1. Set `lastRefresh` in `B.meta` (data/bgi-data.js) to today's date; the live check below looks for it. Update data/progress_manifest.json: set `last_update` to today, add a session_log entry, and update `open_checks` and `verified_as_of`. Commit the run notes in data/runs/.
 2. Tag the current main as a restore point: `git tag pre-update-YYYY-MM-DD origin/main`.
 3. Merge the update branch into main, then push main and the tag. Cloudflare runs the validator again before it deploys; if that fails, the live site stays on the previous version.
 4. If anything was held, push `hold/YYYY-MM-DD` and open a pull request for it, listing each held change and why it was held. Nothing on that branch goes live unless the owner merges it.
 5. If nothing changed, publish nothing.
+6. **Live check.** About five minutes after pushing main, open https://bgi.ashan-arun.workers.dev/data/bgi-data.js and confirm it contains today's `lastRefresh` date, then open https://bgi.ashan-arun.workers.dev/ and confirm it loads. Try again after ten more minutes if it does not. If the live site still shows the old date, report "Published to GitHub but not live: check the Cloudflare build log" at the top of the digest.
+7. **Weekly site health, even with no changes:** open the live site once and report in the digest whether it loaded.
 
 To undo a published update: `git push origin pre-update-YYYY-MM-DD:main --force-with-lease` restores the previous data, and Cloudflare redeploys it. Put this line in every digest that published something.
 
