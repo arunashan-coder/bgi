@@ -14,12 +14,12 @@ Generated 2026-12-07 from data/bgi-data.js (baseline 2026-12-06).
 | Union ministry allocations | 55 | all demands | BE 2026-27 |
 | Union scheme lines (priority ministries) | 95 lines in 12 demands | priority sectors | Notes on Demands for Grants 2026-27; Railways from PRS |
 | State investment single windows | 9 | 12 priority states | GJ, KA, AP not verified |
-| Senior officials | 317 | n/a | Maharashtra in depth; Chief Secretaries or Advisers for 35 of 36 States/UTs |
+| Senior officials | 318 | n/a | Maharashtra in depth; Chief Secretaries or Advisers for 36 of 36 States/UTs |
 | State councils of ministers | 31 | 31 | Maharashtra plus 30 others; 607 ministers |
 | Election-time seat tallies | 31 | 31 | One per legislature |
 | Schemes, policies, laws | 14 | catalogue | Priority sectors only |
 | Projects, tenders, contracts, PSUs, audits | 0 | n/a | Not collected |
-| Sources | 330 | n/a | |
+| Sources | 334 | n/a | |
 
 ## Verification status of records
 
@@ -27,10 +27,10 @@ Generated 2026-12-07 from data/bgi-data.js (baseline 2026-12-06).
 |---|---|
 | Official, possibly outdated | 31 |
 | Primary official | 58 |
-| Secondary only | 237 |
+| Secondary only | 238 |
 | Cross-verified | 77 |
 
-## Checks: 1970 passed, 0 failed, 0 flagged
+## Checks: 1975 passed, 0 failed, 0 flagged
 
 
 All other checks passed.
