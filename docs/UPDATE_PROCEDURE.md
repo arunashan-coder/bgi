@@ -87,7 +87,7 @@ Every check must pass. Do them in this order.
 
 1. Set `lastRefresh` in `B.meta` (data/bgi-data.js) to today's date; the live check below looks for it. Update data/progress_manifest.json: set `last_update` to today, add a session_log entry, and update `open_checks` and `verified_as_of`. Commit the run notes in data/runs/.
 2. Tag the current main as a restore point: `git tag pre-update-YYYY-MM-DD origin/main`.
-3. Merge the update branch into main, then push main and the tag. Cloudflare runs the validator again before it deploys; if that fails, the live site stays on the previous version.
+3. Merge the update branch into main, then push main and the tag (`git push origin main pre-update-YYYY-MM-DD`). Confirm the tag exists with `git ls-remote --tags origin`; the 2026-12-07 run missed this step. Cloudflare runs the validator again before it deploys; if that fails, the live site stays on the previous version.
 4. If anything was held, push `hold/YYYY-MM-DD` and open a pull request for it, listing each held change and why it was held. Nothing on that branch goes live unless the owner merges it.
 5. If nothing changed, publish nothing.
 6. **Live check.** The live site sits behind Cloudflare Access (owner login), so the run cannot read its pages. About five minutes after pushing main, open https://bgi.ashan-arun.workers.dev/ : a redirect to a cloudflareaccess.com login page means the site is up and protected; an error page or a site that opens without a login means something is wrong, and the digest must say so at the top ("Site down" or "Site no longer protected by login"). Confirm the deploy itself from the build result in GitHub (commit status or check run on main) where available.
