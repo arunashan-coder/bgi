@@ -2,7 +2,7 @@
  "meta": {
   "version": "0.3.2-phase3c",
   "baseline": "2026-12-06",
-  "lastRefresh": "2026-12-06",
+  "lastRefresh": "2026-12-07",
   "refreshMode": "manual research session (no scheduled ingestion is running)",
   "vsLabels": {
    "P": "Primary official",
@@ -1047,6 +1047,27 @@
    "t": "Assembly polls 2022: final result and vote share in 5 states",
    "pub": "The Quint",
    "url": "https://www.thequint.com/elections/assembly-polls-2022-final-result-parties-vote-share-in-5-states-up-goa-manipur-uttarakhand-punjab",
+   "typ": "news"
+  },
+  {
+   "id": "S500",
+   "t": "Women's Reservation: 7 NDA-ruled states call special assembly sessions to ratify the 132nd Amendment (6 Dec 2026)",
+   "pub": "Outlook",
+   "url": "https://www.outlookindia.com/national/seven-nda-ruled-states-call-special-assembly-sessions-to-ratify-womens-reservation-bill",
+   "typ": "news"
+  },
+  {
+   "id": "S501",
+   "t": "Dhal Singh Bisen takes oath as Uttarakhand Governor (19 Oct 2026)",
+   "pub": "GKToday",
+   "url": "https://www.gktoday.in/dhal-singh-bisen-takes-oath-as-uttarakhand-governor/",
+   "typ": "news"
+  },
+  {
+   "id": "S502",
+   "t": "Anand Bardhan takes charge as chief secretary of Uttarakhand (31 Mar 2025)",
+   "pub": "ThePrint (PTI)",
+   "url": "https://theprint.in/india/anand-bardhan-takes-charge-as-chief-secretary-of-uttarakhand/2573055",
    "typ": "news"
   },
   {
@@ -4243,7 +4264,7 @@
    "n": "Uttarakhand",
    "t": "S",
    "head": "Dhal Singh Bisen",
-   "headSince": "Appointed 12 Oct 2026",
+   "headSince": "2026-10-19",
    "cm": "Pushkar Singh Dhami",
    "party": "BJP",
    "alliance": "NDA",
@@ -4255,6 +4276,7 @@
    "src": [
     "S07",
     "S08",
+    "S501",
     "S129"
    ],
    "vs": "S",
@@ -6978,15 +7000,16 @@
    "batch": 1992,
    "cadre": "Uttarakhand",
    "post": "Chief Secretary, Government of Uttarakhand",
-   "since": null,
+   "since": "2025-03-31",
    "prev": [],
    "retire": null,
    "gov": "UK",
    "src": [
-    "S111"
+    "S111",
+    "S502"
    ],
    "vs": "S",
-   "note": "Reference list only; start date not sourced."
+   "note": "Took charge on 31 Mar 2025 (PTI report)."
   },
   {
    "id": "O24",
@@ -11114,6 +11137,12 @@
   ]
  ],
  "upcoming": [
+  [
+   "2026-12-07",
+   "IN",
+   "Special assembly sittings to ratify the 132nd Amendment reported for 7 to 11 Dec: Assam, Manipur and Bihar on 7 Dec, Chhattisgarh on 9 Dec, Gujarat on 10 Dec, Sikkim and Goa on 11 Dec",
+   "S500"
+  ],
   [
    "2026-12-15",
    "IN",

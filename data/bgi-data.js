@@ -8,7 +8,7 @@ window.BGI = {
 meta: {
   version: "0.3.0-phase3",
   baseline: "2026-12-06",
-  lastRefresh: "2026-12-06",
+  lastRefresh: "2026-12-07",
   refreshMode: "manual research session (no scheduled ingestion is running)",
   vsLabels: {P:"Primary official", X:"Cross-verified", O:"Official, possibly outdated", S:"Secondary only", D:"Derived", R:"Reference, re-check pending", C:"Conflicting"}
 },
@@ -185,7 +185,7 @@ states: [
  {id:"PB",n:"Punjab",t:"S",head:"Gulab Chand Kataria",cm:"Bhagwant Mann",party:"AAP",alliance:"None",cmSince:"2022-03-16",seats:117,last:"2022-02",next:"early 2027 (term-based)",depth:"foundation",src:["S08","S09"],vs:"S"},
  {id:"SK",n:"Sikkim",t:"S",head:"Dushyant Gautam",headSince:"Appointed 12 Oct 2026",cm:"Prem Singh Tamang",party:"SKM",alliance:"NDA (NEDA)",cmSince:"2019-05-27",seats:32,last:"2024-04",next:"2029 (term-based)",depth:"foundation",src:["S07","S08"],vs:"S"},
  {id:"TR",n:"Tripura",t:"S",head:"N. Indrasena Reddy",cm:"Manik Saha",party:"BJP",alliance:"NDA",cmSince:"2022-05-15",seats:60,last:"2023-02",next:"early 2028 (term-based)",depth:"foundation",src:["S08","S09"],vs:"S"},
- {id:"UK",n:"Uttarakhand",t:"S",head:"Dhal Singh Bisen",headSince:"Appointed 12 Oct 2026",cm:"Pushkar Singh Dhami",party:"BJP",alliance:"NDA",cmSince:"2021-07-04",seats:70,last:"2022-02",next:"early 2027 (term-based)",depth:"foundation",src:["S07","S08"],vs:"S"},
+ {id:"UK",n:"Uttarakhand",t:"S",head:"Dhal Singh Bisen",headSince:"2026-10-19",cm:"Pushkar Singh Dhami",party:"BJP",alliance:"NDA",cmSince:"2021-07-04",seats:70,last:"2022-02",next:"early 2027 (term-based)",depth:"foundation",src:["S07","S08","S501"],vs:"S"},
  {id:"DL",n:"Delhi",t:"UL",head:"Taranjit Singh Sandhu (LG)",headSince:"2026-03-11",cm:"Rekha Gupta",party:"BJP",alliance:"NDA",cmSince:"2025-02-20",seats:70,last:"2025-02",next:"2030 (term-based)",depth:"foundation",src:["S06","S08"],vs:"X"},
  {id:"JK",n:"Jammu and Kashmir",t:"UL",head:"Manoj Sinha (LG)",cm:"Omar Abdullah",party:"JKNC",alliance:"INDIA",cmSince:"2024-10-16",dcm:["Surinder Kumar Choudhary"],seats:90,last:"2024-09",next:"2029 (term-based)",depth:"foundation",src:["S08","S09"],vs:"S"},
  {id:"PY",n:"Puducherry",t:"UL",head:"K. Kailashnathan (LG)",cm:"N. Rangaswamy",party:"AINRC",alliance:"NDA",cmSince:"2021-05-07",seats:30,last:"2026-04",next:"2031 (term-based)",depth:"foundation",tally:[["AINRC",12],["DMK",5],["BJP",4],["TVK",2],["INC",1],["LJK",1],["AIADMK",1],["NYMK",1],["IND",3]],tallyNote:"Election-time result (ECI), 30 elected seats; nominated members excluded.",src:["S08","S55","S44"],vs:"P"},
@@ -353,6 +353,7 @@ events: [
  ["2026-12-03","IN","Rajya Sabha passes the delimitation and women's reservation package, 177 to 65","S58"]
 ],
 upcoming: [
+ ["2026-12-07","IN","Special assembly sittings to ratify the 132nd Amendment reported for 7 to 11 Dec: Assam, Manipur and Bihar on 7 Dec, Chhattisgarh on 9 Dec, Gujarat on 10 Dec, Sikkim and Goa on 11 Dec","S500"],
  ["2026-12-15","IN","Union Council of Ministers reshuffle reported likely before this date (unconfirmed)","S60"],
  ["2026-12-20","GJ","Gujarat Chief Secretary Manoj Kumar Das due to retire; successor not announced","S61"],
  ["2026-12-31","HR","Haryana Chief Secretary Anurag Rastogi's extension ends","S68"],
@@ -485,7 +486,10 @@ coverage: [
     S("S136", "N-E states assembly election results 2023 (tables from ECI)", "Adda247", "https://www.adda247.com/upsc-exam/editorial-analysis-n-e-states-election-results-2023/amp/", "secondary"),
     S("S137", "NCT of Delhi partywise result, Feb 2025", "ECI", "https://results.eci.gov.in/ResultAcGenFeb2025", "official"),
     S("S138", "Himachal Pradesh partywise result, Dec 2022", "ECI", "https://results.eci.gov.in/ResultAcGenDec2022/partywiseresult-S08.htm", "official"),
-    S("S139", "Assembly polls 2022: final result and vote share in 5 states", "The Quint", "https://www.thequint.com/elections/assembly-polls-2022-final-result-parties-vote-share-in-5-states-up-goa-manipur-uttarakhand-punjab", "news")
+    S("S139", "Assembly polls 2022: final result and vote share in 5 states", "The Quint", "https://www.thequint.com/elections/assembly-polls-2022-final-result-parties-vote-share-in-5-states-up-goa-manipur-uttarakhand-punjab", "news"),
+    S("S500", "Women's Reservation: 7 NDA-ruled states call special assembly sessions to ratify the 132nd Amendment (6 Dec 2026)", "Outlook", "https://www.outlookindia.com/national/seven-nda-ruled-states-call-special-assembly-sessions-to-ratify-womens-reservation-bill", "news"),
+    S("S501", "Dhal Singh Bisen takes oath as Uttarakhand Governor (19 Oct 2026)", "GKToday", "https://www.gktoday.in/dhal-singh-bisen-takes-oath-as-uttarakhand-governor/", "news"),
+    S("S502", "Anand Bardhan takes charge as chief secretary of Uttarakhand (31 Mar 2025)", "ThePrint (PTI)", "https://theprint.in/india/anand-bardhan-takes-charge-as-chief-secretary-of-uttarakhand/2573055", "news")
   );
 
   /* ---- state budget profiles, 2026-27 BE, Rs crore ---- */
@@ -523,7 +527,7 @@ coverage: [
     O("CG", "Vikas Sheel", 1994, "Chhattisgarh", "Chief Secretary, Government of Chhattisgarh", "2025-09", null, ["S112"], "S", "Appointment cleared Sep 2025; formal notification not seen. Confirm current holder."),
     O("PB", "K.A.P. Sinha", 1992, "Punjab", "Chief Secretary, Government of Punjab", "2024-10-09", null, ["S113", "S114"], "X"),
     O("HP", "K.K. Pant", 1993, "Himachal Pradesh", "Chief Secretary (additional charge), Government of Himachal Pradesh", "2026-06-01", null, ["S100"], "S", "Additional charge after Sanjay Gupta retired on 31 May 2026; regular appointment not seen."),
-    O("UK", "Anand Bardhan", 1992, "Uttarakhand", "Chief Secretary, Government of Uttarakhand", null, null, ["S111"], "S", "Reference list only; start date not sourced."),
+    O("UK", "Anand Bardhan", 1992, "Uttarakhand", "Chief Secretary, Government of Uttarakhand", "2025-03-31", null, ["S111", "S502"], "S", "Took charge on 31 Mar 2025 (PTI report)."),
     O("JH", "Avinash Kumar", null, "Jharkhand", "Chief Secretary, Government of Jharkhand", "2025-09-30", null, ["S101"], "S"),
     O("GA", "V. Candavelou", 1997, "AGMUT", "Chief Secretary, Government of Goa", "2024-11-07", null, ["S110"], "X", "Confirmed by the Goa government secretaries page, 2026."),
     O("AS", "Ravi Kota", 1993, "Assam-Meghalaya", "Chief Secretary, Government of Assam", "2024-04-01", "Second extension to 30 Apr 2027", ["S102"], "S"),

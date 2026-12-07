@@ -1,6 +1,6 @@
 # Coverage and validation report
 
-Generated 2026-12-06 from data/bgi-data.js (baseline 2026-12-06).
+Generated 2026-12-07 from data/bgi-data.js (baseline 2026-12-06).
 
 ## Coverage
 
@@ -19,7 +19,7 @@ Generated 2026-12-06 from data/bgi-data.js (baseline 2026-12-06).
 | Election-time seat tallies | 31 | 31 | One per legislature |
 | Schemes, policies, laws | 14 | catalogue | Priority sectors only |
 | Projects, tenders, contracts, PSUs, audits | 0 | n/a | Not collected |
-| Sources | 327 | n/a | |
+| Sources | 330 | n/a | |
 
 ## Verification status of records
 
@@ -30,7 +30,7 @@ Generated 2026-12-06 from data/bgi-data.js (baseline 2026-12-06).
 | Secondary only | 237 |
 | Cross-verified | 77 |
 
-## Checks: 1968 passed, 0 failed, 0 flagged
+## Checks: 1970 passed, 0 failed, 0 flagged
 
 
 All other checks passed.
