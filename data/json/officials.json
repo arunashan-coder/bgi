@@ -584,19 +584,21 @@
  },
  {
   "id": "O35",
-  "name": "Shailendra Kumar",
+  "name": "Sajjan Singh Yadav",
   "svc": "IAS",
-  "batch": null,
+  "batch": 1995,
   "cadre": "AGMUT",
-  "post": "Chief Secretary (interim charge), UT of Jammu and Kashmir",
-  "since": "2026-11-02",
+  "post": "Chief Secretary, UT of Jammu and Kashmir",
+  "since": "2026-11-18",
   "prev": [],
-  "retire": "Holds charge until Sajjan Singh Yadav joins",
+  "retire": null,
   "gov": "JK",
   "src": [
-   "S104"
+   "S504",
+   "S503"
   ],
-  "vs": "S"
+  "vs": "X",
+  "note": "Appointment reported by All India Radio from the MHA order of 24 Oct 2026; taking charge on 18 Nov 2026 reported by Greater Kashmir. Shailendra Kumar held additional charge from 2 Nov 2026. Published on the owner's approval, 7 Dec 2026."
  },
  {
   "id": "O36",

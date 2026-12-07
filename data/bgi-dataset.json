@@ -1071,6 +1071,20 @@
    "typ": "news"
   },
   {
+   "id": "S503",
+   "t": "Sajjan Singh Yadav takes over as J&K's 34th Chief Secretary (19 Nov 2026)",
+   "pub": "Greater Kashmir",
+   "url": "https://www.greaterkashmir.com/governance/sajjan-singh-yadav-takes-over-as-jks-34th-cs-12821862",
+   "typ": "news"
+  },
+  {
+   "id": "S504",
+   "t": "MHA appoints 1995-batch IAS officer Sajjan Singh Yadav as J&K Chief Secretary (24 Oct 2026)",
+   "pub": "All India Radio News",
+   "url": "https://newsonair.gov.in/mha-appoints-1995-batch-ias-officer-sajjan-singh-yadav-as-jk-chief-secretary/",
+   "typ": "official-media"
+  },
+  {
    "id": "S140",
    "t": "Fourth N. Chandrababu Naidu ministry (Wikipedia mirror)",
    "pub": "Wikipedia (mirror)",
@@ -7193,19 +7207,21 @@
   },
   {
    "id": "O35",
-   "name": "Shailendra Kumar",
+   "name": "Sajjan Singh Yadav",
    "svc": "IAS",
-   "batch": null,
+   "batch": 1995,
    "cadre": "AGMUT",
-   "post": "Chief Secretary (interim charge), UT of Jammu and Kashmir",
-   "since": "2026-11-02",
+   "post": "Chief Secretary, UT of Jammu and Kashmir",
+   "since": "2026-11-18",
    "prev": [],
-   "retire": "Holds charge until Sajjan Singh Yadav joins",
+   "retire": null,
    "gov": "JK",
    "src": [
-    "S104"
+    "S504",
+    "S503"
    ],
-   "vs": "S"
+   "vs": "X",
+   "note": "Appointment reported by All India Radio from the MHA order of 24 Oct 2026; taking charge on 18 Nov 2026 reported by Greater Kashmir. Shailendra Kumar held additional charge from 2 Nov 2026. Published on the owner's approval, 7 Dec 2026."
   },
   {
    "id": "O36",

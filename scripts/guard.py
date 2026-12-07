@@ -58,7 +58,7 @@ def main():
     block, changes = [], []
     osrc = {s["id"]: s for s in old["sources"]}
     nsrc = {s["id"]: s for s in new["sources"]}
-    primary = {i for i, s in nsrc.items() if s.get("typ") == "primary"}
+    primary = {i for i, s in nsrc.items() if s.get("typ") in ("primary", "official")}
 
     def sources_ok(where, src, vs):
         if not src:

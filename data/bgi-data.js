@@ -489,7 +489,9 @@ coverage: [
     S("S139", "Assembly polls 2022: final result and vote share in 5 states", "The Quint", "https://www.thequint.com/elections/assembly-polls-2022-final-result-parties-vote-share-in-5-states-up-goa-manipur-uttarakhand-punjab", "news"),
     S("S500", "Women's Reservation: 7 NDA-ruled states call special assembly sessions to ratify the 132nd Amendment (6 Dec 2026)", "Outlook", "https://www.outlookindia.com/national/seven-nda-ruled-states-call-special-assembly-sessions-to-ratify-womens-reservation-bill", "news"),
     S("S501", "Dhal Singh Bisen takes oath as Uttarakhand Governor (19 Oct 2026)", "GKToday", "https://www.gktoday.in/dhal-singh-bisen-takes-oath-as-uttarakhand-governor/", "news"),
-    S("S502", "Anand Bardhan takes charge as chief secretary of Uttarakhand (31 Mar 2025)", "ThePrint (PTI)", "https://theprint.in/india/anand-bardhan-takes-charge-as-chief-secretary-of-uttarakhand/2573055", "news")
+    S("S502", "Anand Bardhan takes charge as chief secretary of Uttarakhand (31 Mar 2025)", "ThePrint (PTI)", "https://theprint.in/india/anand-bardhan-takes-charge-as-chief-secretary-of-uttarakhand/2573055", "news"),
+    S("S503", "Sajjan Singh Yadav takes over as J&K's 34th Chief Secretary (19 Nov 2026)", "Greater Kashmir", "https://www.greaterkashmir.com/governance/sajjan-singh-yadav-takes-over-as-jks-34th-cs-12821862", "news"),
+    S("S504", "MHA appoints 1995-batch IAS officer Sajjan Singh Yadav as J&K Chief Secretary (24 Oct 2026)", "All India Radio News", "https://newsonair.gov.in/mha-appoints-1995-batch-ias-officer-sajjan-singh-yadav-as-jk-chief-secretary/", "official-media")
   );
 
   /* ---- state budget profiles, 2026-27 BE, Rs crore ---- */
@@ -539,7 +541,7 @@ coverage: [
     O("AR", "Manish Kumar Gupta", 1991, "AGMUT", "Chief Secretary, Government of Arunachal Pradesh", "2024-09-16", null, ["S110"], "O"),
     O("TR", "Jitendra Kumar Sinha", 1996, "Tripura", "Chief Secretary, Government of Tripura", null, null, ["S115"], "X", "Also listed as Chief Secretary on the Tripura government senior officers page (undated, read Dec 2026)."),
     O("DL", "Rajeev Verma", 1992, "AGMUT", "Chief Secretary, Government of NCT of Delhi", "2025-10-01", null, ["S106"], "S"),
-    O("JK", "Shailendra Kumar", null, "AGMUT", "Chief Secretary (interim charge), UT of Jammu and Kashmir", "2026-11-02", "Holds charge until Sajjan Singh Yadav joins", ["S104"], "S"),
+    O("JK", "Sajjan Singh Yadav", 1995, "AGMUT", "Chief Secretary, UT of Jammu and Kashmir", "2026-11-18", null, ["S504", "S503"], "X", "Appointment reported by All India Radio from the MHA order of 24 Oct 2026; taking charge on 18 Nov 2026 reported by Greater Kashmir. Shailendra Kumar held additional charge from 2 Nov 2026. Published on the owner's approval, 7 Dec 2026."),
     O("PY", "Sharat Chauhan", 1994, "AGMUT", "Chief Secretary, Government of Puducherry", "2024-02-14", null, ["S110"], "X", "Confirmed by the Puducherry government secretaries page and 2026 government orders."),
     O("LA", "Ashish Kundra", 1996, "AGMUT", "Chief Secretary, UT of Ladakh", "2026-01-01", null, ["S105"], "P"),
     O("AN", "Chandra Bhushan Kumar", 1995, "AGMUT", "Chief Secretary, UT of Andaman and Nicobar Islands", "2024-11-25", null, ["S110"], "O"),
