@@ -584,19 +584,21 @@
  },
  {
   "id": "O35",
-  "name": "Shailendra Kumar",
+  "name": "Sajjan Singh Yadav",
   "svc": "IAS",
-  "batch": null,
-  "cadre": "AGMUT",
-  "post": "Chief Secretary (interim charge), UT of Jammu and Kashmir",
-  "since": "2026-11-02",
+  "batch": 1995,
+  "cadre": null,
+  "post": "Chief Secretary, UT of Jammu and Kashmir",
+  "since": "2026-11-18",
   "prev": [],
-  "retire": "Holds charge until Sajjan Singh Yadav joins",
+  "retire": null,
   "gov": "JK",
   "src": [
-   "S104"
+   "S503",
+   "S504"
   ],
-  "vs": "S"
+  "vs": "S",
+  "note": "Shailendra Kumar held additional charge from 2 Nov 2026 until Yadav took over."
  },
  {
   "id": "O36",
@@ -633,6 +635,24 @@
  },
  {
   "id": "O38",
+  "name": "H. Rajesh Prasad",
+  "svc": "IAS",
+  "batch": 1995,
+  "cadre": "AGMUT",
+  "post": "Chief Secretary, UT of Chandigarh",
+  "since": "2025-10-08",
+  "prev": [],
+  "retire": null,
+  "gov": "CH",
+  "src": [
+   "S505",
+   "S506"
+  ],
+  "vs": "S",
+  "note": "Appointed by MHA on 4 Oct 2025; joining reported for 8 Oct 2025."
+ },
+ {
+  "id": "O39",
   "name": "Chandra Bhushan Kumar",
   "svc": "IAS",
   "batch": 1995,
@@ -648,7 +668,7 @@
   "vs": "O"
  },
  {
-  "id": "O39",
+  "id": "O40",
   "name": "Sandeep Kumar",
   "svc": "IAS",
   "batch": 1997,
@@ -664,7 +684,7 @@
   "vs": "O"
  },
  {
-  "id": "O40",
+  "id": "O41",
   "name": "Amit Singla",
   "svc": "IAS",
   "batch": 2003,
