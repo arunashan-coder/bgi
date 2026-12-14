@@ -512,7 +512,9 @@ coverage: [
     S("S512", "CCEA approves multitracking project covering 3 districts across West Bengal and Jharkhand (9 Dec 2026)", "All India Radio News", "https://newsonair.gov.in/cabinet-committee-on-economic-affairs-approves-one-multitracking-project-covering-3-districts-across-west-bengal-jharkhand/", "official-media"),
     S("S513", "Telangana unveils new Logistics Policy at Global Summit (8 Dec 2026)", "Logistics Insider", "https://www.logisticsinsider.in/telangana-new-logistics-policy/", "news"),
     S("S514", "Telangana unveils Logistics Policy 2026-31 at Invest Telangana Global Summit (7 Dec 2026)", "NewsBytes", "https://www.newsbytesapp.com/news/business/telangana-unveils-logistics-policy-2026-31-at-invest-telangana-global-summit/tldr", "news"),
-    S("S515", "Sunetra Pawar wins Baramati bypoll (4 May 2026)", "ThePrint", "https://theprint.in/elections/sunetra-pawar-wins-baramati-bypoll-urges-restraint-celebrations-in-memory-of-ajit-pawar/2921674/", "news")
+    S("S515", "Sunetra Pawar wins Baramati bypoll (4 May 2026)", "ThePrint", "https://theprint.in/elections/sunetra-pawar-wins-baramati-bypoll-urges-restraint-celebrations-in-memory-of-ajit-pawar/2921674/", "news"),
+    S("S516", "Chief Secretary: list of Advisers and Chief Secretaries, Chandigarh Administration (page updated 14 Dec 2026)", "Chandigarh Administration", "https://chandigarh.gov.in/chief-secretary", "official"),
+    S("S517", "1995-batch IAS officer H Rajesh Prasad is new Chandigarh Chief Secretary (4 Oct 2025)", "The Tribune", "https://www.tribuneindia.com/news/chandigarh/1995-batch-ias-officer-h-rajesh-prasad-is-new-chandigarh-chief-secretary", "news")
   );
 
   /* ---- state budget profiles, 2026-27 BE, Rs crore ---- */
@@ -565,6 +567,7 @@ coverage: [
     O("JK", "Sajjan Singh Yadav", 1995, "AGMUT", "Chief Secretary, UT of Jammu and Kashmir", "2026-11-18", null, ["S504", "S503"], "X", "Appointment reported by All India Radio from the MHA order of 24 Oct 2026; taking charge on 18 Nov 2026 reported by Greater Kashmir. Shailendra Kumar held additional charge from 2 Nov 2026. Published on the owner's approval, 7 Dec 2026."),
     O("PY", "Sharat Chauhan", 1994, "AGMUT", "Chief Secretary, Government of Puducherry", "2024-02-14", null, ["S110"], "X", "Confirmed by the Puducherry government secretaries page and 2026 government orders."),
     O("LA", "Ashish Kundra", 1996, "AGMUT", "Chief Secretary, UT of Ladakh", "2026-01-01", null, ["S105"], "P"),
+    O("CH", "Hiriadka Rajesh Prasad", 1995, "AGMUT", "Chief Secretary, UT of Chandigarh", "2025-10-07", null, ["S516", "S517"], "P", "In charge from 7 Oct 2025 (afternoon) per the Chandigarh Administration list, read 14 Dec 2026; MHA appointment of 4 Oct 2025 reported by The Tribune. Succeeded Mandip Singh Brar (interim, 1 to 7 Oct 2025)."),
     O("AN", "Chandra Bhushan Kumar", 1995, "AGMUT", "Chief Secretary, UT of Andaman and Nicobar Islands", "2024-11-25", null, ["S110"], "O"),
     O("LD", "Sandeep Kumar", 1997, "AGMUT", "Adviser to the Administrator, UT of Lakshadweep", "2023-07-17", null, ["S110"], "O"),
     O("DD", "Amit Singla", 2003, "AGMUT", "Adviser to the Administrator, UT of Dadra and Nagar Haveli and Daman and Diu", "2023-03-27", null, ["S110"], "O")

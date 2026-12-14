@@ -635,6 +635,24 @@
  },
  {
   "id": "O38",
+  "name": "Hiriadka Rajesh Prasad",
+  "svc": "IAS",
+  "batch": 1995,
+  "cadre": "AGMUT",
+  "post": "Chief Secretary, UT of Chandigarh",
+  "since": "2025-10-07",
+  "prev": [],
+  "retire": null,
+  "gov": "CH",
+  "src": [
+   "S516",
+   "S517"
+  ],
+  "vs": "P",
+  "note": "In charge from 7 Oct 2025 (afternoon) per the Chandigarh Administration list, read 14 Dec 2026; MHA appointment of 4 Oct 2025 reported by The Tribune. Succeeded Mandip Singh Brar (interim, 1 to 7 Oct 2025)."
+ },
+ {
+  "id": "O39",
   "name": "Chandra Bhushan Kumar",
   "svc": "IAS",
   "batch": 1995,
@@ -650,7 +668,7 @@
   "vs": "O"
  },
  {
-  "id": "O39",
+  "id": "O40",
   "name": "Sandeep Kumar",
   "svc": "IAS",
   "batch": 1997,
@@ -666,7 +684,7 @@
   "vs": "O"
  },
  {
-  "id": "O40",
+  "id": "O41",
   "name": "Amit Singla",
   "svc": "IAS",
   "batch": 2003,

@@ -12,6 +12,15 @@ This is the runbook the Monday morning run follows. Every run starts fresh, so i
 - Publishing is automatic, but only through the checks in "Checks before publishing" below. Work on a branch named `update/YYYY-MM-DD`; merge into main only when every check passes. Anything that fails a check is held back for the owner, never published.
 - Depth: the 12 priority states (MH, GJ, TG, AP, TN, KA, KL, UP, HR, RJ, OD, WB, in data/progress_manifest.json) are checked in depth. All other States and UTs are checked for headline changes only (Governor, CM, cabinet, Chief Secretary, elections).
 
+## Self-repair (owner's standing instruction, 14 Dec 2026)
+
+The owner wants problems fixed on every run, not left waiting. Before the checklist, and again before publishing:
+
+1. **Open hold pull requests.** List them with `gh api repos/arunashan-coder/bgi/pulls?state=open`. For every held item, look again for an official source (the state or UT administration site, GAD or MHA order, PIB, All India Radio, DD News). If one is found, add the item to this run as a normal change with that source and let it go through every check below. When every item in a hold pull request is published or superseded, comment what happened and close it (`gh api -X PATCH repos/arunashan-coder/bgi/pulls/N -f state=closed`). Do not delete hold branches.
+2. **Tooling causes are fixed, not held.** If a check blocks because of the scripts or the build setup rather than the data (for example source ids shifting, a parser error, a count that a script gets wrong), fix the script on the update branch, rebuild, and prove that unchanged data builds unchanged: guard.py must list only the changes you intended. Then publish through every check as usual, and say in the digest what was fixed. Source ids are permanent (data/raw/officials/source_ids.json); new sources take the next free id.
+3. **Build or deploy failures.** If the Cloudflare build on main fails, read the build result, fix the cause in the repository and push again. If the live site is broken and the fix is not quick, restore the last restore branch (see the undo line). Preview builds on other branches should use the repository build command and `npx wrangler versions upload`; if they fail, report the setting rather than ignore it.
+4. **Never self-repaired.** Data that fails the second-pass check, high-impact changes without an official source, and anything that would weaken guard.py or validate.py stay held. Never change a check to make a change pass.
+
 ## The weekly checklist
 
 Work through every section. For each one, record in the run notes either the changes found or "checked, no change".

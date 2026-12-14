@@ -1162,6 +1162,20 @@
    "typ": "news"
   },
   {
+   "id": "S516",
+   "t": "Chief Secretary: list of Advisers and Chief Secretaries, Chandigarh Administration (page updated 14 Dec 2026)",
+   "pub": "Chandigarh Administration",
+   "url": "https://chandigarh.gov.in/chief-secretary",
+   "typ": "official"
+  },
+  {
+   "id": "S517",
+   "t": "1995-batch IAS officer H Rajesh Prasad is new Chandigarh Chief Secretary (4 Oct 2025)",
+   "pub": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/chandigarh/1995-batch-ias-officer-h-rajesh-prasad-is-new-chandigarh-chief-secretary",
+   "typ": "news"
+  },
+  {
    "id": "S140",
    "t": "Fourth N. Chandrababu Naidu ministry (Wikipedia mirror)",
    "pub": "Wikipedia (mirror)",
@@ -7353,6 +7367,24 @@
   },
   {
    "id": "O38",
+   "name": "Hiriadka Rajesh Prasad",
+   "svc": "IAS",
+   "batch": 1995,
+   "cadre": "AGMUT",
+   "post": "Chief Secretary, UT of Chandigarh",
+   "since": "2025-10-07",
+   "prev": [],
+   "retire": null,
+   "gov": "CH",
+   "src": [
+    "S516",
+    "S517"
+   ],
+   "vs": "P",
+   "note": "In charge from 7 Oct 2025 (afternoon) per the Chandigarh Administration list, read 14 Dec 2026; MHA appointment of 4 Oct 2025 reported by The Tribune. Succeeded Mandip Singh Brar (interim, 1 to 7 Oct 2025)."
+  },
+  {
+   "id": "O39",
    "name": "Chandra Bhushan Kumar",
    "svc": "IAS",
    "batch": 1995,
@@ -7368,7 +7400,7 @@
    "vs": "O"
   },
   {
-   "id": "O39",
+   "id": "O40",
    "name": "Sandeep Kumar",
    "svc": "IAS",
    "batch": 1997,
@@ -7384,7 +7416,7 @@
    "vs": "O"
   },
   {
-   "id": "O40",
+   "id": "O41",
    "name": "Amit Singla",
    "svc": "IAS",
    "batch": 2003,
