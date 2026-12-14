@@ -3551,15 +3551,15 @@
   "id": "TG07",
   "name": "Sabyasachi Ghosh",
   "svc": "IAS",
-  "post": "Special Chief Secretary, Flagship Welfare and Development Schemes Unit; additional charge Tribal Welfare, Welfare, Handlooms and Textiles",
+  "post": "Special Chief Secretary, Transport, Roads and Buildings; full additional charge in the Revenue Department",
   "gov": "TG",
   "src": [
-   "S304",
-   "S307"
+   "S332",
+   "S333"
   ],
   "vs": "X",
   "batch": 1994,
-  "since": "2026-06-26"
+  "since": "2026-12-12"
  },
  {
   "id": "TG08",
@@ -3577,13 +3577,15 @@
   "id": "TG09",
   "name": "Rahul Bojja",
   "svc": "IAS",
-  "post": "Principal Secretary (Political), General Administration",
+  "post": "Principal Secretary, BC Welfare; full additional charge Tribal Welfare",
   "gov": "TG",
   "src": [
-   "S308"
+   "S332",
+   "S333"
   ],
-  "vs": "S",
-  "since": "2026-02"
+  "vs": "X",
+  "batch": 2000,
+  "since": "2026-12-12"
  },
  {
   "id": "TG10",

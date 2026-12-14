@@ -59,7 +59,7 @@ Work through every section. For each one, record in the run notes either the cha
 
 1. Edit the raw files only:
    - data/raw/cabinets/XX.txt for ministers (update #ASOF and #VS);
-   - data/raw/officials/XX.txt for secretariat officials (add #SRC lines, update posts and dates);
+   - data/raw/officials/XX.txt for secretariat officials (add #SRC lines, update posts and dates) new #SRC lines can go anywhere: their ids are fixed in data/raw/officials/source_ids.json, which the build updates; commit it and never edit or renumber existing entries;
    - data/bgi-data.js for Chief Secretaries, Union ministers, Governors and CMs, events, upcoming dates, schemes, opportunities and state finance, editing existing records rather than appending duplicates;
    - data/raw/schemelines, gatishakti.txt and portals.txt only when a new official figure is published.
 2. Keep a change list as you go (data/runs/YYYY-MM-DD.md): one row per change with the item, old value, new value, source URL and the exact sentence in the source that supports it.
