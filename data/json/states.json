@@ -51,13 +51,14 @@
     10
    ]
   ],
-  "tallyNote": "Election-time result (ECI). Baramati fell vacant after Ajit Pawar's death in Jan 2026; by-election status not verified.",
+  "tallyNote": "Election-time result (ECI). Baramati fell vacant after Ajit Pawar's death in Jan 2026; Sunetra Pawar won the by-election (result 4 May 2026).",
   "src": [
    "S05",
    "S06",
    "S08",
    "S46",
-   "S56"
+   "S56",
+   "S515"
   ],
   "vs": "X"
  },

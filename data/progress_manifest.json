@@ -65,22 +65,29 @@
     "Held 2 Chief Secretary changes (J&K, Chandigarh) on hold/2026-12-07: news sources only",
     "Source link sample (G1) could not be run: web fetch of stored URLs needs approval in unattended runs"
    ]
+  },
+  {
+   "date": "2026-12-14 (scheduled run 2)",
+   "done": [
+    "Weekly checklist A to F run for the window 7 to 14 Dec 2026 (G not due)",
+    "Published 14 changed records: 132nd Amendment ratification events, Keralam rejection, Presidential assent reported 12 Dec; Winter Session 21 to 30 Dec added to upcoming; Sagarmala 2.0, Gumani to Malda Town multitracking and Telangana Logistics Policy added to schemes; Baramati by-election note; OP5 evidence",
+    "Held 2 Telangana official changes on hold/2026-12-14 (source id renumbering blocked by guard)"
+   ]
   }
  ],
  "verified_as_of": {
-  "union_council": "2026-10-15 (plus PMO page 2026-09-16)",
+  "union_council": "2026-12-14 (news check, no change since 2026-10-15)",
   "governors": "2026-10-12",
-  "chief_ministers": "2026-11-30",
+  "chief_ministers": "2026-12-14 (news check, no change)",
   "maharashtra_cs": "2026-11-30",
   "chief_secretaries": "2026-12-06 (mixed; see vs codes)",
   "north_region_heads_and_cs": "2026-12-07 (PB, HP, UK, JK, LA, DL, CH; see data/runs/2026-12-07.md)"
  },
  "open_checks": [
-  "Union reshuffle (reported before 15 Dec 2026): reload council after it happens",
+  "Union reshuffle still not held as of 14 Dec 2026 (upcoming entry 15 Dec kept)",
   "Gujarat Chief Secretary successor after 20 Dec 2026",
   "Haryana Chief Secretary after 31 Dec 2026",
-  "Maharashtra GAD portfolio notification; Baramati by-election",
-  "State ratification count for the 132nd Amendment (sittings 7 to 11 Dec 2026)",
+  "Maharashtra GAD portfolio notification",
   "Tamil Nadu ECI tally (page fetch failed; partial)",
   "Re-check O-coded Chief Secretaries: GA, MZ, AR, TR, PY, AN, LD, DD",
   "Chhattisgarh CS notification; Himachal regular CS; J&K: Sajjan Singh Yadav reported in charge from 18 Nov 2026 (held for an official source)",
@@ -88,7 +95,10 @@
   "Chandigarh Chief Secretary: H. Rajesh Prasad reported (news only); held for an official source",
   "J&K portfolio reallocation of 28 Oct 2026: full list for existing ministers not yet retrieved",
   "Himachal cabinet expansion or reshuffle reported possible around 11 Dec 2026",
-  "G1 source link sample not run on 2026-12-07; run in the next attended session"
+  "G1 source link sample not run on 2026-12-07; run in the next attended session",
+  "Telangana 12 Dec 2026 reshuffle (Sabyasachi Ghosh to TR&B, Rahul Bojja to BC Welfare) held on hold/2026-12-14: adding #SRC lines renumbers later official source ids, which guard blocks",
+  "Telangana Logistics Policy: obtain the Gazette notification date and the official policy document (Invest Telangana)",
+  "Exact date of Presidential assent to the Constitution (107th Amendment) Act, 2026 from the Gazette"
  ],
  "next_steps_in_order": [
   {
@@ -146,5 +156,5 @@
   "foundation_only": "all other States and UTs"
  },
  "hosting": "Live at https://bgi.ashan-arun.workers.dev/ . GitHub arunashan-coder/bgi; Cloudflare Workers Builds (Worker bgi) deploys dist/ from main via wrangler.jsonc; weekly scheduled run publishes automatically after layered checks.",
- "last_update": "2026-12-07"
+ "last_update": "2026-12-14"
 }

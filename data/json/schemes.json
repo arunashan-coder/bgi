@@ -158,16 +158,18 @@
  },
  {
   "id": "L2",
-  "n": "Constitution (132nd Amendment) Bill, 2026 and Delimitation (Second) Bill",
+  "n": "Constitution (107th Amendment) Act, 2026 (introduced as the 132nd Amendment Bill), Delimitation Act, 2026 and UT Laws (Amendment) Act, 2026",
   "gov": "IN",
-  "kind": "Bill",
+  "kind": "Act",
   "owner": "Ministry of Law and Justice",
-  "status": "Passed by Parliament (3 Dec 2026); state ratification pending",
+  "status": "Presidential assent reported 12 Dec 2026 (All India Radio), after ratification by more than half the states",
   "sector": "Constitutional",
   "fact": "Raises maximum Lok Sabha strength to 850 and state assembly ceiling to 650; 33% reservation for women from the first delimitation after commencement. A Delimitation Commission will redraw constituencies, which will change every constituency map in this app.",
   "src": [
    "S58",
-   "S33"
+   "S33",
+   "S505",
+   "S508"
   ],
   "vs": "X"
  },
@@ -182,6 +184,50 @@
   "fact": "Integrates road, sea, rail and inland waterway networks with manufacturing zones and greenfield cities; Rs 400 crore allocated; a Maritime Policy is to be formulated. Kerala MSME Growth Scheme: Rs 100 crore.",
   "src": [
    "S77"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "P13",
+  "n": "Sagarmala 2.0",
+  "gov": "IN",
+  "kind": "Central scheme",
+  "owner": "Ministry of Ports, Shipping and Waterways",
+  "status": "Approved by Cabinet (9 Dec 2026)",
+  "sector": "Ports and maritime",
+  "fact": "Rs 8,872.85 crore over ten years; five pillars covering port-led development, island development, coastal community development, coastal shipping, port modernisation and port connectivity.",
+  "src": [
+   "S510",
+   "S511"
+  ],
+  "vs": "X"
+ },
+ {
+  "id": "P14",
+  "n": "Gumani to Malda Town rail multitracking (third and fourth lines)",
+  "gov": "IN",
+  "kind": "Sanctioned project",
+  "owner": "Ministry of Railways",
+  "status": "Approved by Cabinet (CCEA, 9 Dec 2026)",
+  "sector": "Railways",
+  "fact": "About Rs 5,451 crore; adds about 59 km across three districts in West Bengal and Jharkhand; completion planned by 2029-30.",
+  "src": [
+   "S512"
+  ],
+  "vs": "S"
+ },
+ {
+  "id": "P15",
+  "n": "Telangana Logistics Policy",
+  "gov": "TG",
+  "kind": "State policy",
+  "owner": "Industries and Commerce Department",
+  "status": "Released 7 Dec 2026 at the Invest Telangana Global Summit; in force from a date to be notified in the Gazette",
+  "sector": "Logistics",
+  "fact": "Replaces the 2021-26 policy for five years from notification (reported as 2026-31 and as 2027-31). Mega projects (Rs 200 crore or 1,000 jobs): 25% capital subsidy up to Rs 50 crore over ten years; logistics recognised as an industry.",
+  "src": [
+   "S513",
+   "S514"
   ],
   "vs": "S"
  },

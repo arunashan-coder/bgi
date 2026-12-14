@@ -8,7 +8,7 @@ window.BGI = {
 meta: {
   version: "0.3.0-phase3",
   baseline: "2026-12-06",
-  lastRefresh: "2026-12-07",
+  lastRefresh: "2026-12-14",
   refreshMode: "manual research session (no scheduled ingestion is running)",
   vsLabels: {P:"Primary official", X:"Cross-verified", O:"Official, possibly outdated", S:"Secondary only", D:"Derived", R:"Reference, re-check pending", C:"Conflicting"}
 },
@@ -110,7 +110,7 @@ parliament: {
   {house:"Rajya Sabha",bloc:"NDA",seats:152,asOf:"2026-06-18",src:["S34"],vs:"S",note:"After June 2026 biennial polls; seven AAP MPs merged with BJP earlier in 2026. November 2026 UP polls may have changed this."},
   {house:"Lok Sabha",bloc:"NDA",seats:293,asOf:"2026-06",src:["S33"],vs:"C",note:"Reports vary between 293 and 313 depending on whether a breakaway group of TMC MPs is counted. Not reconciled."}
  ],
- pending:[{t:"Constitution (132nd Amendment) Bill, 2026 with Delimitation (Second) Bill and UT Laws (Amendment) Second Bill: Lok Sabha ceiling to 850, assembly ceiling to 650, 33% reservation for women after the next delimitation",status:"Passed Lok Sabha 1 Dec (363 to 166) and Rajya Sabha 3 Dec (177 to 65); awaits ratification by at least half the state legislatures, then Presidential assent",asOf:"2026-12-03",src:["S58"],vs:"S"}]
+ pending:[{t:"Constitution (132nd Amendment) Bill, 2026 with Delimitation (Second) Bill and UT Laws (Amendment) Second Bill: Lok Sabha ceiling to 850, assembly ceiling to 650, 33% reservation for women after the next delimitation",status:"Passed Lok Sabha 1 Dec (363 to 166) and Rajya Sabha 3 Dec (177 to 65); ratified by 14 states by 10 Dec (Keralam rejected it on 10 Dec); Presidential assent reported 12 Dec 2026",asOf:"2026-12-12",src:["S58","S505","S506","S508"],vs:"X"}]
 },
 
 /* ---------- Union Council of Ministers ---------- */
@@ -158,7 +158,7 @@ unionNote:"Base list from PMO page (S01, updated 16.09.2026), adjusted for resig
 /* ---------- States and UTs ---------- */
 /* t: S state | UL UT with legislature | UN UT without legislature. depth: deep | finance | foundation */
 states: [
- {id:"MH",n:"Maharashtra",t:"S",head:"Jishnu Dev Varma",headSince:"2026-03-10",cm:"Devendra Fadnavis",party:"BJP",alliance:"NDA (Mahayuti)",cmSince:"2024-12-05",dcm:["Eknath Shinde (Shiv Sena)","Sunetra Pawar (NCP), since 31 Jan 2026"],seats:288,last:"2024-11",next:"2029 (term-based)",depth:"deep",tally:[["BJP",132],["SHS",57],["NCP",41],["SHS(UBT)",20],["INC",16],["NCP(SP)",10],["SP",2],["Others and IND",10]],tallyNote:"Election-time result (ECI). Baramati fell vacant after Ajit Pawar's death in Jan 2026; by-election status not verified.",src:["S05","S06","S08","S46","S56"],vs:"X"},
+ {id:"MH",n:"Maharashtra",t:"S",head:"Jishnu Dev Varma",headSince:"2026-03-10",cm:"Devendra Fadnavis",party:"BJP",alliance:"NDA (Mahayuti)",cmSince:"2024-12-05",dcm:["Eknath Shinde (Shiv Sena)","Sunetra Pawar (NCP), since 31 Jan 2026"],seats:288,last:"2024-11",next:"2029 (term-based)",depth:"deep",tally:[["BJP",132],["SHS",57],["NCP",41],["SHS(UBT)",20],["INC",16],["NCP(SP)",10],["SP",2],["Others and IND",10]],tallyNote:"Election-time result (ECI). Baramati fell vacant after Ajit Pawar's death in Jan 2026; Sunetra Pawar won the by-election (result 4 May 2026).",src:["S05","S06","S08","S46","S56","S515"],vs:"X"},
  {id:"GJ",n:"Gujarat",t:"S",head:"Acharya Devvrat",cm:"Bhupendra Patel",party:"BJP",alliance:"NDA",cmSince:"2021-09-13",dcm:["Harsh Sanghavi, since 17 Oct 2025"],seats:182,last:"2022-12",next:"late 2027 (term-based)",depth:"finance",src:["S08","S09","S22"],vs:"S"},
  {id:"TG",n:"Telangana",t:"S",head:"Shiv Pratap Shukla",headSince:"2026-03-11",cm:"A. Revanth Reddy",party:"INC",alliance:"INDIA",cmSince:"2023-12-07",dcm:["Mallu Bhatti Vikramarka"],seats:119,last:"2023-11",next:"late 2028 (term-based)",depth:"finance",src:["S05","S08","S24"],vs:"X"},
  {id:"AP",n:"Andhra Pradesh",t:"S",head:"S. Abdul Nazeer",cm:"N. Chandrababu Naidu",party:"TDP",alliance:"NDA",cmSince:"2024-06-12",dcm:["Pawan Kalyan (JSP)"],seats:175,last:"2024-05",next:"2029 (term-based)",depth:"finance",src:["S08","S09"],vs:"S"},
@@ -322,8 +322,11 @@ schemes: [
  {id:"P9",n:"Telangana CM Overseas Employment Programme",gov:"TG",kind:"State programme",owner:"Government of Telangana",status:"Announced (Budget 2026-27)",sector:"Skilling",fact:"Skilling, language training and visa guidance for youth seeking jobs abroad.",src:["S49"],vs:"S"},
  {id:"P10",n:"Maharashtra farm loan waiver (Punyashlok Ahilyadevi Holkar Shetkari Karjmafi)",gov:"MH",kind:"State scheme",owner:"Co-operation / Finance",status:"Announced (Budget 2026-27)",sector:"Agriculture",fact:"Waiver up to Rs 2 lakh; incentive up to Rs 50,000 for regular repayers.",src:["S21"],vs:"S"},
  {id:"L1",n:"Kerala (Alteration of Name) Act, 2026",gov:"KL",kind:"Act",owner:"Ministry of Home Affairs",status:"In force from 25 Aug 2026",sector:"Constitutional",fact:"State renamed Keralam; First Schedule amended.",src:["S14"],vs:"S"},
- {id:"L2",n:"Constitution (132nd Amendment) Bill, 2026 and Delimitation (Second) Bill",gov:"IN",kind:"Bill",owner:"Ministry of Law and Justice",status:"Passed by Parliament (3 Dec 2026); state ratification pending",sector:"Constitutional",fact:"Raises maximum Lok Sabha strength to 850 and state assembly ceiling to 650; 33% reservation for women from the first delimitation after commencement. A Delimitation Commission will redraw constituencies, which will change every constituency map in this app.",src:["S58","S33"],vs:"X"},
+ {id:"L2",n:"Constitution (107th Amendment) Act, 2026 (introduced as the 132nd Amendment Bill), Delimitation Act, 2026 and UT Laws (Amendment) Act, 2026",gov:"IN",kind:"Act",owner:"Ministry of Law and Justice",status:"Presidential assent reported 12 Dec 2026 (All India Radio), after ratification by more than half the states",sector:"Constitutional",fact:"Raises maximum Lok Sabha strength to 850 and state assembly ceiling to 650; 33% reservation for women from the first delimitation after commencement. A Delimitation Commission will redraw constituencies, which will change every constituency map in this app.",src:["S58","S33","S505","S508"],vs:"X"},
  {id:"P11",n:"Mission Samudra and a new Maritime Policy (Keralam)",gov:"KL",kind:"State programme",owner:"Government of Keralam",status:"Announced (Budget 2026-27)",sector:"Logistics",fact:"Integrates road, sea, rail and inland waterway networks with manufacturing zones and greenfield cities; Rs 400 crore allocated; a Maritime Policy is to be formulated. Kerala MSME Growth Scheme: Rs 100 crore.",src:["S77"],vs:"S"},
+ {id:"P13",n:"Sagarmala 2.0",gov:"IN",kind:"Central scheme",owner:"Ministry of Ports, Shipping and Waterways",status:"Approved by Cabinet (9 Dec 2026)",sector:"Ports and maritime",fact:"Rs 8,872.85 crore over ten years; five pillars covering port-led development, island development, coastal community development, coastal shipping, port modernisation and port connectivity.",src:["S510","S511"],vs:"X"},
+ {id:"P14",n:"Gumani to Malda Town rail multitracking (third and fourth lines)",gov:"IN",kind:"Sanctioned project",owner:"Ministry of Railways",status:"Approved by Cabinet (CCEA, 9 Dec 2026)",sector:"Railways",fact:"About Rs 5,451 crore; adds about 59 km across three districts in West Bengal and Jharkhand; completion planned by 2029-30.",src:["S512"],vs:"S"},
+ {id:"P15",n:"Telangana Logistics Policy",gov:"TG",kind:"State policy",owner:"Industries and Commerce Department",status:"Released 7 Dec 2026 at the Invest Telangana Global Summit; in force from a date to be notified in the Gazette",sector:"Logistics",fact:"Replaces the 2021-26 policy for five years from notification (reported as 2026-31 and as 2027-31). Mega projects (Rs 200 crore or 1,000 jobs): 25% capital subsidy up to Rs 50 crore over ten years; logistics recognised as an industry.",src:["S513","S514"],vs:"S"},
  {id:"P12",n:"UP skill centre expansion and AI mission",gov:"UP",kind:"State programme",owner:"Government of Uttar Pradesh",status:"Announced (Budget 2026-27)",sector:"Skilling",fact:"More capacity at existing skill development centres and new centres including separate centres for women; missions for emerging technologies and AI; Sardar Vallabh Bhai Patel Employment and Industrial Zone scheme Rs 575 crore.",src:["S73"],vs:"S"}
 ],
 
@@ -350,17 +353,24 @@ events: [
  ["2026-06-30","TG","Sanjay Jaju takes charge as Telangana Chief Secretary","S62"],
  ["2026-06-30","KL","Bishwanath Sinha assumes office as Keralam Chief Secretary","S66"],
  ["2026-12-01","IN","Lok Sabha passes Constitution (132nd Amendment) Bill, 363 to 166","S58"],
- ["2026-12-03","IN","Rajya Sabha passes the delimitation and women's reservation package, 177 to 65","S58"]
+ ["2026-12-03","IN","Rajya Sabha passes the delimitation and women's reservation package, 177 to 65","S58"],
+ ["2026-12-07","IN","Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh assemblies ratify the 132nd Amendment","S505"],
+ ["2026-12-08","MH","Maharashtra legislature ratifies the 132nd Amendment","S505"],
+ ["2026-12-09","IN","Meghalaya, Arunachal Pradesh, Mizoram and Chhattisgarh assemblies ratify the 132nd Amendment","S505"],
+ ["2026-12-10","IN","West Bengal, Odisha, Gujarat and Uttarakhand assemblies ratify the 132nd Amendment, taking the count to 14 of 28 states","S505"],
+ ["2026-12-10","KL","Keralam Legislative Assembly rejects ratification of the 132nd Amendment, the first state to do so","S506"],
+ ["2026-12-12","UP","Uttar Pradesh Assembly ratifies the 132nd Amendment","S507"],
+ ["2026-12-12","IN","All India Radio reports Presidential assent to the Constitution (107th Amendment) Act, Delimitation Act and UT Laws (Amendment) Act, 2026","S508"],
+ ["2026-12-09","IN","Union Cabinet approves Sagarmala 2.0 (Rs 8,872.85 crore over ten years) and the Rs 5,451 crore Gumani to Malda Town rail multitracking project","S510"]
 ],
 upcoming: [
- ["2026-12-07","IN","Special assembly sittings to ratify the 132nd Amendment reported for 7 to 11 Dec: Assam, Manipur and Bihar on 7 Dec, Chhattisgarh on 9 Dec, Gujarat on 10 Dec, Sikkim and Goa on 11 Dec","S500"],
  ["2026-12-15","IN","Union Council of Ministers reshuffle reported likely before this date (unconfirmed)","S60"],
+ ["2026-12-21","IN","Winter Session of Parliament, 21 to 30 Dec","S509"],
  ["2026-12-20","GJ","Gujarat Chief Secretary Manoj Kumar Das due to retire; successor not announced","S61"],
  ["2026-12-31","HR","Haryana Chief Secretary Anurag Rastogi's extension ends","S68"],
  ["2027-01","UP","UP Chief Secretary Shashi Prakash Goyal's reported retirement","S67"],
  ["2027-02-28","TN","Tamil Nadu Chief Secretary M. Sai Kumar's extension ends","S64"],
- ["2027-02-28","RJ","Rajasthan Chief Secretary V. Srinivas's extension ends","S69"],
- ["2027","IN","State legislatures to ratify the 132nd Amendment (at least half needed) before Presidential assent","S58"]
+ ["2027-02-28","RJ","Rajasthan Chief Secretary V. Srinivas's extension ends","S69"]
 ],
 
 /* ---------- Opportunities (PROPOSALS, not government initiatives) ---------- */
@@ -382,7 +392,7 @@ opportunities: [
   problem:"Budget plans training institutes as Regional Centres of Excellence for manpower along 20 new National Waterways.",
   route:"Ministry of Ports, Shipping and Waterways; Inland Waterways Authority of India; state maritime boards.",
   sc:[7,6,7,5,8,6,5,6,8],conf:"Medium",risk:"Medium",riskNote:"Design of the centres not yet published."},
- {id:"OP5",t:"Modal-shift analytics for the Coastal Cargo Promotion Scheme",unit:"Softlink Global",gov:"IN",ev:["P6"],src:["S38"],
+ {id:"OP5",t:"Modal-shift analytics for the Coastal Cargo Promotion Scheme",unit:"Softlink Global",gov:"IN",ev:["P6","P13"],src:["S38","S510"],
   problem:"An incentive for shifting cargo to waterways needs verifiable shipment-level evidence for claims.",
   route:"Ministry of Ports, Shipping and Waterways (Directorate General of Shipping likely administrator).",
   sc:[9,6,6,5,8,6,5,7,8],conf:"Low",risk:"High",riskNote:"Scheme guidelines not yet seen; administrator unconfirmed."},
@@ -491,7 +501,18 @@ coverage: [
     S("S501", "Dhal Singh Bisen takes oath as Uttarakhand Governor (19 Oct 2026)", "GKToday", "https://www.gktoday.in/dhal-singh-bisen-takes-oath-as-uttarakhand-governor/", "news"),
     S("S502", "Anand Bardhan takes charge as chief secretary of Uttarakhand (31 Mar 2025)", "ThePrint (PTI)", "https://theprint.in/india/anand-bardhan-takes-charge-as-chief-secretary-of-uttarakhand/2573055", "news"),
     S("S503", "Sajjan Singh Yadav takes over as J&K's 34th Chief Secretary (19 Nov 2026)", "Greater Kashmir", "https://www.greaterkashmir.com/governance/sajjan-singh-yadav-takes-over-as-jks-34th-cs-12821862", "news"),
-    S("S504", "MHA appoints 1995-batch IAS officer Sajjan Singh Yadav as J&K Chief Secretary (24 Oct 2026)", "All India Radio News", "https://newsonair.gov.in/mha-appoints-1995-batch-ias-officer-sajjan-singh-yadav-as-jk-chief-secretary/", "official-media")
+    S("S504", "MHA appoints 1995-batch IAS officer Sajjan Singh Yadav as J&K Chief Secretary (24 Oct 2026)", "All India Radio News", "https://newsonair.gov.in/mha-appoints-1995-batch-ias-officer-sajjan-singh-yadav-as-jk-chief-secretary/", "official-media"),
+    S("S505", "Delimitation Bill clears another hurdle as 14 states complete ratification (11 Dec 2026)", "Outlook", "https://www.outlookindia.com/national/delimitation-bill-ratification-state-assembly-14-states-president-droupadi-murmu-assent", "news"),
+    S("S506", "Keralam becomes first state to reject Centre's delimitation amendment (10 Dec 2026)", "ETV Bharat", "https://www.etvbharat.com/en/bharat/keralam-becomes-first-state-to-reject-centres-delimitation-amendment-udf-and-ldf-unite-enn26121005376", "news"),
+    S("S507", "Uttar Pradesh Assembly ratifies delimitation bill (12 Dec 2026)", "Deccan Herald", "https://www.deccanherald.com/india/uttar-pradesh/sp-mla-votes-in-favour-as-uttar-pradesh-assembly-ratifies-delimitation-bill-amid-opposition-protests-4251864", "news"),
+    S("S508", "President Murmu gives assent to Delimitation Bills linked to women's reservation (12 Dec 2026)", "All India Radio News", "https://newsonair.gov.in/president-murmu-gives-assent-to-delimitation-bills-linked-to-womens-reservation/", "official-media"),
+    S("S509", "Parliament's Winter Session to be held from December 21 to 30 (5 Dec 2026)", "DD News", "https://ddnews.gov.in/en/parliaments-winter-session-to-be-held-from-december-21-to-30/", "official-media"),
+    S("S510", "Union Cabinet approves Sagarmala 2.0 with outlay of Rs 8,872 crore for 10 years (9 Dec 2026)", "All India Radio News", "https://newsonair.gov.in/union-cabinet-approves-sagarmala-2-0-with-outlay-of-rs-8872-crore-for-10-years/", "official-media"),
+    S("S511", "Union Cabinet approves Sagarmala 2.0 scheme with Rs 8,872.85 crore for 10 years (9 Dec 2026)", "Deccan Herald", "https://www.deccanherald.com/business/union-cabinet-approves-sagarmala-20-scheme-with-rs-887285-crore-for-10-years-4247844", "news"),
+    S("S512", "CCEA approves multitracking project covering 3 districts across West Bengal and Jharkhand (9 Dec 2026)", "All India Radio News", "https://newsonair.gov.in/cabinet-committee-on-economic-affairs-approves-one-multitracking-project-covering-3-districts-across-west-bengal-jharkhand/", "official-media"),
+    S("S513", "Telangana unveils new Logistics Policy at Global Summit (8 Dec 2026)", "Logistics Insider", "https://www.logisticsinsider.in/telangana-new-logistics-policy/", "news"),
+    S("S514", "Telangana unveils Logistics Policy 2026-31 at Invest Telangana Global Summit (7 Dec 2026)", "NewsBytes", "https://www.newsbytesapp.com/news/business/telangana-unveils-logistics-policy-2026-31-at-invest-telangana-global-summit/tldr", "news"),
+    S("S515", "Sunetra Pawar wins Baramati bypoll (4 May 2026)", "ThePrint", "https://theprint.in/elections/sunetra-pawar-wins-baramati-bypoll-urges-restraint-celebrations-in-memory-of-ajit-pawar/2921674/", "news")
   );
 
   /* ---- state budget profiles, 2026-27 BE, Rs crore ---- */

@@ -2,7 +2,7 @@
  "meta": {
   "version": "0.3.2-phase3c",
   "baseline": "2026-12-06",
-  "lastRefresh": "2026-12-07",
+  "lastRefresh": "2026-12-14",
   "refreshMode": "manual research session (no scheduled ingestion is running)",
   "vsLabels": {
    "P": "Primary official",
@@ -1083,6 +1083,83 @@
    "pub": "All India Radio News",
    "url": "https://newsonair.gov.in/mha-appoints-1995-batch-ias-officer-sajjan-singh-yadav-as-jk-chief-secretary/",
    "typ": "official-media"
+  },
+  {
+   "id": "S505",
+   "t": "Delimitation Bill clears another hurdle as 14 states complete ratification (11 Dec 2026)",
+   "pub": "Outlook",
+   "url": "https://www.outlookindia.com/national/delimitation-bill-ratification-state-assembly-14-states-president-droupadi-murmu-assent",
+   "typ": "news"
+  },
+  {
+   "id": "S506",
+   "t": "Keralam becomes first state to reject Centre's delimitation amendment (10 Dec 2026)",
+   "pub": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/bharat/keralam-becomes-first-state-to-reject-centres-delimitation-amendment-udf-and-ldf-unite-enn26121005376",
+   "typ": "news"
+  },
+  {
+   "id": "S507",
+   "t": "Uttar Pradesh Assembly ratifies delimitation bill (12 Dec 2026)",
+   "pub": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/uttar-pradesh/sp-mla-votes-in-favour-as-uttar-pradesh-assembly-ratifies-delimitation-bill-amid-opposition-protests-4251864",
+   "typ": "news"
+  },
+  {
+   "id": "S508",
+   "t": "President Murmu gives assent to Delimitation Bills linked to women's reservation (12 Dec 2026)",
+   "pub": "All India Radio News",
+   "url": "https://newsonair.gov.in/president-murmu-gives-assent-to-delimitation-bills-linked-to-womens-reservation/",
+   "typ": "official-media"
+  },
+  {
+   "id": "S509",
+   "t": "Parliament's Winter Session to be held from December 21 to 30 (5 Dec 2026)",
+   "pub": "DD News",
+   "url": "https://ddnews.gov.in/en/parliaments-winter-session-to-be-held-from-december-21-to-30/",
+   "typ": "official-media"
+  },
+  {
+   "id": "S510",
+   "t": "Union Cabinet approves Sagarmala 2.0 with outlay of Rs 8,872 crore for 10 years (9 Dec 2026)",
+   "pub": "All India Radio News",
+   "url": "https://newsonair.gov.in/union-cabinet-approves-sagarmala-2-0-with-outlay-of-rs-8872-crore-for-10-years/",
+   "typ": "official-media"
+  },
+  {
+   "id": "S511",
+   "t": "Union Cabinet approves Sagarmala 2.0 scheme with Rs 8,872.85 crore for 10 years (9 Dec 2026)",
+   "pub": "Deccan Herald",
+   "url": "https://www.deccanherald.com/business/union-cabinet-approves-sagarmala-20-scheme-with-rs-887285-crore-for-10-years-4247844",
+   "typ": "news"
+  },
+  {
+   "id": "S512",
+   "t": "CCEA approves multitracking project covering 3 districts across West Bengal and Jharkhand (9 Dec 2026)",
+   "pub": "All India Radio News",
+   "url": "https://newsonair.gov.in/cabinet-committee-on-economic-affairs-approves-one-multitracking-project-covering-3-districts-across-west-bengal-jharkhand/",
+   "typ": "official-media"
+  },
+  {
+   "id": "S513",
+   "t": "Telangana unveils new Logistics Policy at Global Summit (8 Dec 2026)",
+   "pub": "Logistics Insider",
+   "url": "https://www.logisticsinsider.in/telangana-new-logistics-policy/",
+   "typ": "news"
+  },
+  {
+   "id": "S514",
+   "t": "Telangana unveils Logistics Policy 2026-31 at Invest Telangana Global Summit (7 Dec 2026)",
+   "pub": "NewsBytes",
+   "url": "https://www.newsbytesapp.com/news/business/telangana-unveils-logistics-policy-2026-31-at-invest-telangana-global-summit/tldr",
+   "typ": "news"
+  },
+  {
+   "id": "S515",
+   "t": "Sunetra Pawar wins Baramati bypoll (4 May 2026)",
+   "pub": "ThePrint",
+   "url": "https://theprint.in/elections/sunetra-pawar-wins-baramati-bypoll-urges-restraint-celebrations-in-memory-of-ajit-pawar/2921674/",
+   "typ": "news"
   },
   {
    "id": "S140",
@@ -2498,12 +2575,15 @@
   "pending": [
    {
     "t": "Constitution (132nd Amendment) Bill, 2026 with Delimitation (Second) Bill and UT Laws (Amendment) Second Bill: Lok Sabha ceiling to 850, assembly ceiling to 650, 33% reservation for women after the next delimitation",
-    "status": "Passed Lok Sabha 1 Dec (363 to 166) and Rajya Sabha 3 Dec (177 to 65); awaits ratification by at least half the state legislatures, then Presidential assent",
-    "asOf": "2026-12-03",
+    "status": "Passed Lok Sabha 1 Dec (363 to 166) and Rajya Sabha 3 Dec (177 to 65); ratified by 14 states by 10 Dec (Keralam rejected it on 10 Dec); Presidential assent reported 12 Dec 2026",
+    "asOf": "2026-12-12",
     "src": [
-     "S58"
+     "S58",
+     "S505",
+     "S506",
+     "S508"
     ],
-    "vs": "S"
+    "vs": "X"
    }
   ]
  },
@@ -2974,13 +3054,14 @@
      10
     ]
    ],
-   "tallyNote": "Election-time result (ECI). Baramati fell vacant after Ajit Pawar's death in Jan 2026; by-election status not verified.",
+   "tallyNote": "Election-time result (ECI). Baramati fell vacant after Ajit Pawar's death in Jan 2026; Sunetra Pawar won the by-election (result 4 May 2026).",
    "src": [
     "S05",
     "S06",
     "S08",
     "S46",
-    "S56"
+    "S56",
+    "S515"
    ],
    "vs": "X"
   },
@@ -10976,16 +11057,18 @@
   },
   {
    "id": "L2",
-   "n": "Constitution (132nd Amendment) Bill, 2026 and Delimitation (Second) Bill",
+   "n": "Constitution (107th Amendment) Act, 2026 (introduced as the 132nd Amendment Bill), Delimitation Act, 2026 and UT Laws (Amendment) Act, 2026",
    "gov": "IN",
-   "kind": "Bill",
+   "kind": "Act",
    "owner": "Ministry of Law and Justice",
-   "status": "Passed by Parliament (3 Dec 2026); state ratification pending",
+   "status": "Presidential assent reported 12 Dec 2026 (All India Radio), after ratification by more than half the states",
    "sector": "Constitutional",
    "fact": "Raises maximum Lok Sabha strength to 850 and state assembly ceiling to 650; 33% reservation for women from the first delimitation after commencement. A Delimitation Commission will redraw constituencies, which will change every constituency map in this app.",
    "src": [
     "S58",
-    "S33"
+    "S33",
+    "S505",
+    "S508"
    ],
    "vs": "X"
   },
@@ -11000,6 +11083,50 @@
    "fact": "Integrates road, sea, rail and inland waterway networks with manufacturing zones and greenfield cities; Rs 400 crore allocated; a Maritime Policy is to be formulated. Kerala MSME Growth Scheme: Rs 100 crore.",
    "src": [
     "S77"
+   ],
+   "vs": "S"
+  },
+  {
+   "id": "P13",
+   "n": "Sagarmala 2.0",
+   "gov": "IN",
+   "kind": "Central scheme",
+   "owner": "Ministry of Ports, Shipping and Waterways",
+   "status": "Approved by Cabinet (9 Dec 2026)",
+   "sector": "Ports and maritime",
+   "fact": "Rs 8,872.85 crore over ten years; five pillars covering port-led development, island development, coastal community development, coastal shipping, port modernisation and port connectivity.",
+   "src": [
+    "S510",
+    "S511"
+   ],
+   "vs": "X"
+  },
+  {
+   "id": "P14",
+   "n": "Gumani to Malda Town rail multitracking (third and fourth lines)",
+   "gov": "IN",
+   "kind": "Sanctioned project",
+   "owner": "Ministry of Railways",
+   "status": "Approved by Cabinet (CCEA, 9 Dec 2026)",
+   "sector": "Railways",
+   "fact": "About Rs 5,451 crore; adds about 59 km across three districts in West Bengal and Jharkhand; completion planned by 2029-30.",
+   "src": [
+    "S512"
+   ],
+   "vs": "S"
+  },
+  {
+   "id": "P15",
+   "n": "Telangana Logistics Policy",
+   "gov": "TG",
+   "kind": "State policy",
+   "owner": "Industries and Commerce Department",
+   "status": "Released 7 Dec 2026 at the Invest Telangana Global Summit; in force from a date to be notified in the Gazette",
+   "sector": "Logistics",
+   "fact": "Replaces the 2021-26 policy for five years from notification (reported as 2026-31 and as 2027-31). Mega projects (Rs 200 crore or 1,000 jobs): 25% capital subsidy up to Rs 50 crore over ten years; logistics recognised as an industry.",
+   "src": [
+    "S513",
+    "S514"
    ],
    "vs": "S"
   },
@@ -11150,20 +11277,68 @@
    "IN",
    "Rajya Sabha passes the delimitation and women's reservation package, 177 to 65",
    "S58"
-  ]
- ],
- "upcoming": [
+  ],
   [
    "2026-12-07",
    "IN",
-   "Special assembly sittings to ratify the 132nd Amendment reported for 7 to 11 Dec: Assam, Manipur and Bihar on 7 Dec, Chhattisgarh on 9 Dec, Gujarat on 10 Dec, Sikkim and Goa on 11 Dec",
-   "S500"
+   "Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh assemblies ratify the 132nd Amendment",
+   "S505"
   ],
+  [
+   "2026-12-08",
+   "MH",
+   "Maharashtra legislature ratifies the 132nd Amendment",
+   "S505"
+  ],
+  [
+   "2026-12-09",
+   "IN",
+   "Meghalaya, Arunachal Pradesh, Mizoram and Chhattisgarh assemblies ratify the 132nd Amendment",
+   "S505"
+  ],
+  [
+   "2026-12-10",
+   "IN",
+   "West Bengal, Odisha, Gujarat and Uttarakhand assemblies ratify the 132nd Amendment, taking the count to 14 of 28 states",
+   "S505"
+  ],
+  [
+   "2026-12-10",
+   "KL",
+   "Keralam Legislative Assembly rejects ratification of the 132nd Amendment, the first state to do so",
+   "S506"
+  ],
+  [
+   "2026-12-12",
+   "UP",
+   "Uttar Pradesh Assembly ratifies the 132nd Amendment",
+   "S507"
+  ],
+  [
+   "2026-12-12",
+   "IN",
+   "All India Radio reports Presidential assent to the Constitution (107th Amendment) Act, Delimitation Act and UT Laws (Amendment) Act, 2026",
+   "S508"
+  ],
+  [
+   "2026-12-09",
+   "IN",
+   "Union Cabinet approves Sagarmala 2.0 (Rs 8,872.85 crore over ten years) and the Rs 5,451 crore Gumani to Malda Town rail multitracking project",
+   "S510"
+  ]
+ ],
+ "upcoming": [
   [
    "2026-12-15",
    "IN",
    "Union Council of Ministers reshuffle reported likely before this date (unconfirmed)",
    "S60"
+  ],
+  [
+   "2026-12-21",
+   "IN",
+   "Winter Session of Parliament, 21 to 30 Dec",
+   "S509"
   ],
   [
    "2026-12-20",
@@ -11194,12 +11369,6 @@
    "RJ",
    "Rajasthan Chief Secretary V. Srinivas's extension ends",
    "S69"
-  ],
-  [
-   "2027",
-   "IN",
-   "State legislatures to ratify the 132nd Amendment (at least half needed) before Presidential assent",
-   "S58"
   ]
  ],
  "opportunities": [
@@ -11324,10 +11493,12 @@
    "unit": "Softlink Global",
    "gov": "IN",
    "ev": [
-    "P6"
+    "P6",
+    "P13"
    ],
    "src": [
-    "S38"
+    "S38",
+    "S510"
    ],
    "problem": "An incentive for shifting cargo to waterways needs verifiable shipment-level evidence for claims.",
    "route": "Ministry of Ports, Shipping and Waterways (Directorate General of Shipping likely administrator).",

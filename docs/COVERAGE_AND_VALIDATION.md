@@ -1,6 +1,6 @@
 # Coverage and validation report
 
-Generated 2026-12-07 from data/bgi-data.js (baseline 2026-12-06).
+Generated 2026-12-14 from data/bgi-data.js (baseline 2026-12-06).
 
 ## Coverage
 
@@ -17,9 +17,9 @@ Generated 2026-12-07 from data/bgi-data.js (baseline 2026-12-06).
 | Senior officials | 317 | n/a | Maharashtra in depth; Chief Secretaries or Advisers for 35 of 36 States/UTs |
 | State councils of ministers | 31 | 31 | Maharashtra plus 30 others; 607 ministers |
 | Election-time seat tallies | 31 | 31 | One per legislature |
-| Schemes, policies, laws | 14 | catalogue | Priority sectors only |
+| Schemes, policies, laws | 17 | catalogue | Priority sectors only |
 | Projects, tenders, contracts, PSUs, audits | 0 | n/a | Not collected |
-| Sources | 332 | n/a | |
+| Sources | 343 | n/a | |
 
 ## Verification status of records
 
@@ -27,10 +27,10 @@ Generated 2026-12-07 from data/bgi-data.js (baseline 2026-12-06).
 |---|---|
 | Official, possibly outdated | 31 |
 | Primary official | 58 |
-| Secondary only | 236 |
-| Cross-verified | 78 |
+| Secondary only | 238 |
+| Cross-verified | 79 |
 
-## Checks: 1971 passed, 0 failed, 0 flagged
+## Checks: 1986 passed, 0 failed, 0 flagged
 
 
 All other checks passed.
