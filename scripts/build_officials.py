@@ -5,16 +5,30 @@ File format:
   #SRC key | title | publisher | url        (one or more)
   #PENDING free text                        (optional: reported but unconfirmed moves)
   Name | batch | post and departments | since (YYYY-MM[-DD] or free text) | source keys (a,b) | vs code
-Source ids are assigned from S200 upward in file order, so reruns are stable while files are unchanged.
+Source ids are permanent. data/raw/officials/source_ids.json maps "STATE|url" to its id; a source
+already in the registry keeps its id forever, whatever is added or removed around it. A new source gets
+the next free id in S332-S399, then S2000 upward, and is written back to the registry. Never renumber.
 Chief Secretaries are kept in bgi-data.js and must not be repeated here.
 """
 import json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw" / "officials"
 DATE = re.compile(r"^\d{4}(-\d{2}){0,2}$")
+REG = RAW / "source_ids.json"
+# Other id blocks: bgi-data.js S1-S199 and S500+, cabinets S140-S169, scheme lines S400-S499.
+BLOCKS = [(332, 399), (2000, 9999)]
+
+def next_free(used):
+    for lo, hi in BLOCKS:
+        for n in range(lo, hi + 1):
+            if f"S{n}" not in used:
+                return f"S{n}"
+    raise SystemExit("no free official source ids left")
 
 def main():
-    sources, offs, pending, n = [], [], {}, 200
+    reg = json.loads(REG.read_text()) if REG.exists() else {}
+    used = set(reg.values())
+    sources, offs, pending, added = [], [], {}, []
     for p in sorted(RAW.glob("*.txt")):
         gov, keys, i = p.stem, {}, 0
         for line in p.read_text().splitlines():
@@ -22,7 +36,12 @@ def main():
                 continue
             if line.startswith("#SRC"):
                 k, t, pub, url = [x.strip() for x in line[4:].split("|")]
-                sid = f"S{n}"; n += 1
+                rk = f"{gov}|{url}"
+                if rk not in reg:
+                    reg[rk] = next_free(used); used.add(reg[rk]); added.append(reg[rk])
+                sid = reg[rk]
+                if sid in keys.values():
+                    raise SystemExit(f"{p.name}: same url listed twice ({url})")
                 keys[k] = sid
                 typ = "official" if pub.startswith(("Government", "Chief Secretary")) else "news"
                 sources.append({"id": sid, "t": t, "pub": pub, "url": url, "typ": typ})
@@ -50,7 +69,12 @@ def main():
           "(function (B) {\n  B.sources.push(...%s);\n  B.officials.push(...%s);\n  B.officials_pending = %s;\n})(window.BGI);\n"
           % (json.dumps(sources, ensure_ascii=False), json.dumps(offs, ensure_ascii=False), json.dumps(pending, ensure_ascii=False)))
     (ROOT / "data" / "bgi-officials.js").write_text(js)
-    print(f"{len(offs)} officials across {len({o['gov'] for o in offs})} states, sources S200-S{n - 1}")
+    ids = [x["id"] for x in sources]
+    if len(ids) != len(set(ids)):
+        raise SystemExit("duplicate official source ids")
+    REG.write_text(json.dumps(reg, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    print(f"{len(offs)} officials across {len({o['gov'] for o in offs})} states, {len(sources)} sources"
+          + (f", new ids {', '.join(added)}" if added else ", no new source ids"))
 
 if __name__ == "__main__":
     main()
