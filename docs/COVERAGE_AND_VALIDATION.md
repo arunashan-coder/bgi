@@ -19,7 +19,7 @@ Generated 2026-12-14 from data/bgi-data.js (baseline 2026-12-06).
 | Election-time seat tallies | 31 | 31 | One per legislature |
 | Schemes, policies, laws | 17 | catalogue | Priority sectors only |
 | Projects, tenders, contracts, PSUs, audits | 0 | n/a | Not collected |
-| Sources | 343 | n/a | |
+| Sources | 345 | n/a | |
 
 ## Verification status of records
 
@@ -27,10 +27,10 @@ Generated 2026-12-14 from data/bgi-data.js (baseline 2026-12-06).
 |---|---|
 | Official, possibly outdated | 31 |
 | Primary official | 58 |
-| Secondary only | 238 |
-| Cross-verified | 79 |
+| Secondary only | 237 |
+| Cross-verified | 80 |
 
-## Checks: 1986 passed, 0 failed, 0 flagged
+## Checks: 1987 passed, 0 failed, 0 flagged
 
 
 All other checks passed.
