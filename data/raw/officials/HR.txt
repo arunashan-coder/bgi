@@ -5,6 +5,8 @@
 #SRC e | Haryana transfers 14 IAS, HCS officers; D.K. Behera named GMDA CEO (10 Nov 2026) | Indian Masterminds | https://indianmasterminds.com/news/haryana-transfers-14-ias-hcs-officers-pc-meena-dk-behera-249554/
 #SRC f | Haryana to lose 13 IAS officers to retirement in 2027; Sudhir Rajpal retires (30 Nov 2026) | Indian Masterminds | https://indianmasterminds.com/news/haryana-ias-officers-retirement-2027-sudhir-rajpal-anurag-rastogi-254441/
 #SRC g | Posting order (Finance, Mines and Geology charges) | Chief Secretary, Haryana (Services-II) | https://csharyana.gov.in/WriteReadData/Transfers-and-Promotions/Services-II/15885.pdf
+#SRC h | Haryana: 41 officers assigned new roles; S Narayanan named Principal Secretary (18 Dec 2026) | North Block South Block | https://www.northblocksouthblock.com/haryana-41-officers-assigned-new-administrative-roles-s-narayanan-named-principal-secretary/
+#SRC i | IFoS officer to head Youth Empowerment Department in Haryana (18 Dec 2026) | Whispers in the Corridors | https://whispersinthecorridors.in/news/ifos-officer-to-head-youth-empowerment-dept-in-haryana
 Arun Kumar Gupta | 1992 | Principal Secretary to the Chief Minister; additional charge ACS, Urban Local Bodies | 2024-11 | a,b | X
 Saket Kumar | 2005 | Additional Principal Secretary to the Chief Minister; Commissioner and Secretary, Development and Panchayats, Co-operation; MD, Haryana Power Generation Corporation | 2026 | c,d,g | X
 Amit Kumar Agrawal | 2003 | Industries and Commerce; Information and Public Relations; Languages | 2026 | c | S
@@ -13,5 +15,6 @@ Rajeev Ranjan | | Principal Secretary, Labour; additional charge Youth Empowerme
 Pankaj Agarwal | 2000 | Principal Secretary, Agriculture | 2026 | c | S
 Vijayendra Kumar | | Additional Chief Secretary, Co-operation | 2026 | c | S
 C.G. Rajini Kaanthan | | Commissioner and Secretary, Finance; additional charge Mines and Geology | 2026 | g,c | X
-D.K. Behera | | Chief Executive Officer, Gurugram Metropolitan Development Authority | 2026-11-10 | e | S
+D.K. Behera | | Chief Executive Officer, Gurugram Metropolitan Development Authority; additional charge Chairman, Mewat Development Agency (17 Dec 2026) | 2026-11-10 | e,h | S
 Sudhir Rajpal | 1990 | Retired 30 Nov 2026; held Home and Finance Secretary and ACS, Forest (successors not yet confirmed) | 2026-11-30 | f | S
+S. Narayanan | IFS | Principal Secretary, Youth Empowerment and Entrepreneurship | 2026-12-17 | h,i | X

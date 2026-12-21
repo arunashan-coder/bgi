@@ -8,7 +8,7 @@ window.BGI = {
 meta: {
   version: "0.3.0-phase3",
   baseline: "2026-12-06",
-  lastRefresh: "2026-12-14",
+  lastRefresh: "2026-12-21",
   refreshMode: "manual research session (no scheduled ingestion is running)",
   vsLabels: {P:"Primary official", X:"Cross-verified", O:"Official, possibly outdated", S:"Secondary only", D:"Derived", R:"Reference, re-check pending", C:"Conflicting"}
 },
@@ -110,7 +110,8 @@ parliament: {
   {house:"Rajya Sabha",bloc:"NDA",seats:152,asOf:"2026-06-18",src:["S34"],vs:"S",note:"After June 2026 biennial polls; seven AAP MPs merged with BJP earlier in 2026. November 2026 UP polls may have changed this."},
   {house:"Lok Sabha",bloc:"NDA",seats:293,asOf:"2026-06",src:["S33"],vs:"C",note:"Reports vary between 293 and 313 depending on whether a breakaway group of TMC MPs is counted. Not reconciled."}
  ],
- pending:[{t:"Constitution (132nd Amendment) Bill, 2026 with Delimitation (Second) Bill and UT Laws (Amendment) Second Bill: Lok Sabha ceiling to 850, assembly ceiling to 650, 33% reservation for women after the next delimitation",status:"Passed Lok Sabha 1 Dec (363 to 166) and Rajya Sabha 3 Dec (177 to 65); ratified by 14 states by 10 Dec (Keralam rejected it on 10 Dec); Presidential assent reported 12 Dec 2026",asOf:"2026-12-12",src:["S58","S505","S506","S508"],vs:"X"}]
+ pending:[{t:"Constitution (132nd Amendment) Bill, 2026 with Delimitation (Second) Bill and UT Laws (Amendment) Second Bill: Lok Sabha ceiling to 850, assembly ceiling to 650, 33% reservation for women after the next delimitation",status:"Passed Lok Sabha 1 Dec (363 to 166) and Rajya Sabha 3 Dec (177 to 65); ratified by 14 states by 10 Dec (Keralam rejected it on 10 Dec); Presidential assent to the Constitution (107th Amendment) Act on 12 Dec 2026 (Gazette)",asOf:"2026-12-12",src:["S58","S505","S506","S508","S519","S520"],vs:"X"},
+  {t:"Bills listed for the Winter Session, 21 to 30 Dec 2026: Banking Corporate Governance Reforms Bill; Central, Integrated and Union Territory GST (Amendment) Bills; Delhi Laws (Special Provisions) Second (Amendment) Bill; National Anti-Doping (Amendment) Bill; also the Corporate Laws (Amendment) Bill, introduced in March",status:"Listed by the Government; outcome to be checked after the session",asOf:"2026-12-18",src:["S524"],vs:"S"}]
 },
 
 /* ---------- Union Council of Ministers ---------- */
@@ -139,7 +140,7 @@ union: [
  ["Nityanand Rai","M","Home Affairs"],["Anupriya Patel","M","Health and Family Welfare; Chemicals and Fertilizers"],["V. Somanna","M","Jal Shakti; Railways"],
  ["Chandra Sekhar Pemmasani","M","Rural Development; Communications"],["S. P. Singh Baghel","M","Fisheries, Animal Husbandry and Dairying; Panchayati Raj"],
  ["Shobha Karandlaje","M","MSME; Labour and Employment"],["Kirti Vardhan Singh","M","Environment, Forest and Climate Change; External Affairs"],
- ["B. L. Verma","M","Consumer Affairs, Food and Public Distribution; Social Justice and Empowerment",null,null,["S01","S03"],"Rajya Sabha term ended November 2026 without renomination."],
+ ["B. L. Verma","M","Consumer Affairs, Food and Public Distribution; Social Justice and Empowerment","resigned","2026-11-30",["S518","S03"],"Rajya Sabha term ended November 2026 without renomination; resignation accepted by the President on 30 Nov 2026."],
  ["Shantanu Thakur","M","Ports, Shipping and Waterways"],["Suresh Gopi","M","Petroleum and Natural Gas; Tourism"],
  ["L. Murugan","M","Information and Broadcasting; Parliamentary Affairs","resigned","2026-10-13",["S03","S04"]],
  ["Ajay Tamta","M","Road Transport and Highways"],["Bandi Sanjay Kumar","M","Home Affairs"],["Kamlesh Paswan","M","Rural Development"],
@@ -153,7 +154,7 @@ union: [
  ["George Kurian","M","Minority Affairs; Fisheries, Animal Husbandry and Dairying","resigned","2026-06",["S03"]],
  ["Pabitra Margherita","M","External Affairs; Textiles"]
 ],
-unionNote:"Base list from PMO page (S01, updated 16.09.2026), adjusted for resignations confirmed by later sources. Reallocation of portfolios vacated by the three resigned Ministers of State has not been verified. Murugan was formally relieved by gazette notification with effect from 15 Oct 2026 (S59). A wider reshuffle is reported as likely before 15 Dec 2026 but is unconfirmed (S60).",
+unionNote:"Base list from PMO page (S01, updated 16.09.2026), adjusted for resignations confirmed by later sources. Reallocation of portfolios vacated by the four resigned Ministers of State (Kurian, Bittu, Murugan and, on 30 Nov 2026, B. L. Verma, S518) has not been verified. Murugan was formally relieved by gazette notification with effect from 15 Oct 2026 (S59). A wider reshuffle was reported as likely before 15 Dec 2026 (S60, unconfirmed); none had been found in our checks up to 21 Dec 2026.",
 
 /* ---------- States and UTs ---------- */
 /* t: S state | UL UT with legislature | UN UT without legislature. depth: deep | finance | foundation */
@@ -224,9 +225,9 @@ union_budget: {
 },
 
 state_finance: [
- {id:"MH",fy:"2026-27 BE",netExp:769467,capOutlay:97498,fd:150491,fdPct:2.8,rd:-40552,debtPct:20.4,gsdp:5408594,committedPctRR:55,src:["S21","S47"],vs:"X",
+ {id:"MH",fy:"2026-27 BE",netExp:769467,capOutlay:97498,fd:150491,fdPct:2.8,rd:-40552,debtPct:20.4,gsdp:5408594,committedPctRR:55,src:["S21","S47","S528"],vs:"X",
   top:[["Education, sports, arts and culture",108467],["Transport",53928],["Social welfare and nutrition",53430],["Rural development",39294],["Agriculture and allied",39160],["Health and family welfare",37456]],
-  notes:["Presented 6 Mar 2026 by CM Devendra Fadnavis (Finance portfolio after Ajit Pawar's death).","Farm loan waiver up to Rs 2 lakh; incentive up to Rs 50,000 for regular repayers.","Mukhyamantri Mazi Ladki Bahin Yojana: Rs 26,500 crore, down 31% from RE 2025-26.","MMR waterways network planned to expand from 125 km to 340 km.","State cyber security policy and an advanced state data centre in Nagpur."]},
+  notes:["Presented 6 Mar 2026 by CM Devendra Fadnavis (Finance portfolio after Ajit Pawar's death).","Farm loan waiver up to Rs 2 lakh; incentive up to Rs 50,000 for regular repayers.","Mukhyamantri Mazi Ladki Bahin Yojana: Rs 26,500 crore, down 31% from RE 2025-26.","MMR waterways network planned to expand from 125 km to 340 km.","State cyber security policy and an advanced state data centre in Nagpur.","Supplementary demands of Rs 91,118.18 crore tabled on 7 Dec 2026, after Rs 97,706.40 crore in the monsoon session; budget figures above are the original estimates."]},
  {id:"GJ",fy:"2026-27 BE",netExp:360122,capOutlay:107160,fd:65520,fdPct:2.0,rd:25587,debtPct:14.7,gsdp:3324676,src:["S22"],vs:"S",
   top:[["Education, sports, arts and culture",51796],["Transport",29929],["Urban development",28646],["Health and family welfare",24920],["Irrigation and flood control",19589]],
   notes:["Presented 18 Feb 2026 by Finance Minister Kanubhai Desai.","Regional economic plan for six regions: Rs 6,600 crore.","Metro rail in Ahmedabad and Surat: Rs 2,217 crore."]},
@@ -296,10 +297,10 @@ officials: [
  {id:"O4",name:"Pradeep P.",svc:"IAS",cadre:"Maharashtra",post:"CEO, Maharashtra Maritime Board",asOf:"2026-08-12",gov:"MH",src:["S28","S40"],vs:"X"},
  {id:"O5",name:"P. Velrasu",svc:"IAS",batch:2002,cadre:"Maharashtra",post:"Secretary (Forest), Revenue and Forest Department",since:"2026-06-16",prev:[["CEO, MIDC",null,"2026-06-16"]],gov:"MH",src:["S27"],vs:"S"},
  {id:"O6",name:"Rajesh Agarwal",svc:"IAS",batch:1989,cadre:"Maharashtra",post:"Retired (former Chief Secretary, Maharashtra)",since:"2026-11-30",prev:[["Chief Secretary, Maharashtra","2025-11","2026-11-30"]],gov:"MH",src:["S26"],vs:"S"},
- {id:"O7",name:"Manoj Kumar Das",svc:"IAS",batch:1990,cadre:"Gujarat",post:"Chief Secretary, Government of Gujarat",since:"2025-10-31",retire:"20 Dec 2026 (reported); successor not yet announced",gov:"GJ",src:["S61"],vs:"S"},
+ {id:"O7",name:"Manoj Kumar Das",svc:"IAS",batch:1990,cadre:"Gujarat",post:"Chief Secretary, Government of Gujarat",since:"2025-10-31",retire:"31 Dec 2026 (reports of 19 and 20 Dec 2026; an earlier report said 20 Dec); extension or successor not announced",gov:"GJ",src:["S61","S521","S522"],vs:"S"},
  {id:"O8",name:"Sanjay Jaju",svc:"IAS",batch:1992,cadre:"Telangana",post:"Chief Secretary, Government of Telangana",since:"2026-06-30",prev:[["Secretary, Government of India (central deputation)",null,"2026-06"]],retire:"February 2029 (reported)",gov:"TG",src:["S62"],vs:"S"},
  {id:"O9",name:"G. Sai Prasad",svc:"IAS",batch:1991,cadre:"Andhra Pradesh",post:"Chief Secretary, Government of Andhra Pradesh",since:"2026-03-01",prev:[["Special Chief Secretary, Water Resources",null,"2026-02-28"]],retire:"Extended to 31 May 2027",gov:"AP",src:["S63"],vs:"S"},
- {id:"O10",name:"M. Sai Kumar",svc:"IAS",batch:1990,cadre:"Tamil Nadu",post:"Chief Secretary, Government of Tamil Nadu",since:"2026-04-08",retire:"Extended to 28 Feb 2027; successor search reported",gov:"TN",src:["S64"],vs:"S"},
+ {id:"O10",name:"M. Sai Kumar",svc:"IAS",batch:1990,cadre:"Tamil Nadu",post:"Chief Secretary, Government of Tamil Nadu",since:"2026-04-08",retire:"Extended to 28 Feb 2027; M.A. Siddique named to take charge on 1 Mar 2027",gov:"TN",src:["S64","S523"],vs:"S"},
  {id:"O11",name:"Shalini Rajneesh",svc:"IAS",batch:1989,cadre:"Karnataka",post:"Chief Secretary, Government of Karnataka",since:"2024-07-31",asOf:"2026-11-24",gov:"KA",src:["S65"],vs:"S"},
  {id:"O12",name:"Bishwanath Sinha",svc:"IAS",batch:1992,cadre:"Keralam",post:"Chief Secretary, Government of Keralam",since:"2026-06-30",prev:[["Additional Chief Secretary, Home and Vigilance","2023","2026-06-30"]],gov:"KL",src:["S66"],vs:"S"},
  {id:"O13",name:"Shashi Prakash Goyal",svc:"IAS",batch:1989,cadre:"Uttar Pradesh",post:"Chief Secretary, Government of Uttar Pradesh",since:"2025-07-31",retire:"January 2027 (reported)",gov:"UP",src:["S67"],vs:"S"},
@@ -322,11 +323,12 @@ schemes: [
  {id:"P9",n:"Telangana CM Overseas Employment Programme",gov:"TG",kind:"State programme",owner:"Government of Telangana",status:"Announced (Budget 2026-27)",sector:"Skilling",fact:"Skilling, language training and visa guidance for youth seeking jobs abroad.",src:["S49"],vs:"S"},
  {id:"P10",n:"Maharashtra farm loan waiver (Punyashlok Ahilyadevi Holkar Shetkari Karjmafi)",gov:"MH",kind:"State scheme",owner:"Co-operation / Finance",status:"Announced (Budget 2026-27)",sector:"Agriculture",fact:"Waiver up to Rs 2 lakh; incentive up to Rs 50,000 for regular repayers.",src:["S21"],vs:"S"},
  {id:"L1",n:"Kerala (Alteration of Name) Act, 2026",gov:"KL",kind:"Act",owner:"Ministry of Home Affairs",status:"In force from 25 Aug 2026",sector:"Constitutional",fact:"State renamed Keralam; First Schedule amended.",src:["S14"],vs:"S"},
- {id:"L2",n:"Constitution (107th Amendment) Act, 2026 (introduced as the 132nd Amendment Bill), Delimitation Act, 2026 and UT Laws (Amendment) Act, 2026",gov:"IN",kind:"Act",owner:"Ministry of Law and Justice",status:"Presidential assent reported 12 Dec 2026 (All India Radio), after ratification by more than half the states",sector:"Constitutional",fact:"Raises maximum Lok Sabha strength to 850 and state assembly ceiling to 650; 33% reservation for women from the first delimitation after commencement. A Delimitation Commission will redraw constituencies, which will change every constituency map in this app.",src:["S58","S33","S505","S508"],vs:"X"},
+ {id:"L2",n:"Constitution (107th Amendment) Act, 2026 (introduced as the 132nd Amendment Bill), Delimitation Act, 2026 and UT Laws (Amendment) Act, 2026",gov:"IN",kind:"Act",owner:"Ministry of Law and Justice",status:"Presidential assent to the Constitution (107th Amendment) Act on 12 Dec 2026 (Gazette), after ratification by more than half the states",sector:"Constitutional",fact:"Raises maximum Lok Sabha strength to 850 and state assembly ceiling to 650; 33% reservation for women from the first delimitation after commencement. A Delimitation Commission will redraw constituencies, which will change every constituency map in this app.",src:["S58","S33","S505","S508","S519","S520"],vs:"X"},
  {id:"P11",n:"Mission Samudra and a new Maritime Policy (Keralam)",gov:"KL",kind:"State programme",owner:"Government of Keralam",status:"Announced (Budget 2026-27)",sector:"Logistics",fact:"Integrates road, sea, rail and inland waterway networks with manufacturing zones and greenfield cities; Rs 400 crore allocated; a Maritime Policy is to be formulated. Kerala MSME Growth Scheme: Rs 100 crore.",src:["S77"],vs:"S"},
  {id:"P13",n:"Sagarmala 2.0",gov:"IN",kind:"Central scheme",owner:"Ministry of Ports, Shipping and Waterways",status:"Approved by Cabinet (9 Dec 2026)",sector:"Ports and maritime",fact:"Rs 8,872.85 crore over ten years; five pillars covering port-led development, island development, coastal community development, coastal shipping, port modernisation and port connectivity.",src:["S510","S511"],vs:"X"},
  {id:"P14",n:"Gumani to Malda Town rail multitracking (third and fourth lines)",gov:"IN",kind:"Sanctioned project",owner:"Ministry of Railways",status:"Approved by Cabinet (CCEA, 9 Dec 2026)",sector:"Railways",fact:"About Rs 5,451 crore; adds about 59 km across three districts in West Bengal and Jharkhand; completion planned by 2029-30.",src:["S512"],vs:"S"},
  {id:"P15",n:"Telangana Logistics Policy",gov:"TG",kind:"State policy",owner:"Industries and Commerce Department",status:"Released 7 Dec 2026 at the Invest Telangana Global Summit; in force from a date to be notified in the Gazette",sector:"Logistics",fact:"Replaces the 2021-26 policy for five years from notification (reported as 2026-31 and as 2027-31). Mega projects (Rs 200 crore or 1,000 jobs): 25% capital subsidy up to Rs 50 crore over ten years; logistics recognised as an industry.",src:["S513","S514"],vs:"S"},
+ {id:"P16",n:"Semicon 2.0 (India Semiconductor Mission)",gov:"IN",kind:"Central scheme",owner:"Ministry of Electronics and Information Technology",status:"Approved by Cabinet (15 Jul 2026); applications open for Pillars 1 to 4",sector:"Electronics and IT",fact:"Outlay Rs 1,27,500 crore; six pillars covering design, machines and materials, fabs, ATMP and OSAT, research and development, and talent development. Pillar 1 (Design) guidelines launched, reported 19 Dec 2026.",src:["S526","S527"],vs:"X"},
  {id:"P12",n:"UP skill centre expansion and AI mission",gov:"UP",kind:"State programme",owner:"Government of Uttar Pradesh",status:"Announced (Budget 2026-27)",sector:"Skilling",fact:"More capacity at existing skill development centres and new centres including separate centres for women; missions for emerging technologies and AI; Sardar Vallabh Bhai Patel Employment and Industrial Zone scheme Rs 575 crore.",src:["S73"],vs:"S"}
 ],
 
@@ -360,16 +362,20 @@ events: [
  ["2026-12-10","IN","West Bengal, Odisha, Gujarat and Uttarakhand assemblies ratify the 132nd Amendment, taking the count to 14 of 28 states","S505"],
  ["2026-12-10","KL","Keralam Legislative Assembly rejects ratification of the 132nd Amendment, the first state to do so","S506"],
  ["2026-12-12","UP","Uttar Pradesh Assembly ratifies the 132nd Amendment","S507"],
- ["2026-12-12","IN","All India Radio reports Presidential assent to the Constitution (107th Amendment) Act, Delimitation Act and UT Laws (Amendment) Act, 2026","S508"],
- ["2026-12-09","IN","Union Cabinet approves Sagarmala 2.0 (Rs 8,872.85 crore over ten years) and the Rs 5,451 crore Gumani to Malda Town rail multitracking project","S510"]
+ ["2026-12-12","IN","President gives assent to the Constitution (One Hundred and Seventh Amendment) Act, 2026, published in the Gazette the same day","S519"],
+ ["2026-12-12","IN","All India Radio reports Presidential assent to the Delimitation Act and UT Laws (Amendment) Act, 2026","S508"],
+ ["2026-12-09","IN","Union Cabinet approves Sagarmala 2.0 (Rs 8,872.85 crore over ten years) and the Rs 5,451 crore Gumani to Malda Town rail multitracking project","S510"],
+ ["2026-11-30","IN","MoS B. L. Verma resigns from the Council of Ministers; President accepts with immediate effect","S518"],
+ ["2026-12-16","IN","India and the European Union sign their Free Trade Agreement; entry into force expected in 2027","S525"],
+ ["2026-12-17","RJ","Rajasthan transfers 32 IAS officers; T. Ravikant takes Industries and Praveen Gupta takes Home","S336"],
+ ["2026-12-19","TN","M.A. Siddique appointed Officer on Special Duty in the Chief Secretary's office, to take charge as Chief Secretary on 1 Mar 2027","S523"]
 ],
 upcoming: [
- ["2026-12-15","IN","Union Council of Ministers reshuffle reported likely before this date (unconfirmed)","S60"],
  ["2026-12-21","IN","Winter Session of Parliament, 21 to 30 Dec","S509"],
- ["2026-12-20","GJ","Gujarat Chief Secretary Manoj Kumar Das due to retire; successor not announced","S61"],
+ ["2026-12-31","GJ","Gujarat Chief Secretary Manoj Kumar Das's tenure ends (reported); extension or successor not announced","S521"],
  ["2026-12-31","HR","Haryana Chief Secretary Anurag Rastogi's extension ends","S68"],
  ["2027-01","UP","UP Chief Secretary Shashi Prakash Goyal's reported retirement","S67"],
- ["2027-02-28","TN","Tamil Nadu Chief Secretary M. Sai Kumar's extension ends","S64"],
+ ["2027-02-28","TN","Tamil Nadu Chief Secretary M. Sai Kumar's extension ends; M.A. Siddique named to take charge on 1 Mar 2027","S523"],
  ["2027-02-28","RJ","Rajasthan Chief Secretary V. Srinivas's extension ends","S69"]
 ],
 
@@ -408,8 +414,8 @@ opportunities: [
   problem:"The Union Budget plans 1.5 lakh trained geriatric caregivers over five years.",
   route:"Owner ministry to be confirmed (likely MSDE with Social Justice / Health); CSR co-funding.",
   sc:[5,7,9,6,8,7,5,4,8],conf:"Medium",risk:"Medium",riskNote:"Scheme owner and guidelines not yet published."},
- {id:"OP9",t:"Export-readiness platform for MSMEs aligned to the SME Growth Fund",unit:"New venture",gov:"IN",ev:["P4"],src:["S37"],
-  problem:"A Rs 10,000 crore fund for champion MSMEs will need pipelines of investable, export-ready firms.",
+ {id:"OP9",t:"Export-readiness platform for MSMEs aligned to the SME Growth Fund",unit:"New venture",gov:"IN",ev:["P4"],src:["S37","S525"],
+  problem:"A Rs 10,000 crore fund for champion MSMEs will need pipelines of investable, export-ready firms. The India-EU Free Trade Agreement signed on 16 Dec 2026 adds a new export market case.",
   route:"Ministry of MSME; SIDBI (likely fund manager, unconfirmed).",
   sc:[7,5,7,6,7,6,5,7,9],conf:"Low",risk:"High",riskNote:"Fund structure unknown; a speculative fit."},
  {id:"OP10",t:"Integrated multimodal logistics visibility platform for Keralam's Mission Samudra",unit:"Softlink Global",gov:"KL",ev:["P11"],src:["S77"],
@@ -514,7 +520,21 @@ coverage: [
     S("S514", "Telangana unveils Logistics Policy 2026-31 at Invest Telangana Global Summit (7 Dec 2026)", "NewsBytes", "https://www.newsbytesapp.com/news/business/telangana-unveils-logistics-policy-2026-31-at-invest-telangana-global-summit/tldr", "news"),
     S("S515", "Sunetra Pawar wins Baramati bypoll (4 May 2026)", "ThePrint", "https://theprint.in/elections/sunetra-pawar-wins-baramati-bypoll-urges-restraint-celebrations-in-memory-of-ajit-pawar/2921674/", "news"),
     S("S516", "Chief Secretary: list of Advisers and Chief Secretaries, Chandigarh Administration (page updated 14 Dec 2026)", "Chandigarh Administration", "https://chandigarh.gov.in/chief-secretary", "official"),
-    S("S517", "1995-batch IAS officer H Rajesh Prasad is new Chandigarh Chief Secretary (4 Oct 2025)", "The Tribune", "https://www.tribuneindia.com/news/chandigarh/1995-batch-ias-officer-h-rajesh-prasad-is-new-chandigarh-chief-secretary", "news")
+    S("S517", "1995-batch IAS officer H Rajesh Prasad is new Chandigarh Chief Secretary (4 Oct 2025)", "The Tribune", "https://www.tribuneindia.com/news/chandigarh/1995-batch-ias-officer-h-rajesh-prasad-is-new-chandigarh-chief-secretary", "news"),
+    S("S518", "Press Communique: resignation of B. L. Verma accepted (30 Nov 2026)", "President's Secretariat", "https://presidentofindia.nic.in/press_releases/press-communique-40", "primary"),
+    S("S519", "The Constitution (One Hundred and Seventh Amendment) Act, 2026, Gazette of India Extraordinary, Part II, Section 1, No. 53 (12 Dec 2026)", "Ministry of Law and Justice", "https://egazette.gov.in/WriteReadData/2026/278682.pdf", "primary"),
+    S("S520", "Law Minister welcomes Presidential assent to the 107th Amendment Act (13 Dec 2026)", "PIB", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349050&reg=3&lang=1", "primary"),
+    S("S521", "Who will be Gujarat's next Chief Secretary? M.K. Das may get extension (19 Dec 2026)", "Gujarat Samachar", "https://english.gujaratsamachar.com/news/gujarat/who-will-be-gujarats-next-chief-secretary-mk-das-may-get-extension-jayanti-ravi-among-contenders-26256815115", "news"),
+    S("S522", "Gujarat Chief Secretary Manoj Kumar Das may get tenure extension (page dated 20 Dec 2026)", "Indian Masterminds", "https://indianmasterminds.com/news/gujarat-chief-secretary-manoj-kumar-das-tenure-extension-succession-race-252810/", "news"),
+    S("S523", "M A Siddique appointed Officer on Special Duty; to become next Tamil Nadu Chief Secretary in March 2027 (19 Dec 2026)", "ETV Bharat", "https://www.etvbharat.com/en/state/m-a-siddique-appointed-osd-to-become-next-tamil-nadu-chief-secretary-in-march-2027-enn26121903133", "news"),
+    S("S524", "Government lists six new bills for the Winter Session beginning 21 Dec (18 Dec 2026)", "All India Radio News", "https://newsonair.gov.in/govt-lists-6-new-bills-including-stricter-anti-doping-law-for-winter-session-of-parliament-beginning-dec-21/", "official-media"),
+    S("S525", "India-EU trade pact may draw fresh investment, boost exports to Europe (20 Dec 2026)", "Business Standard", "https://business-standard.com/amp/economy/news/india-eu-trade-pact-may-draw-fresh-investment-boost-exports-to-europe-126122000308_1.html", "news"),
+    S("S526", "Semicon 2.0 backgrounder (17 Sep 2026)", "PIB", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311220&reg=48&lang=2", "primary"),
+    S("S527", "Government launches design guidelines under Semicon India 2.0 (19 Dec 2026)", "Telangana Today (IANS)", "https://telanganatoday.com/government-launches-design-guidelines-under-semicon-india-2-0", "news"),
+    S("S528", "Maharashtra tables Rs 91,118.18 crore supplementary demands (7 Dec 2026)", "NationPress", "https://www.nationpress.com/national/maha-tables-indian-rupee9111818-cr-supplementary-demands", "news"),
+    S("S529", "Assam tables Rs 16,955 crore supplementary budget for 2026-27 (15 Dec 2026)", "The Sentinel", "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-tables-16955-crore-supplementary-budget-for-202627", "news"),
+    S("S530", "MP tables Rs 10,792 crore second supplementary budget in Assembly (8 Dec 2026)", "Punjab Kesari", "https://english.punjabkesari.com/india/winter-session-mp-tables-rs-10792-cr-second-supplementary-budget-in-assembly", "news"),
+    S("S531", "Jharkhand: Rs 7,741 crore supplementary budget tabled on second day of winter session (18 Dec 2026)", "The Hawk", "https://www.thehawk.in/news/states-and-uts/jharkhand/jkhand-assembly-winter-sessions-2nd-day-marred-by-uproar-rs-7741-cr-supplementary-budget-tabled", "news")
   );
 
   /* ---- state budget profiles, 2026-27 BE, Rs crore ---- */
@@ -540,6 +560,11 @@ coverage: [
     F("JK", "S96", 105958, 25236, 14685, 4.6, 9378, 48, 315822, [], ["Presented by CM Omar Abdullah on 6 Feb 2026.", "Liabilities figure is the end of 2024-25, not 2026-27.", "No sector ranking published in the PRS analysis."]),
     F("PY", "S97", 13249, null, 1284, 2.1, -150, null, 61460, [], ["Presented by CM N. Rangasamy on 24 Aug 2026, after the April 2026 election.", "Capital outlay, liabilities and sector allocations not stated in the PRS analysis."])
   );
+  /* Supplementary demands tabled after the budget; the profile figures stay at the original estimates. */
+  const SUP = (id, src, note) => { const f = B.state_finance.find(x => x.id === id); f.src.push(src); f.notes.push(note); };
+  SUP("AS", "S529", "Supplementary demands of Rs 16,955.04 crore tabled on 14 Dec 2026; figures above are the original estimates.");
+  SUP("MP", "S530", "Second supplementary budget of about Rs 10,792.89 crore tabled on 8 Dec 2026; figures above are the original estimates.");
+  SUP("JH", "S531", "Second supplementary budget of Rs 7,741 crore tabled in the winter session (reported 18 Dec 2026); figures above are the original estimates.");
   const FIN = new Set(B.state_finance.map(f => f.id));
   B.states.forEach(s => { if (FIN.has(s.id) && s.depth === "foundation") s.depth = "finance"; });
 

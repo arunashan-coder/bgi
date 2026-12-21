@@ -1160,6 +1160,104 @@
   "typ": "news"
  },
  {
+  "id": "S518",
+  "t": "Press Communique: resignation of B. L. Verma accepted (30 Nov 2026)",
+  "pub": "President's Secretariat",
+  "url": "https://presidentofindia.nic.in/press_releases/press-communique-40",
+  "typ": "primary"
+ },
+ {
+  "id": "S519",
+  "t": "The Constitution (One Hundred and Seventh Amendment) Act, 2026, Gazette of India Extraordinary, Part II, Section 1, No. 53 (12 Dec 2026)",
+  "pub": "Ministry of Law and Justice",
+  "url": "https://egazette.gov.in/WriteReadData/2026/278682.pdf",
+  "typ": "primary"
+ },
+ {
+  "id": "S520",
+  "t": "Law Minister welcomes Presidential assent to the 107th Amendment Act (13 Dec 2026)",
+  "pub": "PIB",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349050&reg=3&lang=1",
+  "typ": "primary"
+ },
+ {
+  "id": "S521",
+  "t": "Who will be Gujarat's next Chief Secretary? M.K. Das may get extension (19 Dec 2026)",
+  "pub": "Gujarat Samachar",
+  "url": "https://english.gujaratsamachar.com/news/gujarat/who-will-be-gujarats-next-chief-secretary-mk-das-may-get-extension-jayanti-ravi-among-contenders-26256815115",
+  "typ": "news"
+ },
+ {
+  "id": "S522",
+  "t": "Gujarat Chief Secretary Manoj Kumar Das may get tenure extension (page dated 20 Dec 2026)",
+  "pub": "Indian Masterminds",
+  "url": "https://indianmasterminds.com/news/gujarat-chief-secretary-manoj-kumar-das-tenure-extension-succession-race-252810/",
+  "typ": "news"
+ },
+ {
+  "id": "S523",
+  "t": "M A Siddique appointed Officer on Special Duty; to become next Tamil Nadu Chief Secretary in March 2027 (19 Dec 2026)",
+  "pub": "ETV Bharat",
+  "url": "https://www.etvbharat.com/en/state/m-a-siddique-appointed-osd-to-become-next-tamil-nadu-chief-secretary-in-march-2027-enn26121903133",
+  "typ": "news"
+ },
+ {
+  "id": "S524",
+  "t": "Government lists six new bills for the Winter Session beginning 21 Dec (18 Dec 2026)",
+  "pub": "All India Radio News",
+  "url": "https://newsonair.gov.in/govt-lists-6-new-bills-including-stricter-anti-doping-law-for-winter-session-of-parliament-beginning-dec-21/",
+  "typ": "official-media"
+ },
+ {
+  "id": "S525",
+  "t": "India-EU trade pact may draw fresh investment, boost exports to Europe (20 Dec 2026)",
+  "pub": "Business Standard",
+  "url": "https://business-standard.com/amp/economy/news/india-eu-trade-pact-may-draw-fresh-investment-boost-exports-to-europe-126122000308_1.html",
+  "typ": "news"
+ },
+ {
+  "id": "S526",
+  "t": "Semicon 2.0 backgrounder (17 Sep 2026)",
+  "pub": "PIB",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311220&reg=48&lang=2",
+  "typ": "primary"
+ },
+ {
+  "id": "S527",
+  "t": "Government launches design guidelines under Semicon India 2.0 (19 Dec 2026)",
+  "pub": "Telangana Today (IANS)",
+  "url": "https://telanganatoday.com/government-launches-design-guidelines-under-semicon-india-2-0",
+  "typ": "news"
+ },
+ {
+  "id": "S528",
+  "t": "Maharashtra tables Rs 91,118.18 crore supplementary demands (7 Dec 2026)",
+  "pub": "NationPress",
+  "url": "https://www.nationpress.com/national/maha-tables-indian-rupee9111818-cr-supplementary-demands",
+  "typ": "news"
+ },
+ {
+  "id": "S529",
+  "t": "Assam tables Rs 16,955 crore supplementary budget for 2026-27 (15 Dec 2026)",
+  "pub": "The Sentinel",
+  "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-tables-16955-crore-supplementary-budget-for-202627",
+  "typ": "news"
+ },
+ {
+  "id": "S530",
+  "t": "MP tables Rs 10,792 crore second supplementary budget in Assembly (8 Dec 2026)",
+  "pub": "Punjab Kesari",
+  "url": "https://english.punjabkesari.com/india/winter-session-mp-tables-rs-10792-cr-second-supplementary-budget-in-assembly",
+  "typ": "news"
+ },
+ {
+  "id": "S531",
+  "t": "Jharkhand: Rs 7,741 crore supplementary budget tabled on second day of winter session (18 Dec 2026)",
+  "pub": "The Hawk",
+  "url": "https://www.thehawk.in/news/states-and-uts/jharkhand/jkhand-assembly-winter-sessions-2nd-day-marred-by-uproar-rs-7741-cr-supplementary-budget-tabled",
+  "typ": "news"
+ },
+ {
   "id": "S140",
   "t": "Fourth N. Chandrababu Naidu ministry (Wikipedia mirror)",
   "pub": "Wikipedia (mirror)",
@@ -1692,6 +1790,20 @@
   "typ": "official"
  },
  {
+  "id": "S334",
+  "t": "Haryana: 41 officers assigned new roles; S Narayanan named Principal Secretary (18 Dec 2026)",
+  "pub": "North Block South Block",
+  "url": "https://www.northblocksouthblock.com/haryana-41-officers-assigned-new-administrative-roles-s-narayanan-named-principal-secretary/",
+  "typ": "news"
+ },
+ {
+  "id": "S335",
+  "t": "IFoS officer to head Youth Empowerment Department in Haryana (18 Dec 2026)",
+  "pub": "Whispers in the Corridors",
+  "url": "https://whispersinthecorridors.in/news/ifos-officer-to-head-youth-empowerment-dept-in-haryana",
+  "typ": "news"
+ },
+ {
   "id": "S246",
   "t": "Around two dozen IAS officers transferred in Jharkhand (Aug 2024)",
   "pub": "ThePrint (PTI)",
@@ -2084,6 +2196,20 @@
   "typ": "news"
  },
  {
+  "id": "S336",
+  "t": "Rajasthan transfers 32 IAS officers; T. Ravikant gets Industries (18 Dec 2026)",
+  "pub": "NationPress",
+  "url": "https://www.nationpress.com/national/rajasthan-transfers-32-ias-officers",
+  "typ": "news"
+ },
+ {
+  "id": "S337",
+  "t": "Rajasthan Govt transfers 32 IAS officers; Sreya Guha appointed ACS Tourism (18 Dec 2026)",
+  "pub": "APAC News Network",
+  "url": "https://apacnewsnetwork.com/2026/12/rajasthan-govt-transfers-32-ias-officers-sreya-guha-appointed-as-additional-chief-secretary-tourism/",
+  "typ": "news"
+ },
+ {
   "id": "S302",
   "t": "Who's who: heads of departments",
   "pub": "Government of Sikkim",
@@ -2207,6 +2333,20 @@
   "t": "Tamil Nadu government announces IAS reshuffle across key departments (12 May 2026)",
   "pub": "The South First",
   "url": "https://thesouthfirst.com/tamilnadu/tamil-nadu-government-announces-ias-officers-reshuffle-across-key-departments/",
+  "typ": "news"
+ },
+ {
+  "id": "S338",
+  "t": "M A Siddique appointed Officer on Special Duty; to become next Tamil Nadu Chief Secretary in March 2027 (19 Dec 2026)",
+  "pub": "ETV Bharat",
+  "url": "https://www.etvbharat.com/en/state/m-a-siddique-appointed-osd-to-become-next-tamil-nadu-chief-secretary-in-march-2027-enn26121903133",
+  "typ": "news"
+ },
+ {
+  "id": "S339",
+  "t": "MA Siddique named next Tamil Nadu Chief Secretary (20 Dec 2026)",
+  "pub": "Indian Masterminds",
+  "url": "https://indianmasterminds.com/news/ma-siddique-named-tamil-nadu-chief-secretaryma-siddique-named-tamil-nadu-chief-secretary-259770/",
   "typ": "news"
  },
  {

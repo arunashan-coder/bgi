@@ -45,15 +45,26 @@
  "pending": [
   {
    "t": "Constitution (132nd Amendment) Bill, 2026 with Delimitation (Second) Bill and UT Laws (Amendment) Second Bill: Lok Sabha ceiling to 850, assembly ceiling to 650, 33% reservation for women after the next delimitation",
-   "status": "Passed Lok Sabha 1 Dec (363 to 166) and Rajya Sabha 3 Dec (177 to 65); ratified by 14 states by 10 Dec (Keralam rejected it on 10 Dec); Presidential assent reported 12 Dec 2026",
+   "status": "Passed Lok Sabha 1 Dec (363 to 166) and Rajya Sabha 3 Dec (177 to 65); ratified by 14 states by 10 Dec (Keralam rejected it on 10 Dec); Presidential assent to the Constitution (107th Amendment) Act on 12 Dec 2026 (Gazette)",
    "asOf": "2026-12-12",
    "src": [
     "S58",
     "S505",
     "S506",
-    "S508"
+    "S508",
+    "S519",
+    "S520"
    ],
    "vs": "X"
+  },
+  {
+   "t": "Bills listed for the Winter Session, 21 to 30 Dec 2026: Banking Corporate Governance Reforms Bill; Central, Integrated and Union Territory GST (Amendment) Bills; Delhi Laws (Special Provisions) Second (Amendment) Bill; National Anti-Doping (Amendment) Bill; also the Corporate Laws (Amendment) Bill, introduced in March",
+   "status": "Listed by the Government; outcome to be checked after the session",
+   "asOf": "2026-12-18",
+   "src": [
+    "S524"
+   ],
+   "vs": "S"
   }
  ]
 }

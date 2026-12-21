@@ -5,9 +5,11 @@
 #SRC e | Tamil Nadu reshuffles top bureaucracy, recasts key administrative posts | The Secretariat | https://thesecretariat.in/article/tamil-nadu-reshuffles-top-bureaucracy-recasts-key-administrative-posts
 #SRC f | Tamil Nadu IAS transfer tag listing (May to July 2026 headlines) | Indian Masterminds | https://indianmasterminds.com/tag/tamil-nadu-ias-transfer
 #SRC g | Tamil Nadu government announces IAS reshuffle across key departments (12 May 2026) | The South First | https://thesouthfirst.com/tamilnadu/tamil-nadu-government-announces-ias-officers-reshuffle-across-key-departments/
+#SRC h | M A Siddique appointed Officer on Special Duty; to become next Tamil Nadu Chief Secretary in March 2027 (19 Dec 2026) | ETV Bharat | https://www.etvbharat.com/en/state/m-a-siddique-appointed-osd-to-become-next-tamil-nadu-chief-secretary-in-march-2027-enn26121903133
+#SRC i | MA Siddique named next Tamil Nadu Chief Secretary (20 Dec 2026) | Indian Masterminds | https://indianmasterminds.com/news/ma-siddique-named-tamil-nadu-chief-secretaryma-siddique-named-tamil-nadu-chief-secretary-259770/
 P. Senthilkumar | | Additional Chief Secretary and Secretary-I to the Chief Minister (oversees Finance, Home, Municipal Administration, Energy, Industries, Highways, Health, Public Works, Vigilance) | 2026-05-10 | a,b | X
 G. Laxmi Priya | | Secretary-II to the Chief Minister | 2026-05-10 | a | S
-M.A. Siddique | | Secretary, Finance | 2026-05 | c | S
+M.A. Siddique | 1995 | Additional Chief Secretary, Finance; Officer on Special Duty in the Chief Secretary's office from 19 Dec 2026 (named to take charge as Chief Secretary on 1 Mar 2027) | 2026-05 | c,h,i | X
 S. Vijayakumar | | Additional Chief Secretary, Industries, Investment Promotion and Commerce | 2026 | e | S
 T. Udhayachandran | | Additional Chief Secretary and CMD, Tamil Nadu Industrial Investment Corporation (TIIC) | 2026-05-13 | d | S
 V. Arun Roy | | Secretary, Higher Education | 2026 | e,f | X

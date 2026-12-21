@@ -119,10 +119,12 @@
   "cadre": "Gujarat",
   "post": "Chief Secretary, Government of Gujarat",
   "since": "2025-10-31",
-  "retire": "20 Dec 2026 (reported); successor not yet announced",
+  "retire": "31 Dec 2026 (reports of 19 and 20 Dec 2026; an earlier report said 20 Dec); extension or successor not announced",
   "gov": "GJ",
   "src": [
-   "S61"
+   "S61",
+   "S521",
+   "S522"
   ],
   "vs": "S"
  },
@@ -178,10 +180,11 @@
   "cadre": "Tamil Nadu",
   "post": "Chief Secretary, Government of Tamil Nadu",
   "since": "2026-04-08",
-  "retire": "Extended to 28 Feb 2027; successor search reported",
+  "retire": "Extended to 28 Feb 2027; M.A. Siddique named to take charge on 1 Mar 2027",
   "gov": "TN",
   "src": [
-   "S64"
+   "S64",
+   "S523"
   ],
   "vs": "S"
  },
@@ -1995,10 +1998,11 @@
   "id": "HR09",
   "name": "D.K. Behera",
   "svc": "IAS",
-  "post": "Chief Executive Officer, Gurugram Metropolitan Development Authority",
+  "post": "Chief Executive Officer, Gurugram Metropolitan Development Authority; additional charge Chairman, Mewat Development Agency (17 Dec 2026)",
   "gov": "HR",
   "src": [
-   "S243"
+   "S243",
+   "S334"
   ],
   "vs": "S",
   "since": "2026-11-10"
@@ -2015,6 +2019,19 @@
   "vs": "S",
   "batch": 1990,
   "since": "2026-11-30"
+ },
+ {
+  "id": "HR11",
+  "name": "S. Narayanan",
+  "svc": "IFS",
+  "post": "Principal Secretary, Youth Empowerment and Entrepreneurship",
+  "gov": "HR",
+  "src": [
+   "S334",
+   "S335"
+  ],
+  "vs": "X",
+  "since": "2026-12-17"
  },
  {
   "id": "JH01",
@@ -3321,14 +3338,15 @@
   "id": "RJ04",
   "name": "Shikhar Agrawal",
   "svc": "IAS",
-  "post": "Additional Chief Secretary, Industries",
+  "post": "Awaiting posting orders (earlier Additional Chief Secretary, Industries)",
   "gov": "RJ",
   "src": [
    "S296",
-   "S300"
+   "S300",
+   "S336"
   ],
-  "vs": "X",
-  "since": "2025-11"
+  "vs": "S",
+  "asOf": "as of 2026-12-18"
  },
  {
   "id": "RJ05",
@@ -3346,13 +3364,15 @@
   "id": "RJ06",
   "name": "Praveen Gupta",
   "svc": "IAS",
-  "post": "Additional Chief Secretary, Public Works, Tourism, Art and Culture",
+  "post": "Additional Chief Secretary, Home; also Justice, Disaster Management, Youth Affairs and Sports",
   "gov": "RJ",
   "src": [
-   "S300"
+   "S337",
+   "S336"
   ],
-  "vs": "S",
-  "since": "2025-11"
+  "vs": "X",
+  "batch": 1995,
+  "since": "2026-12-17"
  },
  {
   "id": "RJ07",
@@ -3396,13 +3416,15 @@
   "id": "RJ10",
   "name": "Gayatri Rathore",
   "svc": "IAS",
-  "post": "Principal Secretary, Medical Education and Health",
+  "post": "Principal Secretary, Rural Development and Panchayati Raj",
   "gov": "RJ",
   "src": [
-   "S296"
+   "S337",
+   "S336"
   ],
-  "vs": "S",
-  "since": "2025-11"
+  "vs": "X",
+  "batch": 1997,
+  "since": "2026-12-17"
  },
  {
   "id": "RJ11",
@@ -3415,6 +3437,76 @@
   ],
   "vs": "S",
   "since": "2026-03-19"
+ },
+ {
+  "id": "RJ12",
+  "name": "T. Ravikant",
+  "svc": "IAS",
+  "post": "Principal Secretary, Industries, MSME and State Enterprises; also RIICO, RAJSICO and DMIC responsibilities",
+  "gov": "RJ",
+  "src": [
+   "S337",
+   "S336"
+  ],
+  "vs": "X",
+  "batch": 1998,
+  "since": "2026-12-17"
+ },
+ {
+  "id": "RJ13",
+  "name": "Sreya Guha",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Tourism, Art, Culture and Archaeology",
+  "gov": "RJ",
+  "src": [
+   "S337",
+   "S336"
+  ],
+  "vs": "X",
+  "batch": 1994,
+  "since": "2026-12-17"
+ },
+ {
+  "id": "RJ14",
+  "name": "Bhaskar Atmaram Sawant",
+  "svc": "IAS",
+  "post": "Additional Chief Secretary, Public Works",
+  "gov": "RJ",
+  "src": [
+   "S337",
+   "S336"
+  ],
+  "vs": "X",
+  "batch": 1995,
+  "since": "2026-12-17"
+ },
+ {
+  "id": "RJ15",
+  "name": "Krishna Kunal",
+  "svc": "IAS",
+  "post": "Commissioner, Transport; Managing Director, Rajasthan State Road Transport Corporation",
+  "gov": "RJ",
+  "src": [
+   "S337",
+   "S336"
+  ],
+  "vs": "X",
+  "batch": 2003,
+  "since": "2026-12-17"
+ },
+ {
+  "id": "RJ16",
+  "name": "Aarti Dogra",
+  "svc": "IAS",
+  "post": "Secretary, Finance (Revenue); Director General, Revenue Intelligence",
+  "gov": "RJ",
+  "src": [
+   "S337",
+   "S336"
+  ],
+  "vs": "X",
+  "batch": 2006,
+  "since": "2026-12-17"
  },
  {
   "id": "SK01",
@@ -3660,12 +3752,15 @@
   "id": "TN03",
   "name": "M.A. Siddique",
   "svc": "IAS",
-  "post": "Secretary, Finance",
+  "post": "Additional Chief Secretary, Finance; Officer on Special Duty in the Chief Secretary's office from 19 Dec 2026 (named to take charge as Chief Secretary on 1 Mar 2027)",
   "gov": "TN",
   "src": [
-   "S313"
+   "S313",
+   "S338",
+   "S339"
   ],
-  "vs": "S",
+  "vs": "X",
+  "batch": 1995,
   "since": "2026-05"
  },
  {

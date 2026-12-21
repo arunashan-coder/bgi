@@ -4,14 +4,21 @@
 #SRC d | IAS transfers: 65 IAS officers transferred (1 Apr 2026) | Babushahi | https://babushahi.com/full-news.php?id=219199
 #SRC e | Rajasthan govt executes major bureaucratic reshuffle: 48 IAS officers (Nov 2025) | India TV | https://www.indiatvnews.com/rajasthan/rajasthan-48-ias-officers-transferred-in-landmark-shake-up-state-government-executes-major-bureaucratic-reshuffle-cm-bhajan-lal-sharma-2025-11-22-1018576
 #SRC f | Rajasthan: 62 IAS officers transferred; Debashish Prusty appointed Principal Secy, UDH (Jun 2025) | Indian Masterminds | https://indianmasterminds.com/news/rajasthan-62-ias-officers-transferred-in-major-bureaucratic-reshuffle-debashish-prusty-appointed-principal-secy-urban-devt-housing-full-list-inside-124073/
+#SRC h | Rajasthan transfers 32 IAS officers; T. Ravikant gets Industries (18 Dec 2026) | NationPress | https://www.nationpress.com/national/rajasthan-transfers-32-ias-officers
+#SRC g | Rajasthan Govt transfers 32 IAS officers; Sreya Guha appointed ACS Tourism (18 Dec 2026) | APAC News Network | https://apacnewsnetwork.com/2026/12/rajasthan-govt-transfers-32-ias-officers-sreya-guha-appointed-as-additional-chief-secretary-tourism/
 Akhil Arora | | Additional Chief Secretary to the Chief Minister | 2025-11 | a,e,b | X
 Jitendra Kumar Soni | 2010 | Secretary to the Chief Minister; Secretary, Information and Public Relations | 2026-04-01 | c,d | X
 Mukul Sharma | | Special Secretary to the Chief Minister | 2026-04-01 | d | S
-Shikhar Agrawal | | Additional Chief Secretary, Industries | 2025-11 | a,e | X
+Shikhar Agrawal | | Awaiting posting orders (earlier Additional Chief Secretary, Industries) | as of 2026-12-18 | a,e,h | S
 Alok Gupta | | Additional Chief Secretary, Urban Development and Housing | 2026-03-19 | b | S
-Praveen Gupta | | Additional Chief Secretary, Public Works, Tourism, Art and Culture | 2025-11 | e | S
+Praveen Gupta | 1995 | Additional Chief Secretary, Home; also Justice, Disaster Management, Youth Affairs and Sports | 2026-12-17 | g,h | X
 Suresh Kumar Ola | | Managing Director, RIICO | 2026-04-01 | d | S
 Vaibhav Galriya | | Principal Secretary, Finance, Excise and Taxation | 2025-06 | f | S
 Shivangi Swarnkar | 2011 | Special Secretary, Finance (Budget) | 2026-04-01 | c,d | X
-Gayatri Rathore | | Principal Secretary, Medical Education and Health | 2025-11 | a | S
+Gayatri Rathore | 1997 | Principal Secretary, Rural Development and Panchayati Raj | 2026-12-17 | g,h | X
 Ajitabh Sharma | | Chairman, Board of Revenue, Ajmer | 2026-03-19 | b | S
+T. Ravikant | 1998 | Principal Secretary, Industries, MSME and State Enterprises; also RIICO, RAJSICO and DMIC responsibilities | 2026-12-17 | g,h | X
+Sreya Guha | 1994 | Additional Chief Secretary, Tourism, Art, Culture and Archaeology | 2026-12-17 | g,h | X
+Bhaskar Atmaram Sawant | 1995 | Additional Chief Secretary, Public Works | 2026-12-17 | g,h | X
+Krishna Kunal | 2003 | Commissioner, Transport; Managing Director, Rajasthan State Road Transport Corporation | 2026-12-17 | g,h | X
+Aarti Dogra | 2006 | Secretary, Finance (Revenue); Director General, Revenue Intelligence | 2026-12-17 | g,h | X

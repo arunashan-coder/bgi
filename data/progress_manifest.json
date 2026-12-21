@@ -73,32 +73,42 @@
     "Published 14 changed records: 132nd Amendment ratification events, Keralam rejection, Presidential assent reported 12 Dec; Winter Session 21 to 30 Dec added to upcoming; Sagarmala 2.0, Gumani to Malda Town multitracking and Telangana Logistics Policy added to schemes; Baramati by-election note; OP5 evidence",
     "Held 2 Telangana official changes on hold/2026-12-14 (source id renumbering blocked by guard)"
    ]
+  },
+  {
+   "date": "2026-12-21 (scheduled run 3)",
+   "done": [
+    "Weekly checklist A to F run for the window 14 to 21 Dec 2026 (G not due)",
+    "Published: B. L. Verma's resignation (30 Nov, missed earlier); 107th Amendment assent date from the Gazette; Gujarat CS tenure end now 31 Dec; M.A. Siddique named next Tamil Nadu CS from 1 Mar 2027; Rajasthan and Haryana postings of 17 Dec; India-EU FTA signing; Semicon 2.0; supplementary demands for MH, AS, MP, JH; Winter Session bill list",
+    "Held 1 Haryana item (Rajeev Ranjan's additional charge) on hold/2026-12-21"
+   ]
   }
  ],
  "verified_as_of": {
-  "union_council": "2026-12-14 (news check, no change since 2026-10-15)",
-  "governors": "2026-10-12",
-  "chief_ministers": "2026-12-14 (news check, no change)",
+  "union_council": "2026-12-21 (President's Secretariat communique of 30 Nov 2026 added; no reshuffle found)",
+  "governors": "2026-12-21 (news check, no change since 2026-10-12)",
+  "chief_ministers": "2026-12-21 (news check, no change)",
   "maharashtra_cs": "2026-11-30",
   "chief_secretaries": "2026-12-06 (mixed; see vs codes)",
   "north_region_heads_and_cs": "2026-12-07 (PB, HP, UK, JK, LA, DL, CH; see data/runs/2026-12-07.md)"
  },
  "open_checks": [
-  "Union reshuffle still not held as of 14 Dec 2026 (upcoming entry 15 Dec kept)",
-  "Gujarat Chief Secretary successor after 20 Dec 2026",
+  "Union reshuffle not held as of 21 Dec 2026; reallocation of B. L. Verma's portfolios not verified",
+  "Gujarat Chief Secretary extension or successor by 31 Dec 2026 (tenure end reported as 31 Dec; an earlier report said 20 Dec)",
   "Haryana Chief Secretary after 31 Dec 2026",
   "Maharashtra GAD portfolio notification",
   "Tamil Nadu ECI tally (page fetch failed; partial)",
   "Re-check O-coded Chief Secretaries: GA, MZ, AR, TR, PY, AN, LD, DD",
-  "Chhattisgarh CS notification; Himachal regular CS; J&K: Sajjan Singh Yadav reported in charge from 18 Nov 2026 (held for an official source)",
   "Itemise remaining single seats: RJ, JK, JH; full Manipur 2022 tally",
-  "Chandigarh Chief Secretary: H. Rajesh Prasad reported (news only); held for an official source",
   "J&K portfolio reallocation of 28 Oct 2026: full list for existing ministers not yet retrieved",
-  "Himachal cabinet expansion or reshuffle reported possible around 11 Dec 2026",
   "G1 source link sample not run on 2026-12-07; run in the next attended session",
-  "Telangana 12 Dec 2026 reshuffle (Sabyasachi Ghosh to TR&B, Rahul Bojja to BC Welfare) held on hold/2026-12-14: adding #SRC lines renumbers later official source ids, which guard blocks",
   "Telangana Logistics Policy: obtain the Gazette notification date and the official policy document (Invest Telangana)",
-  "Exact date of Presidential assent to the Constitution (107th Amendment) Act, 2026 from the Gazette"
+  "Chhattisgarh CS notification; Himachal regular CS",
+  "Himachal cabinet expansion promised before 11 Dec 2026: no swearing-in found as of 21 Dec 2026",
+  "Haryana: Rajeev Ranjan's additional charge of Youth Empowerment looks out of date (G. Anupama reported as the holder relieved on 17 Dec 2026); held on hold/2026-12-21",
+  "Winter Session ends 30 Dec 2026: record outcome of the GST, banking governance and Corporate Laws bills and any supplementary demands",
+  "India-EU FTA: replace the news source with a PIB or Commerce Ministry release; confirm the entry into force date",
+  "Policies from before the window not yet in schemes: Tamil Nadu Warehousing Policy (13 Jan 2026), Haryana industrial and MSME export policies (Sep 2026), Bihar MSME policy 2026",
+  "Live login check could not be run on 2026-12-21: the site is not reachable from the unattended session"
  ],
  "next_steps_in_order": [
   {
@@ -156,5 +166,5 @@
   "foundation_only": "all other States and UTs"
  },
  "hosting": "Live at https://bgi.ashan-arun.workers.dev/ . GitHub arunashan-coder/bgi; Cloudflare Workers Builds (Worker bgi) deploys dist/ from main via wrangler.jsonc; weekly scheduled run publishes automatically after layered checks.",
- "last_update": "2026-12-14"
+ "last_update": "2026-12-21"
 }

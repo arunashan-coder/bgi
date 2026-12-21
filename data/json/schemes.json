@@ -162,14 +162,16 @@
   "gov": "IN",
   "kind": "Act",
   "owner": "Ministry of Law and Justice",
-  "status": "Presidential assent reported 12 Dec 2026 (All India Radio), after ratification by more than half the states",
+  "status": "Presidential assent to the Constitution (107th Amendment) Act on 12 Dec 2026 (Gazette), after ratification by more than half the states",
   "sector": "Constitutional",
   "fact": "Raises maximum Lok Sabha strength to 850 and state assembly ceiling to 650; 33% reservation for women from the first delimitation after commencement. A Delimitation Commission will redraw constituencies, which will change every constituency map in this app.",
   "src": [
    "S58",
    "S33",
    "S505",
-   "S508"
+   "S508",
+   "S519",
+   "S520"
   ],
   "vs": "X"
  },
@@ -230,6 +232,21 @@
    "S514"
   ],
   "vs": "S"
+ },
+ {
+  "id": "P16",
+  "n": "Semicon 2.0 (India Semiconductor Mission)",
+  "gov": "IN",
+  "kind": "Central scheme",
+  "owner": "Ministry of Electronics and Information Technology",
+  "status": "Approved by Cabinet (15 Jul 2026); applications open for Pillars 1 to 4",
+  "sector": "Electronics and IT",
+  "fact": "Outlay Rs 1,27,500 crore; six pillars covering design, machines and materials, fabs, ATMP and OSAT, research and development, and talent development. Pillar 1 (Design) guidelines launched, reported 19 Dec 2026.",
+  "src": [
+   "S526",
+   "S527"
+  ],
+  "vs": "X"
  },
  {
   "id": "P12",
