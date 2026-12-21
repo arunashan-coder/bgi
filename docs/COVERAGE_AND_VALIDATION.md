@@ -30,7 +30,7 @@ Generated 2026-12-21 from data/bgi-data.js (baseline 2026-12-06).
 | Secondary only | 235 |
 | Cross-verified | 89 |
 
-## Checks: 2035 passed, 0 failed, 0 flagged
+## Checks: 2036 passed, 0 failed, 0 flagged
 
 
 All other checks passed.
