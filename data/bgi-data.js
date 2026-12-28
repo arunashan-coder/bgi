@@ -8,7 +8,7 @@ window.BGI = {
 meta: {
   version: "0.3.0-phase3",
   baseline: "2026-12-06",
-  lastRefresh: "2026-12-21",
+  lastRefresh: "2026-12-28",
   refreshMode: "manual research session (no scheduled ingestion is running)",
   vsLabels: {P:"Primary official", X:"Cross-verified", O:"Official, possibly outdated", S:"Secondary only", D:"Derived", R:"Reference, re-check pending", C:"Conflicting"}
 },
@@ -111,7 +111,7 @@ parliament: {
   {house:"Lok Sabha",bloc:"NDA",seats:293,asOf:"2026-06",src:["S33"],vs:"C",note:"Reports vary between 293 and 313 depending on whether a breakaway group of TMC MPs is counted. Not reconciled."}
  ],
  pending:[{t:"Constitution (132nd Amendment) Bill, 2026 with Delimitation (Second) Bill and UT Laws (Amendment) Second Bill: Lok Sabha ceiling to 850, assembly ceiling to 650, 33% reservation for women after the next delimitation",status:"Passed Lok Sabha 1 Dec (363 to 166) and Rajya Sabha 3 Dec (177 to 65); ratified by 14 states by 10 Dec (Keralam rejected it on 10 Dec); Presidential assent to the Constitution (107th Amendment) Act on 12 Dec 2026 (Gazette)",asOf:"2026-12-12",src:["S58","S505","S506","S508","S519","S520"],vs:"X"},
-  {t:"Bills listed for the Winter Session, 21 to 30 Dec 2026: Banking Corporate Governance Reforms Bill; Central, Integrated and Union Territory GST (Amendment) Bills; Delhi Laws (Special Provisions) Second (Amendment) Bill; National Anti-Doping (Amendment) Bill; also the Corporate Laws (Amendment) Bill, introduced in March",status:"Listed by the Government; outcome to be checked after the session",asOf:"2026-12-18",src:["S524"],vs:"S"}]
+  {t:"Bills listed for the Winter Session, 21 to 30 Dec 2026: Banking Corporate Governance Reforms Bill; Central, Integrated and Union Territory GST (Amendment) Bills; Delhi Laws (Special Provisions) Second (Amendment) Bill; National Anti-Doping (Amendment) Bill; also the Corporate Laws (Amendment) Bill, introduced in March",status:"Rajya Sabha passed the National Anti-Doping (Amendment) Bill on 23 Dec 2026; Lok Sabha passed the Central, Integrated and Union Territory GST (Amendment) Bills on 24 Dec 2026; other outcomes to be checked after the session ends on 30 Dec",asOf:"2026-12-24",src:["S524","S532","S533"],vs:"S"}]
 },
 
 /* ---------- Union Council of Ministers ---------- */
@@ -210,7 +210,7 @@ union_budget: {
   ["Revenue deficit",564296,523846,526764,592344],["Primary deficit",458856,292598,284154,291796]
  ],
  glanceCols:["Actuals 2024-25","BE 2025-26","RE 2025-26","BE 2026-27"],
- ratios:[{k:"Fiscal deficit",v:"4.3% of GDP",src:["S15","S18"],vs:"X"},{k:"Revenue deficit",v:"1.5% of GDP",src:["S15"],vs:"S"},{k:"Outstanding liabilities",v:"55.6% of GDP",src:["S15","S20"],vs:"X"},{k:"Nominal GDP growth assumed",v:"10%",src:["S15"],vs:"S"},{k:"Public capex",v:"Rs 12.2 lakh crore",src:["S37"],vs:"P"}],
+ ratios:[{k:"Fiscal deficit",v:"4.3% of GDP",src:["S15","S18"],vs:"X"},{k:"Revenue deficit",v:"1.5% of GDP",src:["S15"],vs:"S"},{k:"Outstanding liabilities",v:"55.6% of GDP",src:["S15","S20"],vs:"X"},{k:"Nominal GDP growth assumed",v:"10%",src:["S15"],vs:"S"},{k:"Public capex",v:"Rs 12.2 lakh crore",src:["S37"],vs:"P"},{k:"First supplementary demands, 2026-27",v:"Rs 1,57,702.19 crore gross; Rs 1,10,426.60 crore net cash outgo; approved by Parliament on 23 Dec 2026 (budget figures above are the original estimates)",src:["S535","S534"],vs:"X"}],
  receipts:[["Gross tax revenue",4077772,4404086],["Corporation tax",1109000,1231000],["Taxes on income",1312000,1466000],["Union excise duties",336550,388910],["Customs",258290,271200]],
  receiptsNote:"GST line omitted: the source gives the same figure for total GST and CGST in BE 2026-27, which is inconsistent.",
  netTax:{v:2866000,src:["S20"],vs:"S"},
@@ -366,14 +366,22 @@ events: [
  ["2026-12-12","IN","All India Radio reports Presidential assent to the Delimitation Act and UT Laws (Amendment) Act, 2026","S508"],
  ["2026-12-09","IN","Union Cabinet approves Sagarmala 2.0 (Rs 8,872.85 crore over ten years) and the Rs 5,451 crore Gumani to Malda Town rail multitracking project","S510"],
  ["2026-11-30","IN","MoS B. L. Verma resigns from the Council of Ministers; President accepts with immediate effect","S518"],
- ["2026-12-16","IN","India and the European Union sign their Free Trade Agreement; entry into force expected in 2027","S525"],
+ ["2026-12-16","IN","India and the European Union sign their Free Trade Agreement in Brussels; entry into force expected in 2027","S539"],
  ["2026-12-17","RJ","Rajasthan transfers 32 IAS officers; T. Ravikant takes Industries and Praveen Gupta takes Home","S336"],
- ["2026-12-19","TN","M.A. Siddique appointed Officer on Special Duty in the Chief Secretary's office, to take charge as Chief Secretary on 1 Mar 2027","S523"]
+ ["2026-12-19","TN","M.A. Siddique appointed Officer on Special Duty in the Chief Secretary's office, to take charge as Chief Secretary on 1 Mar 2027","S523"],
+ ["2026-12-21","IN","Winter Session of Parliament begins (21 to 30 Dec)","S509"],
+ ["2026-12-21","DL","MHA order (as reported) posts Sharat Chauhan as Delhi Chief Secretary from 1 Jan 2027 and Ashish Chandra Verma as Puducherry Chief Secretary","S536"],
+ ["2026-12-23","IN","Parliament approves the first batch of Supplementary Demands for Grants for 2026-27: Rs 1,57,702.19 crore gross, Rs 1,10,426.60 crore net cash outgo","S535"],
+ ["2026-12-23","IN","Rajya Sabha passes the National Anti-Doping (Amendment) Bill, 2026","S533"],
+ ["2026-12-24","IN","Lok Sabha passes the Central, Integrated and Union Territory GST (Amendment) Bills, 2026","S532"]
 ],
 upcoming: [
- ["2026-12-21","IN","Winter Session of Parliament, 21 to 30 Dec","S509"],
+ ["2026-12-30","IN","Winter Session of Parliament ends","S509"],
  ["2026-12-31","GJ","Gujarat Chief Secretary Manoj Kumar Das's tenure ends (reported); extension or successor not announced","S521"],
  ["2026-12-31","HR","Haryana Chief Secretary Anurag Rastogi's extension ends","S68"],
+ ["2027-01-01","DL","Sharat Chauhan to take charge as Delhi Chief Secretary from 1 Jan 2027 or on assuming charge, whichever is later (MHA order as reported)","S536"],
+ ["2027-01-01","PY","Ashish Chandra Verma to take charge as Puducherry Chief Secretary when Sharat Chauhan is relieved (MHA order as reported)","S537"],
+ ["2027-01-01","IN","New CBIC customs warehousing regulations (licensing; custody, handling and removal of goods) come into force","S540"],
  ["2027-01","UP","UP Chief Secretary Shashi Prakash Goyal's reported retirement","S67"],
  ["2027-02-28","TN","Tamil Nadu Chief Secretary M. Sai Kumar's extension ends; M.A. Siddique named to take charge on 1 Mar 2027","S523"],
  ["2027-02-28","RJ","Rajasthan Chief Secretary V. Srinivas's extension ends","S69"]
@@ -414,7 +422,7 @@ opportunities: [
   problem:"The Union Budget plans 1.5 lakh trained geriatric caregivers over five years.",
   route:"Owner ministry to be confirmed (likely MSDE with Social Justice / Health); CSR co-funding.",
   sc:[5,7,9,6,8,7,5,4,8],conf:"Medium",risk:"Medium",riskNote:"Scheme owner and guidelines not yet published."},
- {id:"OP9",t:"Export-readiness platform for MSMEs aligned to the SME Growth Fund",unit:"New venture",gov:"IN",ev:["P4"],src:["S37","S525"],
+ {id:"OP9",t:"Export-readiness platform for MSMEs aligned to the SME Growth Fund",unit:"New venture",gov:"IN",ev:["P4"],src:["S37","S525","S539"],
   problem:"A Rs 10,000 crore fund for champion MSMEs will need pipelines of investable, export-ready firms. The India-EU Free Trade Agreement signed on 16 Dec 2026 adds a new export market case.",
   route:"Ministry of MSME; SIDBI (likely fund manager, unconfirmed).",
   sc:[7,5,7,6,7,6,5,7,9],conf:"Low",risk:"High",riskNote:"Fund structure unknown; a speculative fit."},
@@ -534,7 +542,16 @@ coverage: [
     S("S528", "Maharashtra tables Rs 91,118.18 crore supplementary demands (7 Dec 2026)", "NationPress", "https://www.nationpress.com/national/maha-tables-indian-rupee9111818-cr-supplementary-demands", "news"),
     S("S529", "Assam tables Rs 16,955 crore supplementary budget for 2026-27 (15 Dec 2026)", "The Sentinel", "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-tables-16955-crore-supplementary-budget-for-202627", "news"),
     S("S530", "MP tables Rs 10,792 crore second supplementary budget in Assembly (8 Dec 2026)", "Punjab Kesari", "https://english.punjabkesari.com/india/winter-session-mp-tables-rs-10792-cr-second-supplementary-budget-in-assembly", "news"),
-    S("S531", "Jharkhand: Rs 7,741 crore supplementary budget tabled on second day of winter session (18 Dec 2026)", "The Hawk", "https://www.thehawk.in/news/states-and-uts/jharkhand/jkhand-assembly-winter-sessions-2nd-day-marred-by-uproar-rs-7741-cr-supplementary-budget-tabled", "news")
+    S("S531", "Jharkhand: Rs 7,741 crore supplementary budget tabled on second day of winter session (18 Dec 2026)", "The Hawk", "https://www.thehawk.in/news/states-and-uts/jharkhand/jkhand-assembly-winter-sessions-2nd-day-marred-by-uproar-rs-7741-cr-supplementary-budget-tabled", "news"),
+    S("S532", "Lok Sabha passes the Central GST (Amendment) Bill, 2026, with the Integrated and Union Territory GST (Amendment) Bills (24 Dec 2026)", "All India Radio News", "https://newsonair.gov.in/gst-system-fulfilled-vision-of-one-nation-and-one-market-says-fm-sitharaman-in-ls/", "official-media"),
+    S("S533", "Rajya Sabha passes the National Anti-Doping (Amendment) Bill, 2026 (23 Dec 2026)", "All India Radio News", "https://newsonair.gov.in/rs-passes-bill-to-align-penal-provisions-for-doping-with-revised-world-anti-doping-code/", "official-media"),
+    S("S534", "Lok Sabha passes first batch of Supplementary Demands for Grants for 2026-27 (23 Dec 2026)", "All India Radio News", "https://newsonair.gov.in/lok-sabha-passes-first-batch-of-supplementary-demands-for-grants-for-2026-27/", "official-media"),
+    S("S535", "Parliament passes first batch of supplementary demands for grants; Rs 1.10 lakh crore net additional spending (23 Dec 2026)", "Devdiscourse (PTI)", "https://www.devdiscourse.com/article/business/4025160-parliament-passes-first-batch-of-supplementary-demands-for-grants-approves-rs-110-lakh-crore-in-additional-spending-for-fy", "news"),
+    S("S536", "MHA appoints Dr Sharat Chauhan Delhi Chief Secretary from 1 January 2027 (22 Dec 2026)", "Elets eGov", "https://egov.eletsonline.com/2026/12/sharat-chauhan-delhi-chief-secretary/", "news"),
+    S("S537", "Ashish Chandra Verma appointed Puducherry Chief Secretary (22 Dec 2026)", "Indian Masterminds", "https://indianmasterminds.com/news/ashish-chandra-verma-puducherry-chief-secretary-260232/", "news"),
+    S("S538", "Senior IAS officer Sharat Chauhan named Delhi chief secretary (21 Dec 2026)", "ThePrint (PTI)", "https://theprint.in/india/senior-ias-officer-sharat-chauhan-named-delhi-chief-secretary/3132950/", "news"),
+    S("S539", "India and European Union sign landmark Free Trade Agreement in Brussels (16 Dec 2026)", "All India Radio News", "https://newsonair.gov.in/india-and-european-union-sign-landmark-free-trade-agreement-in-brussels/", "official-media"),
+    S("S540", "CBIC customs warehousing reforms from 1 January 2027: Circular 53/2026-Customs and Notifications 102 and 103/2026-Customs (N.T.) of 4 Dec 2026 (9 Dec 2026)", "A2Z Taxcorp", "https://a2ztaxcorp.net/cbic-ushers-in-major-customs-warehousing-reforms-from-january-1-2027-to-boost-ease-of-doing-business-and-trade-facilitation/", "news")
   );
 
   /* ---- state budget profiles, 2026-27 BE, Rs crore ---- */

@@ -81,12 +81,20 @@
     "Published: B. L. Verma's resignation (30 Nov, missed earlier); 107th Amendment assent date from the Gazette; Gujarat CS tenure end now 31 Dec; M.A. Siddique named next Tamil Nadu CS from 1 Mar 2027; Rajasthan and Haryana postings of 17 Dec; India-EU FTA signing; Semicon 2.0; supplementary demands for MH, AS, MP, JH; Winter Session bill list",
     "Held 1 Haryana item (Rajeev Ranjan's additional charge) on hold/2026-12-21"
    ]
+  },
+  {
+   "date": "2026-12-28 (scheduled run 4)",
+   "done": [
+    "Weekly checklist A to F run for the window 21 to 28 Dec 2026 (G not due)",
+    "Published: Winter Session outcomes so far (Anti-Doping bill in Rajya Sabha 23 Dec; three GST bills in Lok Sabha 24 Dec); Union first supplementary demands 2026-27 approved 23 Dec; MHA order of 21 Dec on Delhi and Puducherry Chief Secretaries as event and upcoming items; CBIC warehousing regulations from 1 Jan 2027 as upcoming; AIR source for the India-EU FTA; Bihar Principal Secretary to CM Vinay Kumar (PENDING line resolved)",
+    "Nothing held; hold/2026-12-21 (PR 4) still open"
+   ]
   }
  ],
  "verified_as_of": {
-  "union_council": "2026-12-21 (President's Secretariat communique of 30 Nov 2026 added; no reshuffle found)",
-  "governors": "2026-12-21 (news check, no change since 2026-10-12)",
-  "chief_ministers": "2026-12-21 (news check, no change)",
+  "union_council": "2026-12-28 (news check, no reshuffle found)",
+  "governors": "2026-12-28 (news check, no change since 2026-10-12)",
+  "chief_ministers": "2026-12-28 (news check, no change)",
   "maharashtra_cs": "2026-11-30",
   "chief_secretaries": "2026-12-06 (mixed; see vs codes)",
   "north_region_heads_and_cs": "2026-12-07 (PB, HP, UK, JK, LA, DL, CH; see data/runs/2026-12-07.md)"
@@ -105,10 +113,12 @@
   "Chhattisgarh CS notification; Himachal regular CS",
   "Himachal cabinet expansion promised before 11 Dec 2026: no swearing-in found as of 21 Dec 2026",
   "Haryana: Rajeev Ranjan's additional charge of Youth Empowerment looks out of date (G. Anupama reported as the holder relieved on 17 Dec 2026); held on hold/2026-12-21",
-  "Winter Session ends 30 Dec 2026: record outcome of the GST, banking governance and Corporate Laws bills and any supplementary demands",
-  "India-EU FTA: replace the news source with a PIB or Commerce Ministry release; confirm the entry into force date",
   "Policies from before the window not yet in schemes: Tamil Nadu Warehousing Policy (13 Jan 2026), Haryana industrial and MSME export policies (Sep 2026), Bihar MSME policy 2026",
-  "Live login check could not be run on 2026-12-21: the site is not reachable from the unattended session"
+  "Winter Session ends 30 Dec 2026: Rajya Sabha action on the three GST (Amendment) Bills; Lok Sabha action on the Anti-Doping bill; Banking, Delhi Laws and Corporate Laws bills",
+  "India-EU FTA: confirm the entry into force date from an official source (signing now sourced to All India Radio)",
+  "Delhi and Puducherry Chief Secretaries from 1 Jan 2027: obtain the MHA order of 21 Dec 2026 and confirm the handover before changing the CS records; sources conflict on the outgoing Delhi incumbent (Rajeev Verma per Elets, Ashish Chandra Verma per ThePrint)",
+  "Nagaland Chief Secretary succession due January 2027 (Benchilo Thong named on the DP&AR site)",
+  "Live login check could not be run on 2026-12-28 either: the site is not reachable from the unattended session"
  ],
  "next_steps_in_order": [
   {
@@ -166,5 +176,5 @@
   "foundation_only": "all other States and UTs"
  },
  "hosting": "Live at https://bgi.ashan-arun.workers.dev/ . GitHub arunashan-coder/bgi; Cloudflare Workers Builds (Worker bgi) deploys dist/ from main via wrangler.jsonc; weekly scheduled run publishes automatically after layered checks.",
- "last_update": "2026-12-21"
+ "last_update": "2026-12-28"
 }

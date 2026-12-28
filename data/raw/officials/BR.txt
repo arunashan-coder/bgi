@@ -4,7 +4,8 @@
 #SRC d | Major bureaucratic reshuffle in Bihar; 18 IAS officers (15 May 2026) | Lokmat Times (IANS) | https://www.lokmattimes.com/national/major-bureaucratic-reshuffle-in-bihar-as-samrat-choudhary-govt-transfers-18-ias-officers/amp/
 #SRC e | Major Bihar shuffle: 11 IAS officers transferred (22 May 2026) | NewKerala | https://www.newkerala.com/news/a/major-administrative-reshuffle-bihar-11-ias-officers-transferred-498.htm
 #SRC f | Bihar IAS reshuffle, July 2026 | Indian Masterminds | https://indianmasterminds.com/news/bihar-ias-reshuffle-abhay-kumar-singh-divesh-sehra-july-2026-217476/
-#PENDING Sanjay Kumar Singh (Odisha cadre) reported likely to become Principal Secretary to the CM (Oct 2026); not confirmed.
+#SRC g | Vinay Kumar appointed Principal Secretary to Bihar Chief Minister (24 Dec 2026) | Elets eGov | https://egov.eletsonline.com/2026/12/vinay-kumar-principal-secretary-bihar/
+#SRC h | Bihar IAS transfers: 14 officers; GAD notification of 23 Dec 2026 | Indian Masterminds | https://indianmasterminds.com/news/bihar-ias-transfers-14-officers-260857/
 H.R. Srinivas | 1996 | Additional Chief Secretary, Rural Development (earlier Social Welfare) | 2026 | a,c | X
 Pankaj Kumar | 1997 | Principal Secretary, Home; Inquiry Commissioner | 2026-10 | a,b | X
 C.K. Anil | 1991 | Additional Chief Secretary, Education | 2026-10-29 | a,b | X
@@ -15,3 +16,4 @@ B. Rajendra | 1995 | Additional Chief Secretary, Monitoring | 2026-05-22 | e | S
 Lokesh Kumar Singh | 2003 | Secretary, Tourism; additional charge Chief Minister's Secretariat | 2026-05 | c | S
 Santosh Kumar Mall | 1997 | Principal Secretary, Disaster Management | 2026-05 | c | S
 Deepak Kumar Singh | 1992 | Principal Secretary to the Governor | 2026-05-22 | e | S
+Vinay Kumar | 1999 | Principal Secretary to the Chief Minister; additional charge Principal Secretary, Finance (GAD notification of 23 Dec 2026; relieved of Urban Development and Housing) | 2026-12-23 | g,h | X

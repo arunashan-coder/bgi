@@ -59,10 +59,12 @@
   },
   {
    "t": "Bills listed for the Winter Session, 21 to 30 Dec 2026: Banking Corporate Governance Reforms Bill; Central, Integrated and Union Territory GST (Amendment) Bills; Delhi Laws (Special Provisions) Second (Amendment) Bill; National Anti-Doping (Amendment) Bill; also the Corporate Laws (Amendment) Bill, introduced in March",
-   "status": "Listed by the Government; outcome to be checked after the session",
-   "asOf": "2026-12-18",
+   "status": "Rajya Sabha passed the National Anti-Doping (Amendment) Bill on 23 Dec 2026; Lok Sabha passed the Central, Integrated and Union Territory GST (Amendment) Bills on 24 Dec 2026; other outcomes to be checked after the session ends on 30 Dec",
+   "asOf": "2026-12-24",
    "src": [
-    "S524"
+    "S524",
+    "S532",
+    "S533"
    ],
    "vs": "S"
   }

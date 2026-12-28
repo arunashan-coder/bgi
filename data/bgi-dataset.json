@@ -2,7 +2,7 @@
  "meta": {
   "version": "0.3.2-phase3c",
   "baseline": "2026-12-06",
-  "lastRefresh": "2026-12-21",
+  "lastRefresh": "2026-12-28",
   "refreshMode": "manual research session (no scheduled ingestion is running)",
   "vsLabels": {
    "P": "Primary official",
@@ -1274,6 +1274,69 @@
    "typ": "news"
   },
   {
+   "id": "S532",
+   "t": "Lok Sabha passes the Central GST (Amendment) Bill, 2026, with the Integrated and Union Territory GST (Amendment) Bills (24 Dec 2026)",
+   "pub": "All India Radio News",
+   "url": "https://newsonair.gov.in/gst-system-fulfilled-vision-of-one-nation-and-one-market-says-fm-sitharaman-in-ls/",
+   "typ": "official-media"
+  },
+  {
+   "id": "S533",
+   "t": "Rajya Sabha passes the National Anti-Doping (Amendment) Bill, 2026 (23 Dec 2026)",
+   "pub": "All India Radio News",
+   "url": "https://newsonair.gov.in/rs-passes-bill-to-align-penal-provisions-for-doping-with-revised-world-anti-doping-code/",
+   "typ": "official-media"
+  },
+  {
+   "id": "S534",
+   "t": "Lok Sabha passes first batch of Supplementary Demands for Grants for 2026-27 (23 Dec 2026)",
+   "pub": "All India Radio News",
+   "url": "https://newsonair.gov.in/lok-sabha-passes-first-batch-of-supplementary-demands-for-grants-for-2026-27/",
+   "typ": "official-media"
+  },
+  {
+   "id": "S535",
+   "t": "Parliament passes first batch of supplementary demands for grants; Rs 1.10 lakh crore net additional spending (23 Dec 2026)",
+   "pub": "Devdiscourse (PTI)",
+   "url": "https://www.devdiscourse.com/article/business/4025160-parliament-passes-first-batch-of-supplementary-demands-for-grants-approves-rs-110-lakh-crore-in-additional-spending-for-fy",
+   "typ": "news"
+  },
+  {
+   "id": "S536",
+   "t": "MHA appoints Dr Sharat Chauhan Delhi Chief Secretary from 1 January 2027 (22 Dec 2026)",
+   "pub": "Elets eGov",
+   "url": "https://egov.eletsonline.com/2026/12/sharat-chauhan-delhi-chief-secretary/",
+   "typ": "news"
+  },
+  {
+   "id": "S537",
+   "t": "Ashish Chandra Verma appointed Puducherry Chief Secretary (22 Dec 2026)",
+   "pub": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/ashish-chandra-verma-puducherry-chief-secretary-260232/",
+   "typ": "news"
+  },
+  {
+   "id": "S538",
+   "t": "Senior IAS officer Sharat Chauhan named Delhi chief secretary (21 Dec 2026)",
+   "pub": "ThePrint (PTI)",
+   "url": "https://theprint.in/india/senior-ias-officer-sharat-chauhan-named-delhi-chief-secretary/3132950/",
+   "typ": "news"
+  },
+  {
+   "id": "S539",
+   "t": "India and European Union sign landmark Free Trade Agreement in Brussels (16 Dec 2026)",
+   "pub": "All India Radio News",
+   "url": "https://newsonair.gov.in/india-and-european-union-sign-landmark-free-trade-agreement-in-brussels/",
+   "typ": "official-media"
+  },
+  {
+   "id": "S540",
+   "t": "CBIC customs warehousing reforms from 1 January 2027: Circular 53/2026-Customs and Notifications 102 and 103/2026-Customs (N.T.) of 4 Dec 2026 (9 Dec 2026)",
+   "pub": "A2Z Taxcorp",
+   "url": "https://a2ztaxcorp.net/cbic-ushers-in-major-customs-warehousing-reforms-from-january-1-2027-to-boost-ease-of-doing-business-and-trade-facilitation/",
+   "typ": "news"
+  },
+  {
    "id": "S140",
    "t": "Fourth N. Chandrababu Naidu ministry (Wikipedia mirror)",
    "pub": "Wikipedia (mirror)",
@@ -1614,6 +1677,20 @@
    "t": "Bihar IAS reshuffle, July 2026",
    "pub": "Indian Masterminds",
    "url": "https://indianmasterminds.com/news/bihar-ias-reshuffle-abhay-kumar-singh-divesh-sehra-july-2026-217476/",
+   "typ": "news"
+  },
+  {
+   "id": "S340",
+   "t": "Vinay Kumar appointed Principal Secretary to Bihar Chief Minister (24 Dec 2026)",
+   "pub": "Elets eGov",
+   "url": "https://egov.eletsonline.com/2026/12/vinay-kumar-principal-secretary-bihar/",
+   "typ": "news"
+  },
+  {
+   "id": "S341",
+   "t": "Bihar IAS transfers: 14 officers; GAD notification of 23 Dec 2026",
+   "pub": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/bihar-ias-transfers-14-officers-260857/",
    "typ": "news"
   },
   {
@@ -2757,10 +2834,12 @@
    },
    {
     "t": "Bills listed for the Winter Session, 21 to 30 Dec 2026: Banking Corporate Governance Reforms Bill; Central, Integrated and Union Territory GST (Amendment) Bills; Delhi Laws (Special Provisions) Second (Amendment) Bill; National Anti-Doping (Amendment) Bill; also the Corporate Laws (Amendment) Bill, introduced in March",
-    "status": "Listed by the Government; outcome to be checked after the session",
-    "asOf": "2026-12-18",
+    "status": "Rajya Sabha passed the National Anti-Doping (Amendment) Bill on 23 Dec 2026; Lok Sabha passed the Central, Integrated and Union Territory GST (Amendment) Bills on 24 Dec 2026; other outcomes to be checked after the session ends on 30 Dec",
+    "asOf": "2026-12-24",
     "src": [
-     "S524"
+     "S524",
+     "S532",
+     "S533"
     ],
     "vs": "S"
    }
@@ -5035,6 +5114,15 @@
      "S37"
     ],
     "vs": "P"
+   },
+   {
+    "k": "First supplementary demands, 2026-27",
+    "v": "Rs 1,57,702.19 crore gross; Rs 1,10,426.60 crore net cash outgo; approved by Parliament on 23 Dec 2026 (budget figures above are the original estimates)",
+    "src": [
+     "S535",
+     "S534"
+    ],
+    "vs": "X"
    }
   ],
   "receipts": [
@@ -8114,6 +8202,20 @@
    "vs": "S",
    "batch": 1992,
    "since": "2026-05-22"
+  },
+  {
+   "id": "BR11",
+   "name": "Vinay Kumar",
+   "svc": "IAS",
+   "post": "Principal Secretary to the Chief Minister; additional charge Principal Secretary, Finance (GAD notification of 23 Dec 2026; relieved of Urban Development and Housing)",
+   "gov": "BR",
+   "src": [
+    "S340",
+    "S341"
+   ],
+   "vs": "X",
+   "batch": 1999,
+   "since": "2026-12-23"
   },
   {
    "id": "CG01",
@@ -11660,8 +11762,8 @@
   [
    "2026-12-16",
    "IN",
-   "India and the European Union sign their Free Trade Agreement; entry into force expected in 2027",
-   "S525"
+   "India and the European Union sign their Free Trade Agreement in Brussels; entry into force expected in 2027",
+   "S539"
   ],
   [
    "2026-12-17",
@@ -11674,13 +11776,43 @@
    "TN",
    "M.A. Siddique appointed Officer on Special Duty in the Chief Secretary's office, to take charge as Chief Secretary on 1 Mar 2027",
    "S523"
+  ],
+  [
+   "2026-12-21",
+   "IN",
+   "Winter Session of Parliament begins (21 to 30 Dec)",
+   "S509"
+  ],
+  [
+   "2026-12-21",
+   "DL",
+   "MHA order (as reported) posts Sharat Chauhan as Delhi Chief Secretary from 1 Jan 2027 and Ashish Chandra Verma as Puducherry Chief Secretary",
+   "S536"
+  ],
+  [
+   "2026-12-23",
+   "IN",
+   "Parliament approves the first batch of Supplementary Demands for Grants for 2026-27: Rs 1,57,702.19 crore gross, Rs 1,10,426.60 crore net cash outgo",
+   "S535"
+  ],
+  [
+   "2026-12-23",
+   "IN",
+   "Rajya Sabha passes the National Anti-Doping (Amendment) Bill, 2026",
+   "S533"
+  ],
+  [
+   "2026-12-24",
+   "IN",
+   "Lok Sabha passes the Central, Integrated and Union Territory GST (Amendment) Bills, 2026",
+   "S532"
   ]
  ],
  "upcoming": [
   [
-   "2026-12-21",
+   "2026-12-30",
    "IN",
-   "Winter Session of Parliament, 21 to 30 Dec",
+   "Winter Session of Parliament ends",
    "S509"
   ],
   [
@@ -11694,6 +11826,24 @@
    "HR",
    "Haryana Chief Secretary Anurag Rastogi's extension ends",
    "S68"
+  ],
+  [
+   "2027-01-01",
+   "DL",
+   "Sharat Chauhan to take charge as Delhi Chief Secretary from 1 Jan 2027 or on assuming charge, whichever is later (MHA order as reported)",
+   "S536"
+  ],
+  [
+   "2027-01-01",
+   "PY",
+   "Ashish Chandra Verma to take charge as Puducherry Chief Secretary when Sharat Chauhan is relieved (MHA order as reported)",
+   "S537"
+  ],
+  [
+   "2027-01-01",
+   "IN",
+   "New CBIC customs warehousing regulations (licensing; custody, handling and removal of goods) come into force",
+   "S540"
   ],
   [
    "2027-01",
@@ -11954,7 +12104,8 @@
    ],
    "src": [
     "S37",
-    "S525"
+    "S525",
+    "S539"
    ],
    "problem": "A Rs 10,000 crore fund for champion MSMEs will need pipelines of investable, export-ready firms. The India-EU Free Trade Agreement signed on 16 Dec 2026 adds a new export market case.",
    "route": "Ministry of MSME; SIDBI (likely fund manager, unconfirmed).",
@@ -15844,7 +15995,6 @@
   }
  },
  "officials_pending": {
-  "BR": "Sanjay Kumar Singh (Odisha cadre) reported likely to become Principal Secretary to the CM (Oct 2026); not confirmed.",
   "JH": "A 36-officer reshuffle on 23 May 2026 is reported but its full list was not retrieved; postings below dated 2024 may have changed.",
   "LA": "Two administrative secretaries were relieved in 2026 (Bhupesh Chaudhary, July; Shashanka Ala, November); their departments have not been confirmed as reallocated.",
   "NL": "The Nagaland DP&AR site lists an order appointing Benchilo Thong, IAS, Additional Chief Secretary, as Chief Secretary; Sentiyanger Imchen is due to retire in January 2027. Effective date not confirmed."
